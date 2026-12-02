@@ -5,8 +5,8 @@ FROM node:22-alpine
 WORKDIR /app
 
 # Install dependencies cleanly
-COPY package.json package-lock.json* ./
-RUN npm ci || npm install
+COPY package.json package-lock.json* .npmrc* ./
+RUN npm ci --legacy-peer-deps || npm install --legacy-peer-deps
 
 # Copy application source & embedded Open Budget / Strategy datasets
 COPY . .

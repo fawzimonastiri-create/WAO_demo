@@ -1,0 +1,745 @@
+{
+  "studies": [
+    {
+      "id": "study-tfanen-icc-tunisie-2022-2030",
+      "title": "Analyse Stratégique et Opérationnelle de la Feuille de Route pour le Développement des Industries Culturelles et Créatives en Tunisie",
+      "shortName": "Feuille de Route ICC Tunisie (Tfanen / MAC)",
+      "territory": "Tunisie",
+      "referencePeriod": "2019–2030 (Enquête 2021, Subventions 2019, Chronogramme GAR 2022–2030)",
+      "frameworkProgram": "Projet Tfanen – Tunisie Créative (Union Européenne, Ministère des Affaires Culturelles, exécution méthodologique Matine Consulting)",
+      "partners": [
+        "Ministère des Affaires Culturelles (MAC)",
+        "Union Européenne (Programme Tfanen – Tunisie Créative)",
+        "Matine Consulting",
+        "APII & INS (Nomenclature et statistiques)"
+      ],
+      "visionGlobale": "Ériger les ICC en véritable vecteur de développement et de relance économique en Tunisie.",
+      "officialIccDefinition": "Toute industrie trouvant son origine dans la créativité individuelle, l'habileté et le talent, et qui possède le potentiel de produire de la richesse et de l'emploi à travers la création et l'exploitation de la propriété intellectuelle.",
+      "theoreticalModelsBenchmarked": [
+        "DCMS (Department for Culture, Media and Sport — Royaume-Uni)",
+        "Modèle en cercles concentriques de David Throsby",
+        "Modèle fondé sur le droit d'auteur de l'OMPI",
+        "Modèle des textes symboliques",
+        "Cadre pour les statistiques culturelles de l'UNESCO",
+        "Méthodologie Americans for the Arts"
+      ],
+      "countriesBenchmarked": [
+        "France",
+        "Royaume-Uni",
+        "Espagne",
+        "Italie",
+        "Autriche",
+        "Finlande",
+        "Allemagne",
+        "Suisse",
+        "Pologne",
+        "Corée du Sud",
+        "Jordanie",
+        "Australie"
+      ],
+      "explicitExclusions": [
+        {
+          "domain": "Artisanat",
+          "governingAuthority": "Ministère du Tourisme et de l'Artisanat",
+          "rationale": "Explicitement exclu du cadre conceptuel national des ICC car relevant d'une tutelle ministérielle distincte (bien qu'hybridé avec le design dans d'autres benchmarks internationaux)."
+        },
+        {
+          "domain": "Architecture & Design (activités réduites dans la feuille de route)",
+          "governingAuthority": "Ordres professionnels autonomes et autres tutelles ministérielles",
+          "rationale": "Intégrés à la nomenclature des 11 filières, mais avec un nombre réduit d’activités dédiées en raison de leur dépendance à des ordres professionnels et tutelles externes au MAC."
+        }
+      ],
+      "empiricalSurvey": {
+        "year": 2021,
+        "respondentsCount": 722,
+        "inadequateLegalFrameworkPct": 64,
+        "inadequateLegalBreakdown": {
+          "stronglyAgreePct": 42,
+          "moderatelyAgreePct": 22
+        },
+        "dysfunctionalSubsidiesPct": 72,
+        "annualStateBudgetApproxMillionTnd": 50,
+        "analyzedDisbursedEnvelope2019MillionTnd": 46.3,
+        "phase1SourcesSummary": [
+          "Environ 70 entretiens approfondis avec 8 experts sectoriels",
+          "22 entretiens bilatéraux (structures publiques MAC + opérateurs privés des 11 filières)",
+          "43 rapports diagnostiques et études sectorielles tunisiennes et internationales",
+          "Questionnaire national en ligne (720 à 722 réponses exploitables)",
+          "Cartographies des chaînes de valeur et matrices SWOT par filière"
+        ]
+      },
+      "scoringMethodology": {
+        "impactCriteria": [
+          "Amélioration de l’employabilité des professionnels",
+          "Augmentation prévisionnelle du chiffre d’affaires sectoriel",
+          "Stimulation de la création de nouvelles entreprises formelles"
+        ],
+        "impactRange": "3 à 15 (3 sous-indicateurs notés de 1 à 5)",
+        "feasibilityCriteria": [
+          "Soutenabilité de l’enveloppe budgétaire requise",
+          "Rapidité d’exécution temporelle",
+          "Niveau de dépendance vis-à-vis d’autres ministères partenaires"
+        ],
+        "feasibilityRange": "3 à 15 (3 sous-indicateurs notés de 1 à 5)",
+        "priorityThresholds": [
+          {
+            "code": "P1",
+            "label": "Priorité 1 — Vital / Urgent",
+            "rule": "Score Total (Impact + Faisabilité) ≥ 20",
+            "count": 22
+          },
+          {
+            "code": "P2",
+            "label": "Priorité 2 — Structurel (moyen terme)",
+            "rule": "Score Total entre 14 et 19",
+            "count": 73
+          },
+          {
+            "code": "P3",
+            "label": "Priorité 3 — Long terme / Secondaire",
+            "rule": "Score Total ≤ 13",
+            "count": 13
+          }
+        ]
+      },
+      "officialSectors": [
+        {
+          "id": "sec-off-festivals",
+          "officialName": "Festivals et événements culturels",
+          "perimeterDescription": "Conception, programmation artistique, organisation logistique, billetterie et accueil des manifestations et festivals d'envergure.",
+          "mappedObservatorySectors": [
+            "Musique, Spectacle vivant & Théâtre",
+            "Tiers-lieux & Fablabs culturels"
+          ],
+          "nat2009Codes": [
+            "NAT 90 (classe mixte)"
+          ],
+          "statisticalBlindSpots": "Regroupement statistique empêchant d’isoler l’emploi permanent vs saisonnier.",
+          "publicFunding2019MillionTnd": 11.4,
+          "publicFunding2019SharePct": 25,
+          "roadmapIntensity": "Forte",
+          "keyRoadmapMeasures": [
+            "Contrats d’objectifs 3 ans pour les directeurs de grands festivals",
+            "Plafonnement des invitations gratuites à 10 % max de la jauge (ENPFMCA)",
+            "Revalorisation tarifaire pour accroître l’autofinancement"
+          ]
+        },
+        {
+          "id": "sec-off-patrimoine",
+          "officialName": "Patrimoine",
+          "perimeterDescription": "Gestion, conservation, restauration et valorisation des sites archéologiques, monuments historiques, musées et réserves naturelles.",
+          "mappedObservatorySectors": [
+            "Patrimoine culturel & Musées"
+          ],
+          "nat2009Codes": [
+            "NAT 91"
+          ],
+          "statisticalBlindSpots": "Divergences de périmètre entre bases INP/AMVPPC, INS et RNE.",
+          "publicFunding2019MillionTnd": 8.5,
+          "publicFunding2019SharePct": 18,
+          "roadmapIntensity": "Forte",
+          "keyRoadmapMeasures": [
+            "Modernisation du code du patrimoine pour autoriser les PPP",
+            "Assouplissement des marchés publics pour la restauration et le matériel d’art",
+            "Numérisation du patrimoine et plateforme numérique dédiée (Produit 3.3)"
+          ]
+        },
+        {
+          "id": "sec-off-cinema",
+          "officialName": "Cinéma et vidéo",
+          "perimeterDescription": "Production de longs et courts métrages, post-production (VFX, mixage, étalonnage), distribution, exploitation en salle et vidéo à la demande.",
+          "mappedObservatorySectors": [
+            "Cinéma, Audiovisuel & Animation"
+          ],
+          "nat2009Codes": [
+            "NAT 59.1"
+          ],
+          "statisticalBlindSpots": "Sous-représentation de la VOD et des prestations numériques.",
+          "publicFunding2019MillionTnd": 7.2,
+          "publicFunding2019SharePct": 16,
+          "roadmapIntensity": "Forte",
+          "keyRoadmapMeasures": [
+            "Digitalisation immédiate des autorisations de tournage sous l’égide du CNCI",
+            "Système de billetterie électronique centralisée et interconnectée géré par le CNCI",
+            "Réhabilitation des salles de cinéma de proximité et numérisation des archives"
+          ]
+        },
+        {
+          "id": "sec-off-scene",
+          "officialName": "Arts de la scène",
+          "perimeterDescription": "Théâtre, danse, arts du cirque, spectacles vivants et structures de production scénique professionnelles et associatives.",
+          "mappedObservatorySectors": [
+            "Musique, Spectacle vivant & Théâtre"
+          ],
+          "nat2009Codes": [
+            "NAT 90 (classe mixte avec musique et arts visuels)"
+          ],
+          "statisticalBlindSpots": "Le code NAT 90 ne sépare pas arts de la scène, musique et arts visuels.",
+          "publicFunding2019MillionTnd": 6.2,
+          "publicFunding2019SharePct": 13,
+          "roadmapIntensity": "Forte",
+          "keyRoadmapMeasures": [
+            "Statut juridique du créateur / artiste avec couverture sociale et médicale (Produit 1.4)",
+            "Contrats d’objectifs 3 ans pour les EPNA",
+            "Professionnalisation des régisseurs son/lumière, tourneurs et agents de diffusion"
+          ]
+        },
+        {
+          "id": "sec-off-edition",
+          "officialName": "Édition",
+          "perimeterDescription": "Édition de livres imprimés et numériques, presse écrite d'information, revues spécialisées, publications savantes et services de licence.",
+          "mappedObservatorySectors": [
+            "Édition, Presse & Littérature"
+          ],
+          "nat2009Codes": [
+            "NAT 58.1"
+          ],
+          "statisticalBlindSpots": "Données de tirages, ventes réelles et licences numériques lacunaires.",
+          "publicFunding2019MillionTnd": 5.5,
+          "publicFunding2019SharePct": 12,
+          "roadmapIntensity": "Forte",
+          "keyRoadmapMeasures": [
+            "Refonte de la politique nationale du livre via la coédition public-privé (Produit 5.1)",
+            "Application coercitive des lois sur le droit d’auteur et lutte contre le piratage",
+            "Chèque Culture pour stimuler la fréquentation des librairies par les jeunes"
+          ]
+        },
+        {
+          "id": "sec-off-musique",
+          "officialName": "Musique",
+          "perimeterDescription": "Création musicale, interprétation, enregistrement sonore en studio, édition phonographique, fabrication d’instruments et distribution audio.",
+          "mappedObservatorySectors": [
+            "Musique, Spectacle vivant & Théâtre"
+          ],
+          "nat2009Codes": [
+            "NAT 90 (classe mixte)"
+          ],
+          "statisticalBlindSpots": "Revenus streaming, droits phonographiques et micro-structures invisibles dans NAT 2009.",
+          "publicFunding2019MillionTnd": 5.5,
+          "publicFunding2019SharePct": 12,
+          "roadmapIntensity": "Forte",
+          "keyRoadmapMeasures": [
+            "Élargissement de la redevance pour copie privée aux supports numériques (USB, mémoires, smartphones)",
+            "Renforcement de l’OTDAV et accords bilatéraux de réciprocité",
+            "Statut juridique et protection sociale de l’artiste"
+          ]
+        },
+        {
+          "id": "sec-off-arts-visuels",
+          "officialName": "Arts visuels",
+          "perimeterDescription": "Peinture, sculpture, gravure, photographie d’art, installations contemporaines et exploitation de galeries d’exposition.",
+          "mappedObservatorySectors": [
+            "Arts visuels & Plastiques"
+          ],
+          "nat2009Codes": [
+            "NAT 90 (classe mixte avec musique et spectacle vivant)"
+          ],
+          "statisticalBlindSpots": "Le code NAT 90 amalgame arts visuels, musique et spectacle vivant ; absence de ventilation de la valeur ajoutée propre.",
+          "publicFunding2019MillionTnd": 2,
+          "publicFunding2019SharePct": 4,
+          "roadmapIntensity": "Moyenne",
+          "keyRoadmapMeasures": [
+            "Aménagement d’ateliers d’artistes et de résidences de création sur le territoire (Produit 3.2)",
+            "Vulgarisation de la loi sur le mécénat culturel auprès du patronat et réactivation du FGIC (SOTUGAR)",
+            "Statut juridique du créateur (Produit 1.4) et assouplissement des achats publics d’œuvres/matériel d’art"
+          ]
+        },
+        {
+          "id": "sec-off-medias",
+          "officialName": "Médias audiovisuels",
+          "perimeterDescription": "Services de télévision, radiodiffusion hertzienne et par satellite, télédiffusion en ligne, services délinéarisés et podcasting.",
+          "mappedObservatorySectors": [
+            "Médias numériques & Podcast",
+            "Cinéma, Audiovisuel & Animation"
+          ],
+          "nat2009Codes": [
+            "NAT 60"
+          ],
+          "statisticalBlindSpots": "Nouveaux médias natifs (podcasts, webTV, streaming) peu captés par les nomenclatures anciennes.",
+          "publicFunding2019MillionTnd": null,
+          "publicFunding2019SharePct": null,
+          "roadmapIntensity": "Moyenne",
+          "keyRoadmapMeasures": [
+            "Soutien au développement de plateformes de streaming et médias délinéarisés tunisiens (Produit 3.3)",
+            "Numérisation des archives audiovisuelles nationales",
+            "Application des droits voisins et droits numériques via OTDAV"
+          ]
+        },
+        {
+          "id": "sec-off-jeux-video",
+          "officialName": "Jeux vidéo et interactivité",
+          "perimeterDescription": "Conception, développement de logiciels de jeux, production graphique et sonore, édition, distribution physique et jeux en ligne.",
+          "mappedObservatorySectors": [
+            "Jeux vidéo, e-Sport & XR"
+          ],
+          "nat2009Codes": [
+            "NAT 58.21 (restreint à l’édition électronique)"
+          ],
+          "statisticalBlindSpots": "Le code 58.21 restreint le jeu vidéo à l’édition électronique, occultant la programmation, le graphisme 3D et la distribution.",
+          "publicFunding2019MillionTnd": 0,
+          "publicFunding2019SharePct": 0,
+          "roadmapIntensity": "Moyenne",
+          "keyRoadmapMeasures": [
+            "Exclues des subventions MAC 2019 : intégration via incitations fiscales directes et Creative Act",
+            "Fonds d’investissement pour le développement des ICC (CDC + TICDCE)",
+            "Cursus diplômants dédiés : level designers, infographistes 3D, animateurs (Produit 4.3)"
+          ]
+        },
+        {
+          "id": "sec-off-design",
+          "officialName": "Design et services créatifs",
+          "perimeterDescription": "Design de produits industriels, design graphique, mode, stylisme, décoration d’intérieur et communication publicitaire.",
+          "mappedObservatorySectors": [
+            "Design, Mode & Métiers d'art"
+          ],
+          "nat2009Codes": [
+            "NAT 74.1 / NAT 73"
+          ],
+          "statisticalBlindSpots": "Filière exclue des aides directes MAC 2019 et dispersée entre plusieurs tutelles.",
+          "publicFunding2019MillionTnd": 0,
+          "publicFunding2019SharePct": 0,
+          "roadmapIntensity": "Réduite (tutelles externes)",
+          "keyRoadmapMeasures": [
+            "Accès aux incitations fiscales du Creative Act et au fonds CDC/TICDCE",
+            "Rapprochement potentiel avec l’artisanat (exclu du périmètre MAC) et l’industrie via l’APII"
+          ]
+        },
+        {
+          "id": "sec-off-architecture",
+          "officialName": "Architecture",
+          "perimeterDescription": "Activités d’architecture de bâtiments, aménagement urbain, architecture rurale, élaboration de plans et maîtrise d’œuvre.",
+          "mappedObservatorySectors": [
+            "Architecture & Urbanisme culturel"
+          ],
+          "nat2009Codes": [
+            "NAT 71.11"
+          ],
+          "statisticalBlindSpots": "Pilotée par des ordres professionnels autonomes ; faible intégration dans les statistiques MAC.",
+          "publicFunding2019MillionTnd": null,
+          "publicFunding2019SharePct": null,
+          "roadmapIntensity": "Réduite (tutelles externes)",
+          "keyRoadmapMeasures": [
+            "Synergie avec le code du patrimoine et les PPP de réhabilitation urbaine/patrimoniale"
+          ]
+        }
+      ],
+      "garEffects": [
+        {
+          "id": "effet-1",
+          "number": 1,
+          "title": "Un cadre institutionnel modernisé et favorisant le développement du secteur",
+          "totalActivities": 41,
+          "timelineDistribution": {
+            "y2022": 8,
+            "y2023": 25,
+            "y2025": 6,
+            "y2030": 2
+          },
+          "priorityDistribution": {
+            "p1": 11,
+            "p2": 28,
+            "p3": 2
+          },
+          "products": [
+            {
+              "code": "1.1",
+              "title": "Lois et décrets régissant les ICC modernisés et assouplis",
+              "keyMeasures": [
+                "Allègement et digitalisation des autorisations de tournage sous l’égide du CNCI",
+                "Modernisation du code du patrimoine pour autoriser les PPP",
+                "Assouplissement des marchés publics pour le matériel d’art et la restauration"
+              ],
+              "leadInstitutions": [
+                "MAC",
+                "CNCI",
+                "INP",
+                "Présidence du Gouvernement"
+              ]
+            },
+            {
+              "code": "1.2",
+              "title": "Cahiers des charges des filières améliorés et actualisés",
+              "keyMeasures": [
+                "Billetterie électronique centralisée et interconnectée obligatoire pour les salles/distributeurs de cinéma (CNCI)"
+              ],
+              "leadInstitutions": [
+                "MAC",
+                "CNCI"
+              ]
+            },
+            {
+              "code": "1.3",
+              "title": "ICC identifiées par les institutions de l'État et pilotées par des organisations dédiées",
+              "keyMeasures": [
+                "Adoption officielle de la nomenclature des 11 filières ICC (MAC, APII, INS)",
+                "Création d’une Direction Générale chargée des ICC (DGICC) au sein du MAC",
+                "Centralisation de la gestion cinématographique au CNCI"
+              ],
+              "leadInstitutions": [
+                "MAC",
+                "DGICC",
+                "APII",
+                "INS",
+                "CNCI"
+              ]
+            },
+            {
+              "code": "1.4",
+              "title": "Statut du créateur défini et reconnu juridiquement",
+              "keyMeasures": [
+                "Statut juridique de l’artiste inclusif avec couverture sociale, médicale et professionnelle"
+              ],
+              "leadInstitutions": [
+                "MAC",
+                "Ministère des Affaires Sociales"
+              ]
+            },
+            {
+              "code": "1.5",
+              "title": "Gestion publique des filières revue de manière à les développer",
+              "keyMeasures": [
+                "Contrats d’objectifs de 3 ans (renouvelables 1 fois) pour directeurs d’EPNA et grands festivals",
+                "Plafonnement des invitations gratuites à 10 % max de la jauge (ENPFMCA) et revalorisation tarifaire"
+              ],
+              "leadInstitutions": [
+                "MAC",
+                "EPNA",
+                "ENPFMCA"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "effet-2",
+          "number": 2,
+          "title": "Un accès au financement plus fluide et facilité pour les créateurs et porteurs de projet",
+          "totalActivities": 29,
+          "timelineDistribution": {
+            "y2022": 5,
+            "y2023": 10,
+            "y2025": 12,
+            "y2030": 2
+          },
+          "priorityDistribution": {
+            "p1": 8,
+            "p2": 17,
+            "p3": 4
+          },
+          "products": [
+            {
+              "code": "2.1",
+              "title": "Batterie d'outils d'incitation à l'investissement privé mise en place",
+              "keyMeasures": [
+                "Promulgation du « Creative Act » (crédits d’impôt, facilités de création et d’export)",
+                "Réactivation du Fonds de Garantie des Industries Culturelles (FGIC) géré par la SOTUGAR",
+                "Vulgarisation de la loi sur le mécénat culturel et incitations fiscales pour les jeux vidéo"
+              ],
+              "leadInstitutions": [
+                "Ministère des Finances",
+                "SOTUGAR",
+                "MAC"
+              ]
+            },
+            {
+              "code": "2.2",
+              "title": "Système d'aides et subventions restructuré pour plus d'efficacité, d'efficience et d'équité",
+              "keyMeasures": [
+                "Refonte des commissions d’attribution des ~50 M TND annuels",
+                "Séparation évaluation artistique vs contrôle financier et évaluation d’impact a posteriori"
+              ],
+              "leadInstitutions": [
+                "MAC",
+                "DGICC"
+              ]
+            },
+            {
+              "code": "2.3",
+              "title": "Sources de financement public des ICC diversifiées",
+              "keyMeasures": [
+                "Élargissement en loi de finances de la redevance copie privée aux supports numériques (USB, mémoires, smartphones)",
+                "Création du Fonds d’investissement pour le développement des ICC (CDC + Fonds TIC TICDCE)"
+              ],
+              "leadInstitutions": [
+                "Ministère des Finances",
+                "CDC",
+                "TICDCE",
+                "MAC"
+              ]
+            },
+            {
+              "code": "2.4",
+              "title": "Droits d'auteur préservés et gestion collective rendue plus efficace",
+              "keyMeasures": [
+                "Application coercitive de la loi sur la propriété littéraire et artistique (Intérieur, Justice, Commerce, Douanes)",
+                "Renforcement des prérogatives de l’OTDAV et accords bilatéraux de réciprocité"
+              ],
+              "leadInstitutions": [
+                "OTDAV",
+                "Présidence du Gouvernement",
+                "Intérieur",
+                "Justice",
+                "Commerce",
+                "Douanes"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "effet-3",
+          "number": 3,
+          "title": "Une infrastructure physique et digitale mise à niveau permettant d’exploiter le potentiel des ICC",
+          "totalActivities": 14,
+          "timelineDistribution": {
+            "y2022": 0,
+            "y2023": 6,
+            "y2025": 4,
+            "y2030": 4
+          },
+          "priorityDistribution": {
+            "p1": 2,
+            "p2": 9,
+            "p3": 3
+          },
+          "products": [
+            {
+              "code": "3.1",
+              "title": "Maisons de la culture adaptées pour une programmation riche et régulière dans les régions",
+              "keyMeasures": [
+                "Contractualisation et délégation de programmation avec artistes et associations locales"
+              ],
+              "leadInstitutions": [
+                "MAC",
+                "Délégations régionales",
+                "Associations locales"
+              ]
+            },
+            {
+              "code": "3.2",
+              "title": "Lieux culturels réaménagés, exploités à leur plein potentiel et mis à disposition des créateurs",
+              "keyMeasures": [
+                "Réouverture des salles de cinéma de proximité, ateliers d’artistes et résidences de création"
+              ],
+              "leadInstitutions": [
+                "MAC",
+                "Collectivités locales"
+              ]
+            },
+            {
+              "code": "3.3",
+              "title": "Œuvres culturelles et créatives numérisées et plateformes digitales créées",
+              "keyMeasures": [
+                "Numérisation des archives cinématographiques, audiovisuelles et scéniques",
+                "Plateforme numérique patrimoine et soutien aux plateformes tunisiennes de streaming/médias délinéarisés"
+              ],
+              "leadInstitutions": [
+                "MAC",
+                "CNCI",
+                "INP"
+              ]
+            },
+            {
+              "code": "3.4",
+              "title": "Transformation digitale de l'administration culturelle initiée",
+              "keyMeasures": [
+                "Informatisation intégrale des directions du MAC et dématérialisation des dossiers de subvention",
+                "Publication systématique d’indicateurs culturels en Open Data"
+              ],
+              "leadInstitutions": [
+                "MAC",
+                "DGICC"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "effet-4",
+          "number": 4,
+          "title": "Des métiers de la culture adaptés aux exigences actuelles et futures du marché du travail",
+          "totalActivities": 13,
+          "timelineDistribution": {
+            "y2022": 0,
+            "y2023": 2,
+            "y2025": 8,
+            "y2030": 3
+          },
+          "priorityDistribution": {
+            "p1": 0,
+            "p2": 10,
+            "p3": 3
+          },
+          "products": [
+            {
+              "code": "4.1",
+              "title": "Cursus de formation de base et diplômante améliorés pour combler les déficits techniques",
+              "keyMeasures": [
+                "Formation aux métiers en pénurie : conservateurs, restaurateurs, régisseurs son/lumière, VFX"
+              ],
+              "leadInstitutions": [
+                "MESRS",
+                "MAC"
+              ]
+            },
+            {
+              "code": "4.2",
+              "title": "Compétences entrepreneuriales et managériales des créateurs renforcées",
+              "keyMeasures": [
+                "Master professionnel en management culturel (MAC - MESRS)",
+                "Formation continue (business plans, levée de fonds, négociation bancaire)"
+              ],
+              "leadInstitutions": [
+                "MAC",
+                "MESRS",
+                "Ministère de la Formation Professionnelle"
+              ]
+            },
+            {
+              "code": "4.3",
+              "title": "Nouveaux métiers créatifs créés et professionnalisés par des filières adaptées",
+              "keyMeasures": [
+                "Cursus jeux vidéo (level designers, infographistes 3D, animateurs)",
+                "Professionnalisation de la régie de diffusion scénique (tourneurs, agents de diffusion)"
+              ],
+              "leadInstitutions": [
+                "MESRS",
+                "Ministère de la Formation Professionnelle"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "effet-5",
+          "number": 5,
+          "title": "Une scène culturelle dynamique favorisant l’exposition aux produits culturels",
+          "totalActivities": 11,
+          "timelineDistribution": {
+            "y2022": 1,
+            "y2023": 4,
+            "y2025": 6,
+            "y2030": 0
+          },
+          "priorityDistribution": {
+            "p1": 1,
+            "p2": 9,
+            "p3": 1
+          },
+          "products": [
+            {
+              "code": "5.1",
+              "title": "Partenariats et rencontres entre parties prenantes de l'écosystème encouragés",
+              "keyMeasures": [
+                "Plateformes de réseautage professionnel",
+                "Coédition entre institutions publiques et maisons d’édition privées"
+              ],
+              "leadInstitutions": [
+                "MAC",
+                "Éditeurs privés",
+                "Associations"
+              ]
+            },
+            {
+              "code": "5.2",
+              "title": "Exposition du public, et particulièrement des jeunes, aux produits culturels renforcée",
+              "keyMeasures": [
+                "Généralisation des clubs culturels et ciné-clubs scolaires (MAC - Ministère de l’Éducation)",
+                "Expérimentation et déploiement du « Chèque Culture » pour solvabiliser la demande jeune"
+              ],
+              "leadInstitutions": [
+                "MAC",
+                "Ministère de l'Éducation"
+              ]
+            }
+          ]
+        }
+      ],
+      "interinstitutionalDependencies": [
+        {
+          "id": "dep-finances",
+          "externalAuthority": "Ministère des Finances",
+          "criticalLevers": [
+            "Creative Act (crédits d’impôt)",
+            "Réactivation du FGIC",
+            "Redevance copie privée en loi de finances"
+          ],
+          "blockedProductsOrReforms": [
+            "Produit 2.1",
+            "Produit 2.3"
+          ],
+          "riskLevel": "Critique"
+        },
+        {
+          "id": "dep-regaliens",
+          "externalAuthority": "Présidence du Gouvernement & Ministères régaliens (Intérieur, Justice, Commerce, Douanes)",
+          "criticalLevers": [
+            "Application coercitive de la loi sur la propriété littéraire et artistique",
+            "Lutte contre le piratage",
+            "Coordination interministérielle"
+          ],
+          "blockedProductsOrReforms": [
+            "Produit 2.4",
+            "Pilotage global des 108 activités"
+          ],
+          "riskLevel": "Critique"
+        },
+        {
+          "id": "dep-ticdce",
+          "externalAuthority": "Ministère des Technologies de la Communication (TICDCE)",
+          "criticalLevers": [
+            "Co-gestion du fonds d’investissement ICC (avec CDC)",
+            "Aides jeux vidéo",
+            "Haut débit et plateformes digitales"
+          ],
+          "blockedProductsOrReforms": [
+            "Produit 2.3",
+            "Produit 3.3"
+          ],
+          "riskLevel": "Élevé"
+        },
+        {
+          "id": "dep-mesrs",
+          "externalAuthority": "Ministère de l'Enseignement Supérieur (MESRS) & Ministère de la Formation Professionnelle",
+          "criticalLevers": [
+            "Création du Master management culturel",
+            "Refonte des maquettes et cursus jeux vidéo / métiers techniques"
+          ],
+          "blockedProductsOrReforms": [
+            "Effet 4 (Produits 4.1, 4.2, 4.3)"
+          ],
+          "riskLevel": "Élevé"
+        }
+      ],
+      "methodologicalReservations": [
+        {
+          "id": "res-consult",
+          "category": "Biais de consultation",
+          "title": "Rédaction des fiches produits dans un cercle restreint",
+          "description": "Bien que l'enquête initiale 2021 ait touché 722 répondants, les fiches produits ont été arbitrées par 8 experts sectoriels et une dizaine de représentants du MAC. La consultation élargie aux acteurs régionaux et syndicaux reste à mener.",
+          "mitigationCondition": "Organiser le 3e cercle de validation avec l’écosystème décentralisé et les syndicats."
+        },
+        {
+          "id": "res-asym",
+          "category": "Couverture sectorielle",
+          "title": "Disparité d’intensité programmatique et exclusion de l’Artisanat",
+          "description": "Cinéma (CNCI), Patrimoine (INP/AMVPPC), Édition et Festivals concentrent l’essentiel des mesures ; Design et Architecture restent marginaux et l’Artisanat est exclu.",
+          "mitigationCondition": "Articuler la feuille de route avec les ordres professionnels et le Ministère du Tourisme/Artisanat."
+        },
+        {
+          "id": "res-inter",
+          "category": "Dépendance interinstitutionnelle",
+          "title": "Plus de 50 % des 108 activités dépendent de ministères externes au MAC",
+          "description": "Sans structure de coordination placée auprès du Chef du Gouvernement, les arbitrages fiscaux (Finances), sécuritaires (Intérieur/Douanes) ou académiques (MESRS) risquent le blocage.",
+          "mitigationCondition": "Instaurer une instance de gouvernance interministérielle de haut niveau."
+        },
+        {
+          "id": "res-stats",
+          "category": "Appareil statistique",
+          "title": "Divergences INS / RNE / MAC et opacité des codes NAT 2009 / CTP",
+          "description": "Le code NAT 90 mélange musique, arts visuels et spectacle vivant ; le code 58.21 réduit le jeu vidéo à l’édition électronique. Les chiffres sur entreprises actives et emploi formel divergent entre INS, RNE et MAC.",
+          "mitigationCondition": "Adopter officiellement la nomenclature des 11 filières (Produit 1.3) et créer la DGICC."
+        }
+      ],
+      "sourceAttribution": "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)",
+      "createdAt": "2026-11-28T19:08:00.000Z",
+      "updatedAt": "2026-11-28T19:08:00.000Z"
+    }
+  ]
+}

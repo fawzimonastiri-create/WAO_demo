@@ -1,0 +1,5122 @@
+{
+  "autoWeeklyEnabled": true,
+  "weeklyIntervalDays": 7,
+  "autoAddDiscoveredSources": true,
+  "nextScheduledRunAt": "2026-12-08T19:10:45.622Z",
+  "sources": [
+    {
+      "id": "src-finances-pap-rap-mac",
+      "name": "Ministère des Finances — Projets & Rapports Annuels de Performances (PAP/RAP)",
+      "url": "https://www.finances.gov.tn/fr/pap_rap",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation",
+        "Édition, Presse & Littérature",
+        "Musique, Spectacle vivant & Théâtre"
+      ],
+      "frequency": "Mensuel",
+      "status": "Actif",
+      "extractedCount": 0,
+      "notes": "Indicateurs de performance PAP/RAP pour les filières Arts, Livre, Patrimoine et Action Culturelle.",
+      "keywords": [
+        "pap",
+        "rap",
+        "indicateurs performance",
+        "mac"
+      ],
+      "discoveredFrom": "manual"
+    },
+    {
+      "id": "src-finances-fascicules-mac",
+      "name": "Ministère des Finances — Fascicules budgétaires Ministères",
+      "url": "https://www.finances.gov.tn/fr/budgets_ministeres",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Patrimoine culturel & Musées",
+        "Musique, Spectacle vivant & Théâtre"
+      ],
+      "frequency": "Mensuel",
+      "status": "Actif",
+      "extractedCount": 1,
+      "notes": "Dépôt officiel des fascicules budgétaires PDF détaillés par mission (Mission 21 Affaires Culturelles).",
+      "keywords": [
+        "fascicule budgétaire",
+        "loi de finances",
+        "affaires culturelles"
+      ],
+      "discoveredFrom": "manual"
+    },
+    {
+      "id": "src-openbudget-tunisie",
+      "name": "Open Budget Tunisie — Ministère des Finances (Mission 21 Culture)",
+      "url": "https://openbudget.finances.gov.tn/fr/where-does-the-money-go-lf-program/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Patrimoine culturel & Musées",
+        "Cinéma, Audiovisuel & Animation",
+        "Édition, Presse & Littérature",
+        "Musique, Spectacle vivant & Théâtre"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "Actif",
+      "extractedCount": 265,
+      "notes": "Portail national GBO (LOB 2019-15) : crédits votés, ouverts, ordonnancés et payés de la Mission Affaires Culturelles.",
+      "keywords": [
+        "open budget",
+        "gbo",
+        "mission 21",
+        "finances publiques"
+      ],
+      "discoveredFrom": "manual"
+    },
+    {
+      "id": "ws-01",
+      "name": "Ministère des Affaires Culturelles — Tunisie",
+      "url": "https://culture.gov.tn",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Patrimoine culturel & Musées",
+        "Arts visuels & Plastiques",
+        "Musique, Spectacle vivant & Théâtre"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "Actif",
+      "extractedCount": 0,
+      "notes": "Communiqués officiels, subventions et appels à projets du MAC",
+      "keywords": [
+        "subvention",
+        "MAC",
+        "appel à projets",
+        "DGICC",
+        "patrimoine"
+      ],
+      "discoveredFrom": "seed_2024",
+      "contentHash": "56b54d9180ce9da3",
+      "lastCollectionDate": "2026-11-28T23:52:43.029Z",
+      "lastStatusMessage": "Collecté (200)"
+    },
+    {
+      "id": "ws-02",
+      "name": "Centre National du Cinéma et de l'Image (CNCI)",
+      "url": "https://cnci.tn",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation",
+        "Jeux vidéo, e-Sport & XR"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "Actif",
+      "extractedCount": 1,
+      "notes": "Autorisations de tournage, fonds d’aide cinéma et jeux vidéo/XR",
+      "keywords": [
+        "CNCI",
+        "cinéma",
+        "tournage",
+        "billetterie",
+        "jeux vidéo",
+        "XR",
+        "cnci"
+      ],
+      "discoveredFrom": "seed_2024",
+      "contentHash": "19c096723480cb74",
+      "lastCollectionDate": "2026-11-28T23:52:43.029Z",
+      "lastStatusMessage": "Collecté (200)"
+    },
+    {
+      "id": "ws-03",
+      "name": "Creative Tunisia (ONUDI / Union Européenne)",
+      "url": "https://creativetunisia.tn",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Mensuel",
+      "status": "Actif",
+      "extractedCount": 1,
+      "notes": "Clusters design, mode et artisanat d’art en Tunisie",
+      "keywords": [
+        "design",
+        "mode",
+        "cluster",
+        "artisanat d’art",
+        "export",
+        "artisanat"
+      ],
+      "discoveredFrom": "seed_2024",
+      "contentHash": "883500d3e9e819f8",
+      "lastCollectionDate": "2026-11-28T23:52:43.029Z",
+      "lastStatusMessage": "Collecté (200)"
+    },
+    {
+      "id": "ws-04",
+      "name": "Office National de l'Artisanat Tunisien (ONAT)",
+      "url": "https://artisanat.nat.tn",
+      "sourceType": "Annuaire / Répertoire",
+      "sectors": [
+        "Design, Mode & Métiers d'art",
+        "Patrimoine culturel & Musées"
+      ],
+      "frequency": "Mensuel",
+      "status": "Actif",
+      "extractedCount": 0,
+      "notes": "Répertoire artisans et coopératives (frontière ICC / Tourisme)",
+      "keywords": [
+        "artisanat",
+        "ONAT",
+        "coopérative",
+        "métiers d’art"
+      ],
+      "discoveredFrom": "seed_2024",
+      "contentHash": "1aed987a66271a3c",
+      "lastCollectionDate": "2026-11-28T23:52:43.029Z",
+      "lastStatusMessage": "Collecté (200)"
+    },
+    {
+      "id": "ws-05",
+      "name": "Inkyfada Media & Lab",
+      "url": "https://inkyfada.com",
+      "sourceType": "Média spécialisé",
+      "sectors": [
+        "Médias numériques & Podcast",
+        "Édition, Presse & Littérature"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "Actif",
+      "extractedCount": 1,
+      "notes": "Médias numériques, podcasts et enquêtes culturelles",
+      "keywords": [
+        "podcast",
+        "média numérique",
+        "journalisme",
+        "édition"
+      ],
+      "discoveredFrom": "seed_2024",
+      "contentHash": "d966d72cd4fa34d2",
+      "lastCollectionDate": "2026-11-28T23:52:44.810Z",
+      "lastStatusMessage": "Collecté (200)"
+    },
+    {
+      "id": "ws-06",
+      "name": "Agence de Mise en Valeur du Patrimoine (AMVPPC)",
+      "url": "https://patrimoine-tunisie.com",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel"
+      ],
+      "frequency": "Mensuel",
+      "status": "Erreur de connexion",
+      "extractedCount": 0,
+      "notes": "Sites archéologiques, musées et PPP patrimoniaux",
+      "keywords": [
+        "AMVPPC",
+        "patrimoine",
+        "musée",
+        "archéologie",
+        "restauration"
+      ],
+      "discoveredFrom": "seed_2024",
+      "lastStatusMessage": "fetch failed",
+      "lastCollectionDate": "2026-11-28T23:52:44.810Z"
+    },
+    {
+      "id": "ws-07",
+      "name": "Flux RSS Culture Tunisie Numérique",
+      "url": "https://tunisienumerique.com/feed/culture",
+      "sourceType": "Flux RSS",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Musique, Spectacle vivant & Théâtre",
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "Erreur de connexion",
+      "extractedCount": 0,
+      "notes": "Flux RSS automatisé d’actualités culturelles et festivals en Tunisie",
+      "keywords": [
+        "festival",
+        "exposition",
+        "cinéma",
+        "théâtre",
+        "culture"
+      ],
+      "discoveredFrom": "seed_2024",
+      "lastStatusMessage": "Contenu binaire ou média ignoré (image/jpeg)",
+      "lastCollectionDate": "2026-11-28T23:52:44.810Z"
+    },
+    {
+      "id": "ws-08",
+      "name": "OTDAV — Organisme Tunisien des Droits d’Auteur et des Droits Voisins",
+      "url": "https://www.otdav.tn",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "Erreur de connexion",
+      "extractedCount": 0,
+      "notes": "Propriété intellectuelle, copie privée et gestion collective des droits",
+      "keywords": [
+        "OTDAV",
+        "droits d’auteur",
+        "copie privée",
+        "piratage",
+        "propriété intellectuelle"
+      ],
+      "discoveredFrom": "catalogue_tfanen",
+      "lastStatusMessage": "fetch failed",
+      "lastCollectionDate": "2026-11-29T12:29:51.016Z"
+    },
+    {
+      "id": "ws-09",
+      "name": "Institut National du Patrimoine (INP)",
+      "url": "https://www.inp2020.tn",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel"
+      ],
+      "frequency": "Mensuel",
+      "status": "Actif",
+      "extractedCount": 1,
+      "notes": "Inventaire scientifique, conservation et restauration du patrimoine",
+      "keywords": [
+        "INP",
+        "patrimoine",
+        "conservation",
+        "restauration",
+        "monument",
+        "inp"
+      ],
+      "discoveredFrom": "catalogue_tfanen",
+      "contentHash": "a55975c4ecc8fa7b",
+      "lastCollectionDate": "2026-11-28T23:52:52.155Z",
+      "lastStatusMessage": "Collecté (200)"
+    },
+    {
+      "id": "ws-10",
+      "name": "Fondation Kamel Lazaar — B7L9 Art Station",
+      "url": "https://www.kamelazaarfoundation.org",
+      "sourceType": "Plateforme événementielle",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Tiers-lieux & Fablabs culturels"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "Erreur de connexion",
+      "extractedCount": 0,
+      "notes": "Résidences d’artistes, expositions contemporaines et bourses de création",
+      "keywords": [
+        "B7L9",
+        "résidence",
+        "art contemporain",
+        "bourse",
+        "exposition"
+      ],
+      "discoveredFrom": "catalogue_tfanen",
+      "lastStatusMessage": "fetch failed",
+      "lastCollectionDate": "2026-11-28T23:52:52.155Z"
+    },
+    {
+      "id": "ws-11",
+      "name": "L'Art Rue & Dream City Tunis",
+      "url": "https://www.lartrue.org",
+      "sourceType": "Plateforme événementielle",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Musique, Spectacle vivant & Théâtre",
+        "Tiers-lieux & Fablabs culturels"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "Actif",
+      "extractedCount": 1,
+      "notes": "Biennale Dream City, résidences urbaines et médiation territoriale",
+      "keywords": [
+        "Dream City",
+        "L’Art Rue",
+        "résidence",
+        "espace public",
+        "spectacle vivant",
+        "festival"
+      ],
+      "discoveredFrom": "catalogue_tfanen",
+      "contentHash": "2bbf021019ec7cac",
+      "lastCollectionDate": "2026-11-28T23:52:52.155Z",
+      "lastStatusMessage": "Collecté (200)"
+    },
+    {
+      "id": "ws-12",
+      "name": "Institut Français de Tunisie (IFT)",
+      "url": "https://www.institutfrancais-tunisie.com",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Édition, Presse & Littérature",
+        "Cinéma, Audiovisuel & Animation",
+        "Arts visuels & Plastiques",
+        "Musique, Spectacle vivant & Théâtre"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "Actif",
+      "extractedCount": 0,
+      "notes": "Appels à projets coopération, résidences et programmation culturelle",
+      "keywords": [
+        "appel à projets",
+        "coopération",
+        "résidence",
+        "livre",
+        "festival"
+      ],
+      "discoveredFrom": "catalogue_tfanen",
+      "contentHash": "9fa0166fb8a1bd5a",
+      "lastCollectionDate": "2026-11-28T23:52:52.155Z",
+      "lastStatusMessage": "Collecté (200)"
+    },
+    {
+      "id": "ws-13",
+      "name": "Caisse des Dépôts et Consignations (CDC Tunisie)",
+      "url": "https://www.cdc.tn",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Mensuel",
+      "status": "Erreur de connexion",
+      "extractedCount": 0,
+      "notes": "Fonds d’investissement ICC (CDC + TICDCE) et financement de startups créatives",
+      "keywords": [
+        "CDC",
+        "TICDCE",
+        "fonds d’investissement",
+        "financement",
+        "startup"
+      ],
+      "discoveredFrom": "catalogue_tfanen",
+      "lastStatusMessage": "fetch failed",
+      "lastCollectionDate": "2026-11-28T23:52:59.723Z"
+    },
+    {
+      "id": "ws-14",
+      "name": "SOTUGAR — Garantie Bancaire & FGIC",
+      "url": "https://www.sotugar.com.tn",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation",
+        "Jeux vidéo, e-Sport & XR",
+        "Édition, Presse & Littérature"
+      ],
+      "frequency": "Mensuel",
+      "status": "Actif",
+      "extractedCount": 0,
+      "notes": "Fonds de Garantie des Industries Culturelles (FGIC) et accès au crédit",
+      "keywords": [
+        "SOTUGAR",
+        "FGIC",
+        "garantie",
+        "crédit bancaire",
+        "PME"
+      ],
+      "discoveredFrom": "catalogue_tfanen",
+      "contentHash": "d84553dbe06c3257",
+      "lastCollectionDate": "2026-11-28T23:52:59.723Z",
+      "lastStatusMessage": "Collecté (200)"
+    },
+    {
+      "id": "ws-15",
+      "name": "Tekiano Culture — Flux RSS",
+      "url": "https://www.tekiano.com/category/culture/feed/",
+      "sourceType": "Flux RSS",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "Actif",
+      "extractedCount": 0,
+      "notes": "Veille média tunisienne sur culture, tech créative, gaming et festivals",
+      "keywords": [
+        "festival",
+        "gaming",
+        "cinéma",
+        "concert",
+        "exposition",
+        "appel à projets"
+      ],
+      "discoveredFrom": "catalogue_tfanen",
+      "contentHash": "686a2b1ce2f9fea8",
+      "lastCollectionDate": "2026-11-28T23:52:59.723Z",
+      "lastStatusMessage": "Collecté (200)"
+    },
+    {
+      "id": "ws-16",
+      "name": "Webdo Culture — Flux RSS",
+      "url": "https://www.webdo.tn/fr/rubrique/culture/feed",
+      "sourceType": "Flux RSS",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Patrimoine culturel & Musées",
+        "Édition, Presse & Littérature"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "Actif",
+      "extractedCount": 0,
+      "notes": "Actualités culturelles, patrimoine, expositions et salons du livre",
+      "keywords": [
+        "culture",
+        "patrimoine",
+        "livre",
+        "exposition",
+        "JCC",
+        "JTC"
+      ],
+      "discoveredFrom": "catalogue_tfanen",
+      "contentHash": "29a27f7a9420d487",
+      "lastCollectionDate": "2026-11-28T23:52:59.723Z",
+      "lastStatusMessage": "Collecté (200)"
+    },
+    {
+      "id": "ws-auto-1795909977308-mj0",
+      "name": "KAMELLAZAARFOUNDATION (kamellazaarfoundation.org)",
+      "url": "https://kamellazaarfoundation.org",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Musique, Spectacle vivant & Théâtre",
+        "Tiers-lieux & Fablabs culturels",
+        "Cinéma, Audiovisuel & Animation",
+        "Édition, Presse & Littérature",
+        "Design, Mode & Métiers d'art",
+        "Architecture & Urbanisme culturel",
+        "Patrimoine culturel & Musées"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "Actif",
+      "extractedCount": 0,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [
+        "résidence",
+        "exposition",
+        "b7l9",
+        "art contemporain"
+      ],
+      "discoveredFrom": "actor_registry",
+      "contentHash": "9f0fe8e4ec9e3934",
+      "lastCollectionDate": "2026-11-28T23:53:20.452Z",
+      "lastStatusMessage": "Collecté (200)"
+    },
+    {
+      "id": "ws-auto-1795909977374-g4r",
+      "name": "CMAM (cmam.tn)",
+      "url": "https://cmam.tn",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel",
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "Actif",
+      "extractedCount": 1,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [
+        "patrimoine",
+        "musique",
+        "concert"
+      ],
+      "discoveredFrom": "actor_registry",
+      "contentHash": "ff42895b94f0c7c8",
+      "lastCollectionDate": "2026-11-28T23:53:20.452Z",
+      "lastStatusMessage": "Collecté (200)"
+    },
+    {
+      "id": "ws-auto-1795909977433-ndg",
+      "name": "POLYSMART (polysmart.tn)",
+      "url": "https://polysmart.tn",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art",
+        "Architecture & Urbanisme culturel",
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Patrimoine culturel & Musées"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "Erreur de connexion",
+      "extractedCount": 0,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [
+        "design",
+        "jeux vidéo",
+        "3d",
+        "gaming"
+      ],
+      "discoveredFrom": "actor_registry",
+      "lastStatusMessage": "fetch failed",
+      "lastCollectionDate": "2026-11-28T23:53:20.452Z"
+    },
+    {
+      "id": "ws-auto-1795909977513-nj0",
+      "name": "DJERBAHOOD (djerbahood.com)",
+      "url": "https://djerbahood.com",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Design, Mode & Métiers d'art",
+        "Architecture & Urbanisme culturel",
+        "Patrimoine culturel & Musées"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "Actif",
+      "extractedCount": 1,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [
+        "musée",
+        "monument"
+      ],
+      "discoveredFrom": "actor_registry",
+      "contentHash": "296f9e9c4339e6d4",
+      "lastCollectionDate": "2026-11-28T23:53:20.452Z",
+      "lastStatusMessage": "Collecté (200)"
+    },
+    {
+      "id": "ws-auto-1795909977592-usf",
+      "name": "CCIH (ccih.tn)",
+      "url": "https://ccih.tn",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Musique, Spectacle vivant & Théâtre",
+        "Tiers-lieux & Fablabs culturels",
+        "Cinéma, Audiovisuel & Animation",
+        "Édition, Presse & Littérature",
+        "Design, Mode & Métiers d'art",
+        "Architecture & Urbanisme culturel",
+        "Patrimoine culturel & Musées"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "Erreur de connexion",
+      "extractedCount": 0,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [
+        "résidence",
+        "festival",
+        "architecture",
+        "théâtre"
+      ],
+      "discoveredFrom": "actor_registry",
+      "lastStatusMessage": "fetch failed",
+      "lastCollectionDate": "2026-11-28T23:53:21.306Z"
+    },
+    {
+      "id": "ws-auto-1795909977663-fpx",
+      "name": "CREATIVESFAX (creativesfax.org)",
+      "url": "https://creativesfax.org",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel",
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "Erreur de connexion",
+      "extractedCount": 0,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [
+        "patrimoine",
+        "3d",
+        "audiovisuel",
+        "incubateur"
+      ],
+      "discoveredFrom": "actor_registry",
+      "lastStatusMessage": "fetch failed",
+      "lastCollectionDate": "2026-11-28T23:53:21.306Z"
+    },
+    {
+      "id": "ws-auto-1795909977730-igu",
+      "name": "ELTEATRO (elteatro.net)",
+      "url": "https://elteatro.net",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Design, Mode & Métiers d'art",
+        "Architecture & Urbanisme culturel",
+        "Patrimoine culturel & Musées"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "Actif",
+      "extractedCount": 0,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [
+        "exposition",
+        "théâtre",
+        "scénique"
+      ],
+      "discoveredFrom": "actor_registry",
+      "contentHash": "882aee78c7ce631f",
+      "lastCollectionDate": "2026-11-28T23:53:21.306Z",
+      "lastStatusMessage": "Collecté (200)"
+    },
+    {
+      "id": "ws-auto-1795909977987-gui",
+      "name": "FESTIVALELJEM (festivaleljem.tn)",
+      "url": "https://festivaleljem.tn",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Musique, Spectacle vivant & Théâtre",
+        "Cinéma, Audiovisuel & Animation",
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel",
+        "Arts visuels & Plastiques",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "Actif",
+      "extractedCount": 1,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [
+        "festival",
+        "patrimoine",
+        "musique",
+        "concert",
+        "théâtre"
+      ],
+      "discoveredFrom": "actor_registry",
+      "contentHash": "281e0444f76bcdcc",
+      "lastCollectionDate": "2026-11-28T23:53:21.306Z",
+      "lastStatusMessage": "Collecté (200)"
+    },
+    {
+      "id": "ws-auto-1795909978064-mt5",
+      "name": "SICCAVENERIA (siccaveneria.org)",
+      "url": "https://siccaveneria.org",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel",
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Design, Mode & Métiers d'art",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "Erreur de connexion",
+      "extractedCount": 0,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [
+        "patrimoine",
+        "scénographie",
+        "3d",
+        "monument",
+        "archéolog"
+      ],
+      "discoveredFrom": "actor_registry",
+      "lastStatusMessage": "fetch failed",
+      "lastCollectionDate": "2026-11-28T23:53:22.081Z"
+    },
+    {
+      "id": "ws-auto-1795909978129-gez",
+      "name": "PATRIMOINE-SEJNANE (patrimoine-sejnane.tn)",
+      "url": "https://patrimoine-sejnane.tn",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art",
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "Erreur de connexion",
+      "extractedCount": 0,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [
+        "mode",
+        "patrimoine",
+        "céramique"
+      ],
+      "discoveredFrom": "actor_registry",
+      "lastStatusMessage": "fetch failed",
+      "lastCollectionDate": "2026-11-28T23:53:22.081Z"
+    },
+    {
+      "id": "ws-auto-1795909978198-a8d",
+      "name": "ICH.UNESCO (ich.unesco.org)",
+      "url": "https://ich.unesco.org/fr/RL/les-savoir-faire-lies-a-la-poterie-des-femmes-de-sejnane-01415",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art",
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "Actif",
+      "extractedCount": 1,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [
+        "mode",
+        "patrimoine",
+        "céramique"
+      ],
+      "discoveredFrom": "actor_registry",
+      "contentHash": "0fa008b440f79531",
+      "lastCollectionDate": "2026-11-28T23:53:22.081Z",
+      "lastStatusMessage": "Collecté (200)"
+    },
+    {
+      "id": "ws-imp-1795911264587-wk2",
+      "name": "1 à 4 salariés (nirvanaedition.com)",
+      "url": "https://nirvanaedition.com/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Édition, Presse & Littérature"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795911266779-7nt",
+      "name": "1 à 4 salariés (contemporaryand.com)",
+      "url": "https://contemporaryand.com/fr/c-and-magazine/texts/mapping-literary-circuits-with-bao-books-in-tunis-and-cairo?utm_source=chatgpt.com",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795911267290-p7p",
+      "name": "1 à 4 salariés (facebook.com)",
+      "url": "https://www.facebook.com/aminaedition/?locale=ar_AR",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Édition, Presse & Littérature"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795911268152-wy2",
+      "name": "1 à 4 salariés (arthephage.com)",
+      "url": "https://arthephage.com/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Édition, Presse & Littérature"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795954376107-eik",
+      "name": "Studio Carthage XR (carthage-xr.tn)",
+      "url": "https://carthage-xr.tn",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Jeux vidéo, e-Sport & XR"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990589885-e0m",
+      "name": "BNT (bibliotheque.nat.tn)",
+      "url": "https://www.bibliotheque.nat.tn/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Édition, Presse & Littérature"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990597408-ksq",
+      "name": "ITT (itrat.nat.tn)",
+      "url": "https://www.itrat.nat.tn/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Édition, Presse & Littérature"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609217-4uz",
+      "name": "Safahat (safahat.tn)",
+      "url": "https://www.safahat.tn/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Édition, Presse & Littérature"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609983-in2",
+      "name": "Madbox Madbox Studios (godolphin-films.com)",
+      "url": "http://www.godolphin-films.com/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609983-qhj",
+      "name": "CinéMadart (pathe.com)",
+      "url": "https://pathe.com",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609985-kqh",
+      "name": "École supérieure de l'audiovisuel et du cinéma de Gammarth (naasnetwork.org)",
+      "url": "https://naasnetwork.org",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609985-7kh",
+      "name": "CUACS (ooun.rnu.tn)",
+      "url": "https://www.ooun.rnu.tn/web/fr/culture.html",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609985-dmd",
+      "name": "EL Teatro (elteatrotunis.com)",
+      "url": "https://elteatrotunis.com/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Musique, Spectacle vivant & Théâtre"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609985-rxb",
+      "name": "Le 4ème Art (theatrenational.tn)",
+      "url": "http://www.theatrenational.tn/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609986-y49",
+      "name": "L’artisto (lartisto.net)",
+      "url": "http://lartisto.net/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Musique, Spectacle vivant & Théâtre"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609986-muo",
+      "name": "Be Actor Studio (beactorstudio.com)",
+      "url": "https://beactorstudio.com",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Musique, Spectacle vivant & Théâtre"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609986-row",
+      "name": "Espace Carmen (carmen.tn)",
+      "url": "https://carmen.tn/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Musique, Spectacle vivant & Théâtre"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609986-wmc",
+      "name": "IKAA – École de musique et de danse (ikaa-ecole.com)",
+      "url": "https://www.ikaa-ecole.com/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Musique, Spectacle vivant & Théâtre"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609986-5sd",
+      "name": "Urban Dance (urbandance.tn)",
+      "url": "https://www.urbandance.tn/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Musique, Spectacle vivant & Théâtre"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609986-by1",
+      "name": "FTDAP (ftdanse.tn)",
+      "url": "https://www.ftdanse.tn/fr/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Musique, Spectacle vivant & Théâtre"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "Actif",
+      "extractedCount": 1,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": [
+        "danse"
+      ],
+      "contentHash": "61dde778d6c06583",
+      "lastCollectionDate": "2026-12-01T19:10:43.780Z",
+      "lastStatusMessage": "Collecté (200)"
+    },
+    {
+      "id": "ws-imp-1795990609986-4k8",
+      "name": "JMC (jmc.tn)",
+      "url": "https://jmc.tn/?utm",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Musique, Spectacle vivant & Théâtre"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609986-y89",
+      "name": "Association Hasdrubal pour la Culture et les Arts Mohamed Amouri (associationhasdrubal.org)",
+      "url": "https://associationhasdrubal.org",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Musique, Spectacle vivant & Théâtre"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609986-qz8",
+      "name": "Tabarka Jazz Festival (Festival international de jazz de Tabarka) (tap.info.tn)",
+      "url": "https://www.tap.info.tn/?utm",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Musique, Spectacle vivant & Théâtre"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609987-r2n",
+      "name": "Monastir jazz (jazzday.com)",
+      "url": "https://jazzday.com/listing/monastir-plays-jazz/?utm",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Musique, Spectacle vivant & Théâtre"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609987-ztu",
+      "name": "Jazz a carthage (jazzacarthage.com)",
+      "url": "https://jazzacarthage.com/?utm",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Musique, Spectacle vivant & Théâtre"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609987-34s",
+      "name": "دار العود التونسي (dareloud.tn)",
+      "url": "https://dareloud.tn/?utm",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Musique, Spectacle vivant & Théâtre"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609988-nwi",
+      "name": "Cera concept (cera-concept.com)",
+      "url": "https://cera-concept.com/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609988-37l",
+      "name": "Lik'Art (lik-art.com)",
+      "url": "https://www.lik-art.com/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609988-fup",
+      "name": "ISBAT (isbat.rnu.tn)",
+      "url": "https://www.isbat.rnu.tn",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609988-pzt",
+      "name": "ESSTED (essted.rnu.tn)",
+      "url": "https://essted.rnu.tn",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609988-dw2",
+      "name": "Ceramica+ (ceramicaplus.tn)",
+      "url": "https://ceramicaplus.tn/specialiste-de-poterie-nabeul/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609988-sk3",
+      "name": "Slama Poterie (poterieslama.com)",
+      "url": "https://www.poterieslama.com/poterie-slama/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609988-2ob",
+      "name": "ceramic cafe studio (ceramicstudio.art)",
+      "url": "https://ceramicstudio.art/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609988-byn",
+      "name": "warachet studio (warachet.com)",
+      "url": "https://www.warachet.com/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609988-dwc",
+      "name": "AJ Ceramic studio (instagram.com)",
+      "url": "https://www.instagram.com/aj_ceramic_studio/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609988-z1d",
+      "name": "Ekho Design (ekhodesign.net)",
+      "url": "https://ekhodesign.net/contact/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609988-7s9",
+      "name": "El Houch Concept Store (elhouch.com)",
+      "url": "https://elhouch.com/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609988-zef",
+      "name": "ArtiCrea (articrea.tn)",
+      "url": "https://articrea.tn/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609988-pel",
+      "name": "L'artisanat de la Medina (artisansdelamedina.com)",
+      "url": "https://www.artisansdelamedina.com/products",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609988-ov2",
+      "name": "ART CHIPEL Concept store (artchipel.tn)",
+      "url": "https://artchipel.tn/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609988-lld",
+      "name": "AMVPPC (patrimoinedetunisie.com.tn)",
+      "url": "https://www.patrimoinedetunisie.com.tn/accueil/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Patrimoine culturel & Musées"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609988-ttu",
+      "name": "ANT (archives.nat.tn)",
+      "url": "https://www.archives.nat.tn/fr/contact/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Patrimoine culturel & Musées"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609988-8cu",
+      "name": "AC (carthagina.org)",
+      "url": "https://carthagina.org/?utm",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Patrimoine culturel & Musées"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609988-gt4",
+      "name": "ACC (jamaity.org)",
+      "url": "https://jamaity.org/association/association-les-amis-de-carthage/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Patrimoine culturel & Musées"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609988-ngm",
+      "name": "ISMPT (ismpt.rnu.tn)",
+      "url": "http://www.ismpt.rnu.tn/?utm",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Patrimoine culturel & Musées"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609988-169",
+      "name": "Musée archéologique de Sousse (whc.unesco.org)",
+      "url": "https://whc.unesco.org/fr/soc/4262/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Patrimoine culturel & Musées"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609988-iri",
+      "name": "Musée archéologique de Nabeul (lequotidien.com.tn)",
+      "url": "https://www.lequotidien.com.tn/fr/culture/9905-programme-ramadanesque-de-l-amvppc-quand-les-musees-et-les-livres-dialoguent-sous-les-etoiles",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Patrimoine culturel & Musées"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609988-hgs",
+      "name": "Musée national d’art islamique de Raqqada (shs.cairn.info)",
+      "url": "https://shs.cairn.info/les-musees-au-maghreb-et-leurs-publics--9782110089861-page-77?lang=fr",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Patrimoine culturel & Musées"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609988-hkv",
+      "name": "Musée des arts et traditions populaires de Monastir (unesdoc.unesco.org)",
+      "url": "https://unesdoc.unesco.org/ark:/48223/pf0000214646",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Patrimoine culturel & Musées"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609988-ia5",
+      "name": "Musée islamique du Ribat de Monastir (tap.info.tn)",
+      "url": "https://www.tap.info.tn/fr/Portail-%C3%A0-la-Une-FR-top/15200399-journ%C3%A9e",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Patrimoine culturel & Musées"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609988-j7e",
+      "name": "Musée archéologique d'El Jem (news.gnet.tn)",
+      "url": "https://news.gnet.tn/preservation-et-mise-en-valeur-du-colisee-del-jem/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Patrimoine culturel & Musées"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609988-adv",
+      "name": "Musée archéologique de Sbeïtla (webmanagercenter.com)",
+      "url": "https://www.webmanagercenter.com/2026/03/04/562667/patrimoine-et-memoire-nationale-moussamarat-tourathiya-investit-les-musees-de-sfax-tunis-sbeitla-et-mahdia/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Patrimoine culturel & Musées"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609988-66m",
+      "name": "Musée du Patrimoine Traditionnel de Djerba (shs.cairn.info)",
+      "url": "https://shs.cairn.info/article/LDF_JELID_2013_01_0043/pdf?lang=fr",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Patrimoine culturel & Musées"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-ukb",
+      "name": "ENPFMCA (enpfmca.gov.tn)",
+      "url": "http://www.enpfmca.gov.tn/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Musique, Spectacle vivant & Théâtre"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-qa2",
+      "name": "Jaou (jaou.tn)",
+      "url": "https://jaou.tn/page/about-us?menu=2",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Arts visuels & Plastiques"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-9f7",
+      "name": "Selma Feriani Gallery (selmaferiani.com)",
+      "url": "https://www.selmaferiani.com/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Arts visuels & Plastiques"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-ix3",
+      "name": "Elmarsa Gallery (Galerie El Marsa) (galerielmarsa.com)",
+      "url": "https://www.galerielmarsa.com/fr/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Arts visuels & Plastiques"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-gsy",
+      "name": "AGorgi (agorgi.com)",
+      "url": "https://agorgi.com/fr/accueil-2/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Arts visuels & Plastiques"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-emh",
+      "name": "Musk and Amber Gallery (baitik.com)",
+      "url": "https://baitik.com/annuaire/musk-and-amber-gallery/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Arts visuels & Plastiques"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-w5q",
+      "name": "32Bis (managers.tn)",
+      "url": "https://managers.tn/2022/02/17/le-32bis-nouveau-centre-dart-contemporain-a-tunis-lance-son-exposition-wird/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Arts visuels & Plastiques"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-9gw",
+      "name": "TGM (tgmgallery.com)",
+      "url": "https://tgmgallery.com/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Arts visuels & Plastiques"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-c9r",
+      "name": "DADA-19 (tunis.events)",
+      "url": "https://tunis.events/venues/M3NoY8/galerie-dada-19",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Musique, Spectacle vivant & Théâtre"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-x44",
+      "name": "INTERFERENCE (intunis.net)",
+      "url": "https://intunis.net/about/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Musique, Spectacle vivant & Théâtre"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-1h5",
+      "name": "Lab619 (nawaat.org)",
+      "url": "https://nawaat.org/2013/03/23/lab-619-trimestriel-tunisien-de-bandes-dessinees-anatomie-dun-nouveau-ne/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Arts visuels & Plastiques"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-ec5",
+      "name": "Fondation Rambourg (startup.gov.tn)",
+      "url": "https://startup.gov.tn/fr/node/123",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Arts visuels & Plastiques"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-94x",
+      "name": "CNAV (lequotidien.com.tn)",
+      "url": "https://www.lequotidien.com.tn/fr/culture/7354-au-centre-national-d-art-vivant-de-tunis-le-belvedere-plongee-dans-l-univers-vivifiant-d-un-artiste-singulier",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Arts visuels & Plastiques"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-yv8",
+      "name": "ARTIDO NETWORK (instagram.com)",
+      "url": "https://www.instagram.com/artidonetwork/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-shk",
+      "name": "TBWA (entreprises-magazine.com)",
+      "url": "https://www.entreprises-magazine.com/tbwapoint-carre-lagence-de-la-disruption-ou-comment-faire-de-la-rupture-une-strategie-dinnovation/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Arts visuels & Plastiques"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-uqw",
+      "name": "Groupe Impact – Groupe tunisien de communication et de publicité. (groupeimpact.com)",
+      "url": "https://www.groupeimpact.com",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-ikw",
+      "name": "5 Sens Advertising (5sens.tn)",
+      "url": "https://5sens.tn/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-sme",
+      "name": "Digital Syndrom (digitalsyndrom.net)",
+      "url": "https://www.digitalsyndrom.net/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-x95",
+      "name": "MEDIANET (medianet-group.com)",
+      "url": "https://www.medianet-group.com/fr/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Médias numériques & Podcast"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-n71",
+      "name": "iPixelP (ipixelp.com)",
+      "url": "https://www.ipixelp.com/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-cc0",
+      "name": "Sans Parachute Production. (sans-parachute.com)",
+      "url": "https://sans-parachute.com/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-9n6",
+      "name": "Please Films (pleasefilms.com)",
+      "url": "https://pleasefilms.com/ https://pleasefilms.com/portfolio/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Arts visuels & Plastiques"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-qt2",
+      "name": "IBComProd (ibcomprod.com)",
+      "url": "https://ibcomprod.com/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-vus",
+      "name": "SVP (svp-tunisia.com)",
+      "url": "https://svp-tunisia.com/ https://africultures.com/structures/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-fcs",
+      "name": "Mosaïque FM (mosaiquefm.net)",
+      "url": "https://www.mosaiquefm.net/ https://haica.tn/fr/project-details/mosaique-fm/ https://tunisia.mom-gmr.org/fr/medias/detail/outlet/mosaique-fm/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-c6z",
+      "name": "IFM (Ibtissama FM). (haica.tn)",
+      "url": "https://haica.tn/fr/project-details/radio-ifm/ https://tunisia.mom-gmr.org/fr/medias/detail/outlet/ifm/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-xoh",
+      "name": "ETT – Établissement de la Télévision Tunisienne. (tunisiatv.tn)",
+      "url": "https://www.tunisiatv.tn/ https://tunisia.mom-gmr.org/fr/medias/detail/outlet/al-watanya-i/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-3w8",
+      "name": "Nessma TV / Nessma El Jadida (nessma.tv)",
+      "url": "https://www.nessma.tv/fr https://tunisia.mom-gmr.org/fr/medias/detail/outlet/nessma-tv/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-j4o",
+      "name": "Attessia TV (التاسعة) (tunisia.mom-gmr.org)",
+      "url": "https://tunisia.mom-gmr.org/fr/medias/detail/outlet/attessia-tv/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-kof",
+      "name": "FTTH (ftth.tn)",
+      "url": "https://www.ftth.tn/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-dib",
+      "name": "Anissa Meddeb (anissaaida.com)",
+      "url": "https://anissaaida.com/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-f5m",
+      "name": "Emna Gahbiche (caelestis.com.tn)",
+      "url": "https://caelestis.com.tn/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-445",
+      "name": "Ali Karoui (alikarouicoutures.com)",
+      "url": "https://www.alikarouicoutures.com",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-090",
+      "name": "Hend Gasmi (mademoisellehecy.com)",
+      "url": "https://www.mademoisellehecy.com/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-2hl",
+      "name": "Hedi Saad (linstant-m.tn)",
+      "url": "https://linstant-m.tn/single-article/ar2368_retour-sur-hedi-saad-du-sauvage-au-romantisme",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-cgr",
+      "name": "Esmod (esmod.com)",
+      "url": "https://www.esmod.com/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-j8e",
+      "name": "ISDM (isdm-tn.com)",
+      "url": "http://www.isdm-tn.com/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609989-6km",
+      "name": "Collège LaSalle (clasalle-tunis.com)",
+      "url": "https://www.clasalle-tunis.com/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-c9d",
+      "name": "EMM (schoolandcollegelistings.com)",
+      "url": "https://www.schoolandcollegelistings.com/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-0ih",
+      "name": "ESAD (esad-tunis.com)",
+      "url": "https://www.esad-tunis.com/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-jh7",
+      "name": "CETTEX (cettex.com.tn)",
+      "url": "http://www.cettex.com.tn/fr",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-c6x",
+      "name": "APII (tunisieindustrie.nat.tn)",
+      "url": "http://www.tunisieindustrie.nat.tn/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-olo",
+      "name": "ATAC (actives-actifs.org)",
+      "url": "https://actives-actifs.org/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-c9j",
+      "name": "Portrait de la mode en Tunisie à travers la Fashion Week Tunis 2022 (fashionweektunis.tn)",
+      "url": "https://fashionweektunis.tn/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-4xg",
+      "name": "Dar Alaia (fondationazzedinealaia.org)",
+      "url": "https://fondationazzedinealaia.org/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-dya",
+      "name": "La boite (laboite-kilanigroupe.com)",
+      "url": "https://www.laboite-kilanigroupe.com/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Architecture & Urbanisme culturel"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-94y",
+      "name": "Cartographie Citoyenne (kcit.org)",
+      "url": "https://kcit.org/site0/index0.html?#art_PR-Les%20bases%20du%20projet",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-fjq",
+      "name": "IRMC (irmcmaghreb.org)",
+      "url": "https://irmcmaghreb.org/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-l1g",
+      "name": "ONU-Habitat (unhabitat.org)",
+      "url": "https://unhabitat.org",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-s3u",
+      "name": "Oun Femmes (arabstates.unwomen.org)",
+      "url": "https://arabstates.unwomen.org/en/countries/tunisia",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-aij",
+      "name": "CA (citiesalliance.org)",
+      "url": "https://www.citiesalliance.org/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-mmk",
+      "name": "UNOPS (unops.org)",
+      "url": "https://www.unops.org/fr/about/our-story/mission-vision-values",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-wmm",
+      "name": "BAD (afdb.org)",
+      "url": "https://www.afdb.org/fr",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-ey8",
+      "name": "3SG BBDO (3sg.tn)",
+      "url": "https://3sg.tn/?utm_",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-uv7",
+      "name": "Bouddha Prod (glartent.com)",
+      "url": "https://www.glartent.com/TN/La-Marsa/1649601015173884/Bouddha-prod?",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Musique, Spectacle vivant & Théâtre"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-ep9",
+      "name": "Evaste (linkedin.com)",
+      "url": "https://www.linkedin.com/company/evaste https://ween.tn/fiche/evaste",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-ee7",
+      "name": "FP7 (fr.scribd.com)",
+      "url": "https://fr.scribd.com/document/844155374/Rapport-de-stage",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-qu3",
+      "name": "Hashtag Agency (hashtag-agency.com)",
+      "url": "https://hashtag-agency.com",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-8d1",
+      "name": "Société Havas Tunisie (jort.tn)",
+      "url": "https://www.jort.tn/view/annonces-legales/fr",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-liq",
+      "name": "JWT (prosdelacom.com)",
+      "url": "https://prosdelacom.com/annuaire?agency",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-rxc",
+      "name": "L&B (lezardbalthazar.com)",
+      "url": "https://www.lezardbalthazar.com/ https://www.lezardbalthazar.com/about",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-nzs",
+      "name": "Millesima Experience (millesima-experience.com)",
+      "url": "https://millesima-experience.com/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-4sq",
+      "name": "TBWA (pointcarre.com.tn)",
+      "url": "https://pointcarre.com.tn/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-imq",
+      "name": "Wezign – Agence Interactive (wezign.com)",
+      "url": "http://www.wezign.com/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-pea",
+      "name": "MEDIANET (medianet-group.com)",
+      "url": "https://www.medianet-group.com",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-li5",
+      "name": "Design Activity (designactivity.tn)",
+      "url": "https://designactivity.tn/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-ukc",
+      "name": "The Full Room Studio (thefullroom.com)",
+      "url": "https://www.thefullroom.com/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Arts visuels & Plastiques"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-vj7",
+      "name": "Andalouzia Design (andalouziadesign.net)",
+      "url": "https://andalouziadesign.net/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-pkh",
+      "name": "NewGen (tn.linkedin.com)",
+      "url": "https://tn.linkedin.com/company/newgen-sa",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-r0y",
+      "name": "PULP Ground (pulpground.com)",
+      "url": "https://pulpground.com/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Arts visuels & Plastiques"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-6c7",
+      "name": "ENVAST (envast.tn)",
+      "url": "https://envast.tn/fr",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-b9y",
+      "name": "Tunisan Esport association (esports.tunesf.com)",
+      "url": "https://esports.tunesf.com/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-imi",
+      "name": "Herodot Studio (bijetic.com)",
+      "url": "https://www.bijetic.com/herodot-studio/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-0gd",
+      "name": "Lezart digital (lezarts.digital)",
+      "url": "https://lezarts.digital/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Arts visuels & Plastiques"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-7k1",
+      "name": "GNG E-SPORTS (linkedin.com)",
+      "url": "https://www.linkedin.com/company/tesatn/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-xr2",
+      "name": "Gamefy (gamefy.tn)",
+      "url": "https://gamefy.tn/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-rnl",
+      "name": "Conseil des Etudes Internationales en Prospective Culturelle et Intelligence Créative (tap.info.tn)",
+      "url": "https://www.tap.info.tn/fr/Portail-%C3%A0-la-Une-FR-top/20758779-lancement-du-1er",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-4sb",
+      "name": "CUNTIC (tap.info.tn)",
+      "url": "https://www.tap.info.tn/fr/Portail-à-la-Une-FR-top/20758779-icesco-lancement",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Édition, Presse & Littérature"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609990-ow1",
+      "name": "eSseda.lab السّدة (endatamweel.tn)",
+      "url": "http://www.endatamweel.tn/?fbclid=IwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFUdWxaQmVaZVVvNEpsQ0RQc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH4R4xArHnokLJBLzOO_HA8dDk-Wy9bOf-bFvprRvm5_fG1sNz92wT32l9LfX_aem_G524YT3YOj-U671HGqO4_Q",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Arts visuels & Plastiques"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609991-2o4",
+      "name": "Chaire Unesco Ède (unesco.org)",
+      "url": "https://www.unesco.org/fr/unitwin",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Arts visuels & Plastiques"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609991-1mo",
+      "name": "Tunisia Podcasts Festival (tunisiapodcasts.com)",
+      "url": "https://www.tunisiapodcasts.com",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Musique, Spectacle vivant & Théâtre"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609991-fhi",
+      "name": "Festvial Jaou Tunis (jaou.tn)",
+      "url": "https://jaou.tn/ / https://www.facebook.com/jaoutunis",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Arts visuels & Plastiques"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609991-qin",
+      "name": "CED Tunisia (creativeeurope.tn)",
+      "url": "https://creativeeurope.tn",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Patrimoine culturel & Musées"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609991-jba",
+      "name": "Tounes Wijhetouna (gopa.eu)",
+      "url": "https://www.gopa.eu/ ; https://www.giz.de/ ; https://www.creativetunisia.tn/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609991-9hn",
+      "name": "PACT (media.unesco.org)",
+      "url": "https://media.unesco.org/sites/default/files/webform/dce002/QPR_2016_TN_c43f3f55-97b5-4980-a328-1bb58e7f7d9d_6.pdf",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Patrimoine culturel & Musées"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609991-sq6",
+      "name": "UNESCO (unesco.org)",
+      "url": "https://www.unesco.org/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Patrimoine culturel & Musées"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609991-cy8",
+      "name": "FIDC (unesco.org)",
+      "url": "https://www.unesco.org/creativity/en/international-fund-cultural-diversity.",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609991-899",
+      "name": "ICESCO (icesco.org)",
+      "url": "https://icesco.org/fr/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609991-cah",
+      "name": "OIF (francophonie.org)",
+      "url": "https://www.francophonie.org/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Patrimoine culturel & Musées"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609991-jgd",
+      "name": "FSPI (diplomatie.gouv.fr)",
+      "url": "https://www.diplomatie.gouv.fr/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Patrimoine culturel & Musées"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609991-zis",
+      "name": "PNUD (undp.org)",
+      "url": "https://www.undp.org/fr/tunisia",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609991-58p",
+      "name": "AECID-tunisie (aecid.es)",
+      "url": "https://www.aecid.es/?fbclid=IwY2xjawVYPpFleHRuA2FlbQIxMABwZG9mBWJyaWQRMTlqd1lUcEJHSk9Qb0d4ZmFzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfcMwqI5hC64FU-H1nYqIYiIe7HpyALpHVFXjzlI9VEmGKoiuw02mFOm1YESA_aem_btD4gzsj-JGDcXRlpFPymA",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609991-lyr",
+      "name": "AI / Amnesty (amnesty.org)",
+      "url": "https://www.amnesty.org/fr/countries/ / https://www.amnesty.org/fr/location/middle-east-and-north-africa/north-africa/tunisia/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Édition, Presse & Littérature"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609991-5xv",
+      "name": "AFD (afd.fr)",
+      "url": "https://www.afd.fr/fr",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609992-97v",
+      "name": "IRD (ird.fr)",
+      "url": "https://www.ird.fr/tunisie",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Patrimoine culturel & Musées"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-imp-1795990609992-jr0",
+      "name": "Altissimo consulting (altissimo.tn)",
+      "url": "https://www.altissimo.tn/fr/page/qui_sommes-nous",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Musique, Spectacle vivant & Théâtre"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Découverte lors de l'importation fichier",
+      "discoveredFrom": "actor_registry",
+      "keywords": []
+    },
+    {
+      "id": "ws-auto-1796152187379-w17",
+      "name": "AFRICULTURES (africultures.com)",
+      "url": "https://africultures.com",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art",
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [
+        "cinéma"
+      ],
+      "discoveredFrom": "actor_registry"
+    },
+    {
+      "id": "ws-auto-1796152187513-gk1",
+      "name": "IMAGESFRANCOPHONES (imagesfrancophones.org)",
+      "url": "https://imagesfrancophones.org",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [
+        "jcc"
+      ],
+      "discoveredFrom": "actor_registry"
+    },
+    {
+      "id": "ws-auto-1796152187598-pz9",
+      "name": "MEDITERRANEE-AUDIOVISUELLE (mediterranee-audiovisuelle.com)",
+      "url": "https://mediterranee-audiovisuelle.com",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art",
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [
+        "audiovisuel"
+      ],
+      "discoveredFrom": "actor_registry"
+    },
+    {
+      "id": "ws-auto-1796152187798-p2l",
+      "name": "GABESCINEMAFEN (gabescinemafen.com)",
+      "url": "https://gabescinemafen.com/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Édition, Presse & Littérature",
+        "Musique, Spectacle vivant & Théâtre",
+        "Cinéma, Audiovisuel & Animation",
+        "Arts visuels & Plastiques",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art",
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [
+        "édition",
+        "festival",
+        "cinéma",
+        "patrimoine"
+      ],
+      "discoveredFrom": "actor_registry"
+    },
+    {
+      "id": "ws-auto-1796152187849-zqz",
+      "name": "LAPRESSE (lapresse.tn)",
+      "url": "https://lapresse.tn",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Édition, Presse & Littérature",
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [
+        "édition",
+        "film",
+        "presse"
+      ],
+      "discoveredFrom": "actor_registry"
+    },
+    {
+      "id": "ws-auto-1796152187941-qyr",
+      "name": "ACC.FILM (acc.film)",
+      "url": "https://acc.film",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Édition, Presse & Littérature",
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [
+        "film"
+      ],
+      "discoveredFrom": "actor_registry"
+    },
+    {
+      "id": "ws-auto-1796152188029-qa7",
+      "name": "ALJAZEERA (aljazeera.com)",
+      "url": "https://aljazeera.com",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Édition, Presse & Littérature",
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [
+        "film"
+      ],
+      "discoveredFrom": "actor_registry"
+    },
+    {
+      "id": "ws-auto-1796152188158-mxz",
+      "name": "ELGOUNAFILMFESTIVAL (elgounafilmfestival.com)",
+      "url": "https://elgounafilmfestival.com",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Musique, Spectacle vivant & Théâtre",
+        "Cinéma, Audiovisuel & Animation",
+        "Édition, Presse & Littérature"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [
+        "festival",
+        "film"
+      ],
+      "discoveredFrom": "actor_registry"
+    },
+    {
+      "id": "ws-auto-1796152188309-ok3",
+      "name": "CINANDO (cinando.com)",
+      "url": "https://cinando.com",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [],
+      "discoveredFrom": "actor_registry"
+    },
+    {
+      "id": "ws-auto-1796152188476-bwd",
+      "name": "LECONOMISTEMAGHREBIN (leconomistemaghrebin.com)",
+      "url": "https://leconomistemaghrebin.com",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art",
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [
+        "cinéma"
+      ],
+      "discoveredFrom": "actor_registry"
+    },
+    {
+      "id": "ws-auto-1796152188529-6x1",
+      "name": "AFRICANMANAGER (africanmanager.com)",
+      "url": "https://africanmanager.com",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [],
+      "discoveredFrom": "actor_registry"
+    },
+    {
+      "id": "ws-auto-1796152188569-sob",
+      "name": "KAPITALIS (kapitalis.com)",
+      "url": "https://kapitalis.com",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Édition, Presse & Littérature",
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [
+        "presse"
+      ],
+      "discoveredFrom": "actor_registry"
+    },
+    {
+      "id": "ws-auto-1796152208173-u6o",
+      "name": "MACAM-TUNIS (macam-tunis.tn)",
+      "url": "https://macam-tunis.tn",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Arts visuels & Plastiques"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [],
+      "discoveredFrom": "actor_registry"
+    },
+    {
+      "id": "ws-auto-1796152223346-1hj",
+      "name": "YOUTUBE (youtube.com)",
+      "url": "https://www.youtube.com/@DocomomoTunisia",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [],
+      "discoveredFrom": "actor_registry"
+    },
+    {
+      "id": "ws-auto-1796152223520-sad",
+      "name": "ARCHIBAT.INFO (archibat.info)",
+      "url": "https://archibat.info",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [],
+      "discoveredFrom": "actor_registry"
+    },
+    {
+      "id": "ws-auto-1796152224111-n8y",
+      "name": "AGEOS (ageos.org)",
+      "url": "https://www.ageos.org",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [],
+      "discoveredFrom": "actor_registry"
+    },
+    {
+      "id": "ws-auto-1796152224247-xh7",
+      "name": "WEEN (ween.tn)",
+      "url": "https://ween.tn/fiche/evaste",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [],
+      "discoveredFrom": "actor_registry"
+    },
+    {
+      "id": "ws-auto-1796152226173-5s9",
+      "name": "ATELIERGLIBETT (atelierglibett.com)",
+      "url": "https://atelierglibett.com",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Arts visuels & Plastiques"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [],
+      "discoveredFrom": "actor_registry"
+    },
+    {
+      "id": "ws-auto-1796152226253-o8a",
+      "name": "ENDARABE.ORG (endarabe.org.tn)",
+      "url": "https://endarabe.org.tn",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [],
+      "discoveredFrom": "actor_registry"
+    },
+    {
+      "id": "ws-auto-1796152226370-fb5",
+      "name": "GIZ.DE (giz.de)",
+      "url": "https://www.giz.de/",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [],
+      "discoveredFrom": "actor_registry"
+    },
+    {
+      "id": "ws-auto-1796152243340-1r0",
+      "name": "CREATIVESYNERGY (creativesynergy.tn)",
+      "url": "https://creativesynergy.tn",
+      "sourceType": "Portail institutionnel",
+      "sectors": [
+        "Arts visuels & Plastiques"
+      ],
+      "frequency": "Hebdomadaire",
+      "status": "En attente d extraction",
+      "extractedCount": 0,
+      "notes": "Détectée automatiquement via actor_registry",
+      "keywords": [],
+      "discoveredFrom": "actor_registry"
+    }
+  ],
+  "activeKeywords": [
+    {
+      "id": "kw-cnci",
+      "keyword": "CNCI",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation",
+        "Jeux vidéo, e-Sport & XR"
+      ],
+      "origin": "tfanen_study",
+      "hitCount": 52,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-financement",
+      "keyword": "subvention",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature"
+      ],
+      "origin": "tfanen_study",
+      "hitCount": 41,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795909938401-ltec",
+      "keyword": "mode",
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 41,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-edition",
+      "keyword": "édition",
+      "sectors": [
+        "Édition, Presse & Littérature"
+      ],
+      "origin": "system_icc",
+      "hitCount": 40,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-design",
+      "keyword": "design",
+      "sectors": [
+        "Design, Mode & Métiers d'art",
+        "Architecture & Urbanisme culturel"
+      ],
+      "origin": "system_icc",
+      "hitCount": 39,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-festival",
+      "keyword": "festival",
+      "sectors": [
+        "Musique, Spectacle vivant & Théâtre",
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "origin": "system_icc",
+      "hitCount": 39,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-residence",
+      "keyword": "résidence",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Musique, Spectacle vivant & Théâtre",
+        "Tiers-lieux & Fablabs culturels"
+      ],
+      "origin": "tfanen_study",
+      "hitCount": 37,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-patrimoine",
+      "keyword": "patrimoine",
+      "sectors": [
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel"
+      ],
+      "origin": "system_icc",
+      "hitCount": 35,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795909938403-0tbo",
+      "keyword": "cinéma",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art",
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 33,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795909938402-ryow",
+      "keyword": "musée",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Design, Mode & Métiers d'art",
+        "Architecture & Urbanisme culturel",
+        "Patrimoine culturel & Musées"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 31,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795909938402-tm20",
+      "keyword": "exposition",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Design, Mode & Métiers d'art",
+        "Architecture & Urbanisme culturel",
+        "Patrimoine culturel & Musées"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 29,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795909938403-vsyt",
+      "keyword": "musique",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art",
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 28,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795909938402-04lt",
+      "keyword": "architecture",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Design, Mode & Métiers d'art",
+        "Architecture & Urbanisme culturel",
+        "Patrimoine culturel & Musées"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 24,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795909938403-jrny",
+      "keyword": "artisanat",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art",
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 24,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795909938402-m180",
+      "keyword": "b7l9",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Design, Mode & Métiers d'art",
+        "Architecture & Urbanisme culturel",
+        "Patrimoine culturel & Musées"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 23,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-otdav",
+      "keyword": "OTDAV",
+      "sectors": [
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Arts visuels & Plastiques"
+      ],
+      "origin": "tfanen_study",
+      "hitCount": 21,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795909938402-ibdu",
+      "keyword": "galerie",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Design, Mode & Métiers d'art",
+        "Architecture & Urbanisme culturel",
+        "Patrimoine culturel & Musées"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 20,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795909938402-n14j",
+      "keyword": "peinture",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Design, Mode & Métiers d'art",
+        "Architecture & Urbanisme culturel",
+        "Patrimoine culturel & Musées"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 18,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795909938402-rr5v",
+      "keyword": "sculpture",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Design, Mode & Métiers d'art",
+        "Architecture & Urbanisme culturel",
+        "Patrimoine culturel & Musées"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 18,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795909938402-jbiy",
+      "keyword": "photographie",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Design, Mode & Métiers d'art",
+        "Architecture & Urbanisme culturel",
+        "Patrimoine culturel & Musées"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 18,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795909938403-kunc",
+      "keyword": "3d",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art",
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 17,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795910000442-9mgt",
+      "keyword": "théâtre",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Musique, Spectacle vivant & Théâtre",
+        "Tiers-lieux & Fablabs culturels",
+        "Cinéma, Audiovisuel & Animation",
+        "Édition, Presse & Littérature",
+        "Design, Mode & Métiers d'art",
+        "Architecture & Urbanisme culturel",
+        "Patrimoine culturel & Musées"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 17,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795909938403-bytc",
+      "keyword": "jeux vidéo",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art",
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 15,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795909938403-tv4l",
+      "keyword": "audiovisuel",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art",
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 15,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795909938403-zpxv",
+      "keyword": "livre",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art",
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 14,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795909938402-6dv1",
+      "keyword": "art contemporain",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Design, Mode & Métiers d'art",
+        "Architecture & Urbanisme culturel",
+        "Patrimoine culturel & Musées"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 13,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795909938402-r45c",
+      "keyword": "scénographie",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Design, Mode & Métiers d'art",
+        "Architecture & Urbanisme culturel",
+        "Patrimoine culturel & Musées"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 13,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795909938403-e0ky",
+      "keyword": "librairie",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art",
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 13,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795909938402-fp66",
+      "keyword": "tiers-lieu",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Design, Mode & Métiers d'art",
+        "Architecture & Urbanisme culturel",
+        "Patrimoine culturel & Musées"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 12,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-copie-privee",
+      "keyword": "copie privée",
+      "sectors": [
+        "Musique, Spectacle vivant & Théâtre",
+        "Cinéma, Audiovisuel & Animation",
+        "Médias numériques & Podcast"
+      ],
+      "origin": "tfanen_study",
+      "hitCount": 11,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-fgic",
+      "keyword": "FGIC",
+      "sectors": [
+        "Jeux vidéo, e-Sport & XR",
+        "Design, Mode & Métiers d'art",
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "origin": "tfanen_study",
+      "hitCount": 11,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795909938403-wexe",
+      "keyword": "restauration",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art",
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 11,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795909938403-3p8z",
+      "keyword": "tournage",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art",
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 11,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1796152187798-ll29",
+      "keyword": "film",
+      "sectors": [
+        "Édition, Presse & Littérature",
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 10,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-bourse",
+      "keyword": "bourse",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Édition, Presse & Littérature"
+      ],
+      "origin": "system_icc",
+      "hitCount": 9,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-creative-act",
+      "keyword": "Creative Act",
+      "sectors": [
+        "Jeux vidéo, e-Sport & XR",
+        "Design, Mode & Métiers d'art",
+        "Médias numériques & Podcast"
+      ],
+      "origin": "tfanen_study",
+      "hitCount": 9,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-cheque-culture",
+      "keyword": "Chèque Culture",
+      "sectors": [
+        "Édition, Presse & Littérature",
+        "Musique, Spectacle vivant & Théâtre",
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "origin": "tfanen_study",
+      "hitCount": 9,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795909938403-fhci",
+      "keyword": "coédition",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art",
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 9,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795909938403-rpf8",
+      "keyword": "streaming",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art",
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 9,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795910000441-5f7m",
+      "keyword": "céramique",
+      "sectors": [
+        "Design, Mode & Métiers d'art",
+        "Architecture & Urbanisme culturel"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 9,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795910000438-hurp",
+      "keyword": "concert",
+      "sectors": [
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel",
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 8,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795910000434-nvc6",
+      "keyword": "inp",
+      "sectors": [
+        "Patrimoine culturel & Musées"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 6,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795910000448-przv",
+      "keyword": "archéolog",
+      "sectors": [
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel",
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Design, Mode & Métiers d'art",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 6,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1796152189097-cc2z",
+      "keyword": "danse",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art",
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 6,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795910000441-icup",
+      "keyword": "monument",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Design, Mode & Métiers d'art",
+        "Architecture & Urbanisme culturel",
+        "Patrimoine culturel & Musées"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 5,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-podcast",
+      "keyword": "podcast",
+      "sectors": [
+        "Médias numériques & Podcast"
+      ],
+      "origin": "system_icc",
+      "hitCount": 5,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795910000451-cydm",
+      "keyword": "xr",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation",
+        "Jeux vidéo, e-Sport & XR",
+        "Arts visuels & Plastiques",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art",
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 5,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795910000447-beu6",
+      "keyword": "scénique",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Design, Mode & Métiers d'art",
+        "Architecture & Urbanisme culturel",
+        "Patrimoine culturel & Musées"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 4,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795910000435-e65c",
+      "keyword": "amvppc",
+      "sectors": [
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel",
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Design, Mode & Métiers d'art",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 4,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-appel",
+      "keyword": "appel à projets",
+      "sectors": [
+        "Tiers-lieux & Fablabs culturels",
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "origin": "system_icc",
+      "hitCount": 3,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795910000438-9rpq",
+      "keyword": "médina",
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Musique, Spectacle vivant & Théâtre",
+        "Tiers-lieux & Fablabs culturels",
+        "Cinéma, Audiovisuel & Animation",
+        "Patrimoine culturel & Musées"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 3,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795910000438-mgsl",
+      "keyword": "gaming",
+      "sectors": [
+        "Design, Mode & Métiers d'art",
+        "Architecture & Urbanisme culturel",
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Patrimoine culturel & Musées"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 3,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1795910000445-4s7g",
+      "keyword": "incubateur",
+      "sectors": [
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel",
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 3,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1796152187798-jexl",
+      "keyword": "presse",
+      "sectors": [
+        "Édition, Presse & Littérature",
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 3,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1796152225399-w62o",
+      "keyword": "esport",
+      "sectors": [
+        "Jeux vidéo, e-Sport & XR"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 3,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1796152186813-kvnv",
+      "keyword": "littérature",
+      "sectors": [
+        "Édition, Presse & Littérature",
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel",
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 2,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1796152187379-cf7m",
+      "keyword": "jcc",
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 1,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1796152221736-m68w",
+      "keyword": "radio",
+      "sectors": [
+        "Médias numériques & Podcast"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 1,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1796152221737-0rjk",
+      "keyword": "télévision",
+      "sectors": [
+        "Médias numériques & Podcast"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 1,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-det-1796152225683-ufy8",
+      "keyword": "e-sport",
+      "sectors": [
+        "Jeux vidéo, e-Sport & XR"
+      ],
+      "origin": "interaction_detected",
+      "hitCount": 1,
+      "lastSeenAt": "2026-12-01T19:09:35.980Z"
+    },
+    {
+      "id": "kw-jeu-video",
+      "keyword": "jeu vidéo",
+      "sectors": [
+        "Jeux vidéo, e-Sport & XR"
+      ],
+      "origin": "system_icc",
+      "hitCount": 0
+    }
+  ],
+  "recentSignals": [
+    {
+      "id": "sig-1796152245594-p4yr",
+      "sourceId": "ws-imp-1795990609986-by1",
+      "sourceName": "FTDAP (ftdanse.tn)",
+      "title": "َالرئيسية - ftdp",
+      "url": "https://www.ftdanse.tn/fr/",
+      "publishedAt": "2026-12-01",
+      "detectedAt": "2026-12-01T19:10:43.780Z",
+      "summary": "َالرئيسية - ftdp Acceuil La fédération Que somme nous? Club Affiliés Dancer Découvrez toutes les danses Adhérer à la FTDAP Athlètes Liste des athlètes Formulaire de candidature Compétitions Résultats Agenda Classement des Compétitions Media bibliothèque videos Bibliotheque photos Contact Ar Shopping cart La Fédération Tunisienne De La Danse Et Activités Para",
+      "matchedKeywords": [
+        "danse"
+      ],
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art",
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel"
+      ],
+      "category": "Politique culturelle",
+      "monetaryMentions": [],
+      "propagatedToNews": true,
+      "propagatedToDossiersCount": 2,
+      "propagatedToActors": false
+    },
+    {
+      "id": "sig-1795910001306-c6p7",
+      "sourceId": "ws-auto-1795909977374-g4r",
+      "sourceName": "CMAM (cmam.tn)",
+      "title": "CMAM , Centre des Musiques Arabes et Méditerranéennes, Ennejma Ezzahra",
+      "url": "https://cmam.tn/",
+      "publishedAt": "2026-11-28",
+      "detectedAt": "2026-11-28T23:53:20.452Z",
+      "summary": "CMAM , Centre des Musiques Arabes et Méditerranéennes, Ennejma Ezzahra R&eacute;publique Tunisienne | Minist&egrave;re des Affaires Culturelles Langue Français عربي English Mon Compte Billetterie Connexion S'inscrire Mon Compte Boutique Votre panier est vide Le CMAM Qui sommes nous? Repères historiques Open Data Appel d'offres et consultations Nos partenaire",
+      "matchedKeywords": [
+        "musique"
+      ],
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art",
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel"
+      ],
+      "category": "Politique culturelle",
+      "monetaryMentions": [],
+      "propagatedToNews": true,
+      "propagatedToDossiersCount": 2,
+      "propagatedToActors": false
+    },
+    {
+      "id": "sig-1795910001306-zgqm",
+      "sourceId": "ws-auto-1795909977513-nj0",
+      "sourceName": "DJERBAHOOD (djerbahood.com)",
+      "title": "Djerbahood Site officiel - Djerbahood",
+      "url": "https://djerbahood.com/",
+      "publishedAt": "2026-11-28",
+      "detectedAt": "2026-11-28T23:53:20.452Z",
+      "summary": "Djerbahood Site officiel - Djerbahood Menu Le Projet Le Village Nous contacter Véritable musée à ciel ouvert, Djerbahood est un lieu authentique,investi par des artistes venus du monde entier. Le village historique et millénaire de Harra Sghira (Erriadh ), située dans l’ile la plus au sud de la Méditerranée à Djerba (Tunisie), a accueilli successivement en 2",
+      "matchedKeywords": [
+        "musée"
+      ],
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Design, Mode & Métiers d'art",
+        "Architecture & Urbanisme culturel",
+        "Patrimoine culturel & Musées"
+      ],
+      "category": "Politique culturelle",
+      "monetaryMentions": [],
+      "propagatedToNews": true,
+      "propagatedToDossiersCount": 2,
+      "propagatedToActors": false
+    },
+    {
+      "id": "sig-1795910002081-wnpd",
+      "sourceId": "ws-auto-1795909977987-gui",
+      "sourceName": "FESTIVALELJEM (festivaleljem.tn)",
+      "title": "Festival El Jem",
+      "url": "https://www.festivaleljem.tn/",
+      "publishedAt": "2026-11-28",
+      "detectedAt": "2026-11-28T23:53:21.306Z",
+      "summary": "Festival El Jem 50\" @scroll.window=\"scrolled = window.pageYOffset > 50\" wire:persist=\"main-nav\" class=\"fixed top-0 left-0 right-0 z-[100] transition-all duration-700 ease-in-out\" :class=\"scrolled ? 'py-3 bg-slate-950/95 backdrop-blur-2xl border-b border-white/5 shadow-2xl shadow-indigo-500/10' : 'py-6 bg-transparent'\" id=\"main-header\"> Le festival MÉCÉNAT PA",
+      "matchedKeywords": [
+        "festival"
+      ],
+      "sectors": [
+        "Musique, Spectacle vivant & Théâtre",
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "category": "Événement / Festival",
+      "monetaryMentions": [],
+      "propagatedToNews": true,
+      "propagatedToDossiersCount": 1,
+      "propagatedToActors": false
+    },
+    {
+      "id": "sig-1795910002882-5eog",
+      "sourceId": "ws-auto-1795909978198-a8d",
+      "sourceName": "ICH.UNESCO (ich.unesco.org)",
+      "title": "PCI - UNESCO Patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/fr",
+      "publishedAt": "2026-11-28",
+      "detectedAt": "2026-11-28T23:53:22.081Z",
+      "summary": "PCI - UNESCO Patrimoine culturel immatériel Patrimoine culturel immatériel Toggle navigation Journée internationale du patrimoine culturel immatériel 20e anniversaire de la Convention Explorer l'UNESCO Français English Français Español Connexion Utilisateur : Mot de passe : S'identifier Mot de passe oublié ? Connectez-vous avec votre compte UNESCO Convention",
+      "matchedKeywords": [
+        "patrimoine"
+      ],
+      "sectors": [
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel"
+      ],
+      "category": "Politique culturelle",
+      "monetaryMentions": [],
+      "propagatedToNews": true,
+      "propagatedToDossiersCount": 1,
+      "propagatedToActors": false
+    },
+    {
+      "id": "sig-1795909964810-74hk",
+      "sourceId": "ws-02",
+      "sourceName": "Centre National du Cinéma et de l'Image (CNCI)",
+      "title": "Home -",
+      "url": "https://cnci.tn/",
+      "publishedAt": "2026-11-28",
+      "detectedAt": "2026-11-28T23:52:43.029Z",
+      "summary": "Home - Skip to the content Rechercher : Menu Accueil CNCI Cinémathèque Demande visa d&rsquo;exploitation Creative Digital Lab Contact Actualités Concours externe sur dossier et par épreuves écrites et orales pour le recrutement d&rsquo;un technicien principal يعتزم المركز الوطني للسينما والصورة فتح مناظرة خارجية بالملفات عدد 01 تقني أوّل في اختصاص علوم الإعل",
+      "matchedKeywords": [
+        "CNCI",
+        "cinéma",
+        "cnci"
+      ],
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation",
+        "Jeux vidéo, e-Sport & XR",
+        "Arts visuels & Plastiques",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art",
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel"
+      ],
+      "category": "Politique culturelle",
+      "monetaryMentions": [],
+      "propagatedToNews": true,
+      "propagatedToDossiersCount": 2,
+      "propagatedToActors": false
+    },
+    {
+      "id": "sig-1795909964810-qwyc",
+      "sourceId": "ws-03",
+      "sourceName": "Creative Tunisia (ONUDI / Union Européenne)",
+      "title": "Creative Tunisia 2.0 | Emplois dans l’artisanat, le design et la mode en Tunisie",
+      "url": "https://creativetunisia.tn/",
+      "publishedAt": "2026-11-28",
+      "detectedAt": "2026-11-28T23:52:43.029Z",
+      "summary": "Creative Tunisia 2.0 | Emplois dans l’artisanat, le design et la mode en Tunisie Aller au contenu Le projet Présentation Partenaires Nos Hubs Créatifs Nos programmes Formation à courte durée Formation par apprentissage Incubation &#038; financement Mise à niveau des entreprises Programme d&#8217;appui Diaspora Success story Opportunités Ressources Nous conta",
+      "matchedKeywords": [
+        "design",
+        "mode",
+        "artisanat"
+      ],
+      "sectors": [
+        "Design, Mode & Métiers d'art",
+        "Architecture & Urbanisme culturel",
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Patrimoine culturel & Musées"
+      ],
+      "category": "Opportunité de financement",
+      "monetaryMentions": [],
+      "propagatedToNews": true,
+      "propagatedToDossiersCount": 2,
+      "propagatedToActors": false
+    },
+    {
+      "id": "sig-1795909972155-wvvs",
+      "sourceId": "ws-05",
+      "sourceName": "Inkyfada Media & Lab",
+      "title": "Inkyfada &#8211; Média indépendant basé à Tunis",
+      "url": "https://inkyfada.com/fr/",
+      "publishedAt": "2026-11-28",
+      "detectedAt": "2026-11-28T23:52:44.810Z",
+      "summary": "Inkyfada &#8211; Média indépendant basé à Tunis Aller au contenu principal Article Webdoc Dataviz Podcast Toutes les dates Cette semaine Ce mois Cette année Français العربية English Article Webdoc Dataviz Podcast Toutes les dates Cette semaine Ce mois Cette année Les derniers articles Les plus lus Inkypodcast [import file=\"/themes/inkyfada/assets/img/logo/lo",
+      "matchedKeywords": [
+        "podcast"
+      ],
+      "sectors": [
+        "Médias numériques & Podcast"
+      ],
+      "category": "Politique culturelle",
+      "monetaryMentions": [],
+      "propagatedToNews": true,
+      "propagatedToDossiersCount": 1,
+      "propagatedToActors": false
+    },
+    {
+      "id": "sig-1795909979722-zorj",
+      "sourceId": "ws-09",
+      "sourceName": "Institut National du Patrimoine (INP)",
+      "title": "Home - INP المعهد الوطني للتراث",
+      "url": "https://www.inp2020.tn/en/",
+      "publishedAt": "2026-11-28",
+      "detectedAt": "2026-11-28T23:52:52.155Z",
+      "summary": "Home - INP المعهد الوطني للتراث Skip to content INP المعهد الوطني للتراث إن علم الآثار هو أسمى أنواع البحوث About Table of Contents Home INP Administration Candidature1 Activities of the Director General of the INP Library Museums Setting up a private museum Creating a private museum: submit your application Exhibitions and digital content Access to informat",
+      "matchedKeywords": [
+        "inp"
+      ],
+      "sectors": [
+        "Patrimoine culturel & Musées"
+      ],
+      "category": "Politique culturelle",
+      "monetaryMentions": [],
+      "propagatedToNews": true,
+      "propagatedToDossiersCount": 1,
+      "propagatedToActors": false
+    },
+    {
+      "id": "sig-1795909979722-yxud",
+      "sourceId": "ws-11",
+      "sourceName": "L'Art Rue & Dream City Tunis",
+      "title": "L&#039;Art Rue",
+      "url": "https://lartrue.org/",
+      "publishedAt": "2026-11-28",
+      "detectedAt": "2026-11-28T23:52:52.155Z",
+      "summary": "L&#039;Art Rue L'Art Rue الشارع فن fr / en header--menu#openSearch\"> header--menu#openMenu\"> header--menu#showSub\"> L'Art Rue الشارع فن fr / en header--menu#openSearch\"> header--menu#openMenu\"> Festival Dream City Présentation Agenda Nos programmes Infos pratiques header--menu#closeMenu\" aria-label=\"Close Menu\"> fr / en header--menu#openSearch\"> header--sear",
+      "matchedKeywords": [
+        "festival"
+      ],
+      "sectors": [
+        "Musique, Spectacle vivant & Théâtre",
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "category": "Événement / Festival",
+      "monetaryMentions": [],
+      "propagatedToNews": true,
+      "propagatedToDossiersCount": 1,
+      "propagatedToActors": false
+    }
+  ],
+  "discoveredSourcesQueue": [
+    {
+      "id": "disc-1796152187379-37vl",
+      "url": "https://africultures.com",
+      "domain": "africultures.com",
+      "suggestedName": "Source détectée (africultures.com)",
+      "detectedFrom": "actor_registry",
+      "contextSnippet": "Cinémathèque tunisienne https://africultures.com (fiche structure) ; cnc.fr ; kapitalis.com   cinéma",
+      "matchedKeywords": [
+        "cinéma"
+      ],
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art",
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel"
+      ],
+      "detectedAt": "2026-12-01T19:09:35.980Z",
+      "status": "added"
+    },
+    {
+      "id": "disc-1796152187513-pm6q",
+      "url": "https://imagesfrancophones.org",
+      "domain": "imagesfrancophones.org",
+      "suggestedName": "Source détectée (imagesfrancophones.org)",
+      "detectedFrom": "actor_registry",
+      "contextSnippet": "JCC https://imagesfrancophones.org ; webmanagercenter.com   jcc",
+      "matchedKeywords": [
+        "jcc"
+      ],
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "detectedAt": "2026-12-01T19:09:35.980Z",
+      "status": "added"
+    },
+    {
+      "id": "disc-1796152187598-ywtc",
+      "url": "https://mediterranee-audiovisuelle.com",
+      "domain": "mediterranee-audiovisuelle.com",
+      "suggestedName": "Source détectée (mediterranee-audiovisuelle.com)",
+      "detectedFrom": "actor_registry",
+      "contextSnippet": "FIFAK https://mediterranee-audiovisuelle.com ; lematin.ma ; webmanagercenter.com   ",
+      "matchedKeywords": [
+        "audiovisuel"
+      ],
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art",
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel"
+      ],
+      "detectedAt": "2026-12-01T19:09:35.980Z",
+      "status": "added"
+    },
+    {
+      "id": "disc-1796152187798-ya3r",
+      "url": "https://gabescinemafen.com/",
+      "domain": "gabescinemafen.com",
+      "suggestedName": "Source détectée (gabescinemafen.com)",
+      "detectedFrom": "actor_registry",
+      "contextSnippet": "Gabès Cinéma Fen wikipedia ; kapitalis.com ; tuniscope.com. 39e édition : 23-29 août 2026 https://gabescinemafen.com/ Gabès Cinéma Fen est un festival fondé et porté par l'associat",
+      "matchedKeywords": [
+        "édition",
+        "festival",
+        "cinéma",
+        "patrimoine"
+      ],
+      "sectors": [
+        "Édition, Presse & Littérature",
+        "Musique, Spectacle vivant & Théâtre",
+        "Cinéma, Audiovisuel & Animation",
+        "Arts visuels & Plastiques",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art",
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel"
+      ],
+      "detectedAt": "2026-12-01T19:09:35.980Z",
+      "status": "added"
+    },
+    {
+      "id": "disc-1796152187849-l8sc",
+      "url": "https://lapresse.tn",
+      "domain": "lapresse.tn",
+      "suggestedName": "Source détectée (lapresse.tn)",
+      "detectedFrom": "actor_registry",
+      "contextSnippet": "Cinétéléfilms https://lapresse.tn ; theupcoming.co.uk. 8e édition : 26 avril-2 mai 2026   film",
+      "matchedKeywords": [
+        "édition",
+        "film",
+        "presse"
+      ],
+      "sectors": [
+        "Édition, Presse & Littérature",
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "detectedAt": "2026-12-01T19:09:35.980Z",
+      "status": "added"
+    },
+    {
+      "id": "disc-1796152187941-w6r1",
+      "url": "https://acc.film",
+      "domain": "acc.film",
+      "suggestedName": "Source détectée (acc.film)",
+      "detectedFrom": "actor_registry",
+      "contextSnippet": "Nomadis Images https://acc.film ; cinando.com ; kapitalis.com.   ",
+      "matchedKeywords": [
+        "film"
+      ],
+      "sectors": [
+        "Édition, Presse & Littérature",
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "detectedAt": "2026-12-01T19:09:35.980Z",
+      "status": "added"
+    },
+    {
+      "id": "disc-1796152188029-0r4k",
+      "url": "https://aljazeera.com",
+      "domain": "aljazeera.com",
+      "suggestedName": "Source détectée (aljazeera.com)",
+      "detectedFrom": "actor_registry",
+      "contextSnippet": "Propaganda Production https://aljazeera.com ; cinando.com ; acc.film.   ",
+      "matchedKeywords": [
+        "film"
+      ],
+      "sectors": [
+        "Édition, Presse & Littérature",
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "detectedAt": "2026-12-01T19:09:35.980Z",
+      "status": "added"
+    },
+    {
+      "id": "disc-1796152188158-xu1l",
+      "url": "https://elgounafilmfestival.com",
+      "domain": "elgounafilmfestival.com",
+      "suggestedName": "Source détectée (elgounafilmfestival.com)",
+      "detectedFrom": "actor_registry",
+      "contextSnippet": "Yol Film House https://elgounafilmfestival.com ; cnc.fr   film",
+      "matchedKeywords": [
+        "festival",
+        "film"
+      ],
+      "sectors": [
+        "Musique, Spectacle vivant & Théâtre",
+        "Cinéma, Audiovisuel & Animation",
+        "Édition, Presse & Littérature"
+      ],
+      "detectedAt": "2026-12-01T19:09:35.980Z",
+      "status": "added"
+    },
+    {
+      "id": "disc-1796152188309-ppwr",
+      "url": "https://cinando.com",
+      "domain": "cinando.com",
+      "suggestedName": "Source détectée (cinando.com)",
+      "detectedFrom": "actor_registry",
+      "contextSnippet": "Pathé Tunisie (Pathé Tunis City) https://cinando.com ; bilan Unifrance 2021   ",
+      "matchedKeywords": [],
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "detectedAt": "2026-12-01T19:09:35.980Z",
+      "status": "added"
+    },
+    {
+      "id": "disc-1796152188476-9v3o",
+      "url": "https://leconomistemaghrebin.com",
+      "domain": "leconomistemaghrebin.com",
+      "suggestedName": "Source détectée (leconomistemaghrebin.com)",
+      "detectedFrom": "actor_registry",
+      "contextSnippet": "Groupement professionnel de l'industrie cinématographique (CONECT) https://leconomistemaghrebin.com (20 mai 2025).   cinéma",
+      "matchedKeywords": [
+        "cinéma"
+      ],
+      "sectors": [
+        "Arts visuels & Plastiques",
+        "Cinéma, Audiovisuel & Animation",
+        "Musique, Spectacle vivant & Théâtre",
+        "Édition, Presse & Littérature",
+        "Tiers-lieux & Fablabs culturels",
+        "Jeux vidéo, e-Sport & XR",
+        "Médias numériques & Podcast",
+        "Design, Mode & Métiers d'art",
+        "Patrimoine culturel & Musées",
+        "Architecture & Urbanisme culturel"
+      ],
+      "detectedAt": "2026-12-01T19:09:35.980Z",
+      "status": "added"
+    },
+    {
+      "id": "disc-1796152188529-cl9r",
+      "url": "https://africanmanager.com",
+      "domain": "africanmanager.com",
+      "suggestedName": "Source détectée (africanmanager.com)",
+      "detectedFrom": "actor_registry",
+      "contextSnippet": "UTICA https://africanmanager.com ; webmanagercenter.com (mai 2024).   ",
+      "matchedKeywords": [],
+      "sectors": [
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "detectedAt": "2026-12-01T19:09:35.980Z",
+      "status": "added"
+    },
+    {
+      "id": "disc-1796152188569-t4q2",
+      "url": "https://kapitalis.com",
+      "domain": "kapitalis.com",
+      "suggestedName": "Source détectée (kapitalis.com)",
+      "detectedFrom": "actor_registry",
+      "contextSnippet": "Syndicat indépendant des réalisateurs-producteurs https://kapitalis.com ; lapresse.tn (avril 2023).   ",
+      "matchedKeywords": [
+        "presse"
+      ],
+      "sectors": [
+        "Édition, Presse & Littérature",
+        "Cinéma, Audiovisuel & Animation"
+      ],
+      "detectedAt": "2026-12-01T19:09:35.980Z",
+      "status": "added"
+    },
+    {
+      "id": "disc-1796152208173-yimd",
+      "url": "https://macam-tunis.tn",
+      "domain": "macam-tunis.tn",
+      "suggestedName": "Source détectée (macam-tunis.tn)",
+      "detectedFrom": "actor_registry",
+      "contextSnippet": "MACAM TUNIS https://macam-tunis.tn | https://www.facebook.com/macam.Tunis/   ",
+      "matchedKeywords": [],
+      "sectors": [
+        "Arts visuels & Plastiques"
+      ],
+      "detectedAt": "2026-12-01T19:09:35.980Z",
+      "status": "added"
+    },
+    {
+      "id": "disc-1796152223346-yort",
+      "url": "https://www.youtube.com/@DocomomoTunisia",
+      "domain": "youtube.com",
+      "suggestedName": "Source détectée (youtube.com)",
+      "detectedFrom": "actor_registry",
+      "contextSnippet": "docomomo tunisie https://www.facebook.com/profile.php?id=100089299955305 https://www.instagram.com/docomomo.tunisie/ https://www.youtube.com/@DocomomoTunisia https://www.linkedin.c",
+      "matchedKeywords": [],
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "detectedAt": "2026-12-01T19:09:35.980Z",
+      "status": "added"
+    },
+    {
+      "id": "disc-1796152223520-3uln",
+      "url": "https://archibat.info",
+      "domain": "archibat.info",
+      "suggestedName": "Source détectée (archibat.info)",
+      "detectedFrom": "actor_registry",
+      "contextSnippet": "Archibat https://archibat.info · archibatdigital.com · carboscan.io https://www.facebook.com/Archibattunisie   ",
+      "matchedKeywords": [],
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "detectedAt": "2026-12-01T19:09:35.980Z",
+      "status": "added"
+    },
+    {
+      "id": "disc-1796152224111-b8dv",
+      "url": "https://www.ageos.org",
+      "domain": "ageos.org",
+      "suggestedName": "Source détectée (ageos.org)",
+      "detectedFrom": "actor_registry",
+      "contextSnippet": "AGEOS https://www.facebook.com/AGEOS.Tunisie / https://www.ageos.org https://www.facebook.com/aminaedition/?locale=ar_AR  ",
+      "matchedKeywords": [],
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "detectedAt": "2026-12-01T19:09:35.980Z",
+      "status": "added"
+    },
+    {
+      "id": "disc-1796152224247-n3lg",
+      "url": "https://ween.tn/fiche/evaste",
+      "domain": "ween.tn",
+      "suggestedName": "Source détectée (ween.tn)",
+      "detectedFrom": "actor_registry",
+      "contextSnippet": "Evaste https://www.linkedin.com/company/evaste https://ween.tn/fiche/evaste   ",
+      "matchedKeywords": [],
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "detectedAt": "2026-12-01T19:09:35.980Z",
+      "status": "added"
+    },
+    {
+      "id": "disc-1796152226173-c46q",
+      "url": "https://atelierglibett.com",
+      "domain": "atelierglibett.com",
+      "suggestedName": "Source détectée (atelierglibett.com)",
+      "detectedFrom": "actor_registry",
+      "contextSnippet": "Atelier Glibet https://atelierglibett.com / https://www.facebook.com/profile.php?id=100063638196047   ",
+      "matchedKeywords": [],
+      "sectors": [
+        "Arts visuels & Plastiques"
+      ],
+      "detectedAt": "2026-12-01T19:09:35.980Z",
+      "status": "added"
+    },
+    {
+      "id": "disc-1796152226253-6jt2",
+      "url": "https://endarabe.org.tn",
+      "domain": "endarabe.org.tn",
+      "suggestedName": "Source détectée (endarabe.org.tn)",
+      "detectedFrom": "actor_registry",
+      "contextSnippet": "Enda inter-Arabe https://endarabe.org.tn · soukelkahina.tn · endatao.tn · endatamweel.tn   ",
+      "matchedKeywords": [],
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "detectedAt": "2026-12-01T19:09:35.980Z",
+      "status": "added"
+    },
+    {
+      "id": "disc-1796152226370-0kwm",
+      "url": "https://www.giz.de/",
+      "domain": "giz.de",
+      "suggestedName": "Source détectée (giz.de)",
+      "detectedFrom": "actor_registry",
+      "contextSnippet": "Tounes Wijhetouna https://www.gopa.eu/ ; https://www.giz.de/ ; https://www.creativetunisia.tn/   ",
+      "matchedKeywords": [],
+      "sectors": [
+        "Design, Mode & Métiers d'art"
+      ],
+      "detectedAt": "2026-12-01T19:09:35.980Z",
+      "status": "added"
+    },
+    {
+      "id": "disc-1796152243340-l6d8",
+      "url": "https://creativesynergy.tn",
+      "domain": "creativesynergy.tn",
+      "suggestedName": "Source détectée (creativesynergy.tn)",
+      "detectedFrom": "actor_registry",
+      "contextSnippet": "Creative Synergy Arts & Science (CSAS) https://creativesynergy.tn  Creative Synergy Arts & Science (CSAS) est une initiative entrepreneuriale culturelle basée à Kairouan, dédiée au",
+      "matchedKeywords": [],
+      "sectors": [
+        "Arts visuels & Plastiques"
+      ],
+      "detectedAt": "2026-12-01T19:09:35.980Z",
+      "status": "added"
+    }
+  ],
+  "runs": [
+    {
+      "id": "watch-run-1796152245622",
+      "trigger": "manual",
+      "mode": "economic_rss_html",
+      "llmTokensUsed": 0,
+      "startedAt": "2026-12-01T19:09:35.978Z",
+      "completedAt": "2026-12-01T19:10:45.622Z",
+      "sourcesChecked": 1,
+      "sourcesSucceeded": 1,
+      "sourcesSkippedUnchanged": 0,
+      "sourcesFailed": [],
+      "signalsDetected": 1,
+      "newNewsItemsCount": 1,
+      "newCandidateActorsCount": 1,
+      "dossiersEnrichedCount": 2,
+      "newKeywordsDiscovered": 9,
+      "newSourcesDiscovered": 21,
+      "summary": "Veille économique (0 token LLM) : 1/1 source(s) jointe(s) · 1 signal(aux) · 1 actualité(s) · 2 dossier(s) enrichi(s)."
+    },
+    {
+      "id": "watch-run-1795955398301",
+      "trigger": "manual",
+      "mode": "economic_rss_html",
+      "llmTokensUsed": 0,
+      "startedAt": "2026-11-29T12:29:49.840Z",
+      "completedAt": "2026-11-29T12:29:58.301Z",
+      "sourcesChecked": 1,
+      "sourcesSucceeded": 0,
+      "sourcesSkippedUnchanged": 0,
+      "sourcesFailed": [
+        {
+          "sourceId": "ws-08",
+          "name": "OTDAV — Organisme Tunisien des Droits d’Auteur et des Droits Voisins",
+          "url": "https://www.otdav.tn",
+          "reason": "fetch failed"
+        }
+      ],
+      "signalsDetected": 0,
+      "newNewsItemsCount": 0,
+      "newCandidateActorsCount": 0,
+      "dossiersEnrichedCount": 0,
+      "newKeywordsDiscovered": 0,
+      "newSourcesDiscovered": 0,
+      "summary": "Veille économique (0 token LLM) : 0/1 source(s) jointe(s) · 0 signal(aux) · 0 actualité(s) · 0 dossier(s) enrichi(s)."
+    },
+    {
+      "id": "watch-run-1795910002906",
+      "trigger": "manual",
+      "mode": "economic_rss_html",
+      "llmTokensUsed": 0,
+      "startedAt": "2026-11-28T23:53:20.316Z",
+      "completedAt": "2026-11-28T23:53:22.906Z",
+      "sourcesChecked": 11,
+      "sourcesSucceeded": 6,
+      "sourcesSkippedUnchanged": 0,
+      "sourcesFailed": [
+        {
+          "sourceId": "ws-auto-1795909977433-ndg",
+          "name": "POLYSMART (polysmart.tn)",
+          "url": "https://polysmart.tn",
+          "reason": "fetch failed"
+        },
+        {
+          "sourceId": "ws-auto-1795909977592-usf",
+          "name": "CCIH (ccih.tn)",
+          "url": "https://ccih.tn",
+          "reason": "fetch failed"
+        },
+        {
+          "sourceId": "ws-auto-1795909977663-fpx",
+          "name": "CREATIVESFAX (creativesfax.org)",
+          "url": "https://creativesfax.org",
+          "reason": "fetch failed"
+        },
+        {
+          "sourceId": "ws-auto-1795909978064-mt5",
+          "name": "SICCAVENERIA (siccaveneria.org)",
+          "url": "https://siccaveneria.org",
+          "reason": "fetch failed"
+        },
+        {
+          "sourceId": "ws-auto-1795909978129-gez",
+          "name": "PATRIMOINE-SEJNANE (patrimoine-sejnane.tn)",
+          "url": "https://patrimoine-sejnane.tn",
+          "reason": "fetch failed"
+        }
+      ],
+      "signalsDetected": 4,
+      "newNewsItemsCount": 4,
+      "newCandidateActorsCount": 6,
+      "dossiersEnrichedCount": 2,
+      "newKeywordsDiscovered": 12,
+      "newSourcesDiscovered": 0,
+      "summary": "Veille économique (0 token LLM) : 6/11 source(s) jointe(s) · 4 signal(aux) · 4 actualité(s) · 2 dossier(s) enrichi(s)."
+    },
+    {
+      "id": "watch-run-1795909986124",
+      "trigger": "weekly_scheduler",
+      "mode": "economic_rss_html",
+      "llmTokensUsed": 0,
+      "startedAt": "2026-11-28T23:52:43.009Z",
+      "completedAt": "2026-11-28T23:53:06.124Z",
+      "sourcesChecked": 16,
+      "sourcesSucceeded": 11,
+      "sourcesSkippedUnchanged": 0,
+      "sourcesFailed": [
+        {
+          "sourceId": "ws-06",
+          "name": "Agence de Mise en Valeur du Patrimoine (AMVPPC)",
+          "url": "https://patrimoine-tunisie.com",
+          "reason": "fetch failed"
+        },
+        {
+          "sourceId": "ws-07",
+          "name": "Flux RSS Culture Tunisie Numérique",
+          "url": "https://tunisienumerique.com/feed/culture",
+          "reason": "Contenu binaire ou média ignoré (image/jpeg)"
+        },
+        {
+          "sourceId": "ws-08",
+          "name": "OTDAV — Organisme Tunisien des Droits d’Auteur et des Droits Voisins",
+          "url": "https://www.otdav.tn",
+          "reason": "fetch failed"
+        },
+        {
+          "sourceId": "ws-10",
+          "name": "Fondation Kamel Lazaar — B7L9 Art Station",
+          "url": "https://www.kamelazaarfoundation.org",
+          "reason": "fetch failed"
+        },
+        {
+          "sourceId": "ws-13",
+          "name": "Caisse des Dépôts et Consignations (CDC Tunisie)",
+          "url": "https://www.cdc.tn",
+          "reason": "fetch failed"
+        }
+      ],
+      "signalsDetected": 5,
+      "newNewsItemsCount": 5,
+      "newCandidateActorsCount": 9,
+      "dossiersEnrichedCount": 2,
+      "newKeywordsDiscovered": 0,
+      "newSourcesDiscovered": 0,
+      "summary": "Veille économique (0 token LLM) : 11/16 source(s) jointe(s) · 5 signal(aux) · 5 actualité(s) · 2 dossier(s) enrichi(s)."
+    }
+  ],
+  "updatedAt": "2026-12-01T19:10:45.622Z",
+  "lastScheduledRunAt": "2026-12-01T19:10:45.622Z"
+}

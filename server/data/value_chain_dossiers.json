@@ -1,0 +1,3902 @@
+{
+  "dossiers": [
+    {
+      "id": "vc-1795878907784-bc6pn",
+      "title": "Arts visuels & Plastiques — Tunisie",
+      "createdAt": "2026-11-28T15:15:07.784Z",
+      "updatedAt": "2026-12-01T19:10:45.600Z",
+      "completenessScore": 100,
+      "partie1": {
+        "identification": {
+          "filiereEtudiee": "Arts visuels & Plastiques",
+          "territoire": "Tunisie",
+          "periodeReference": "2026",
+          "perimetreGeographique": "Tunisie",
+          "perimetreEconomique": "Acteurs marchands, associatifs et publics de la filière",
+          "documentsAnalyses": [
+            "Référentiel Observatoire ICC (5 acteurs, 1 relations, 1 dispositifs)",
+            "Référentiel Observatoire ICC (5 acteurs, 0 relations, 1 dispositifs)",
+            "وزارة الشؤون الثقافية (https://www.culture.gov.tn/)",
+            "tunisienumerique.com (https://www.tunisienumerique.com/wp-content/uploads/2025/12/Culture.jpg)",
+            "Déclaration Admin (2026-11-28)",
+            "Référentiel Observatoire ICC (5 acteurs, 0 relations, 0 dispositifs)",
+            "[Veille Web] Home - (https://cnci.tn/)",
+            "[Veille Web] Creative Tunisia 2.0 | Emplois dans l’artisanat, le design et la mode en Tunisie (https://creativetunisia.tn/)",
+            "[Veille Web] CMAM , Centre des Musiques Arabes et Méditerranéennes, Ennejma Ezzahra (https://cmam.tn/)",
+            "[Veille Web] Djerbahood Site officiel - Djerbahood (https://djerbahood.com/)",
+            "Déclaration Admin (2026-11-29)",
+            "[Veille Web] َالرئيسية - ftdp (https://www.ftdanse.tn/fr/)"
+          ],
+          "dateAnalyse": "2026-11-28"
+        },
+        "definition": {
+          "definitionFiliere": {
+            "value": "Écosystème de création, exposition et diffusion des arts visuels et plastiques contemporains en Tunisie (peinture, sculpture, photographie, installations, art numérique).",
+            "status": "Déclaration d'acteur",
+            "sources": [
+              "Chat Admin (admin@icc-observatoire.local, 2026-11-28)"
+            ]
+          },
+          "principalesActivites": {
+            "value": [
+              "Création plastique et ateliers",
+              "Curation et commissariat d'expositions",
+              "Résidences d'artistes",
+              "Vente en galerie et foires",
+              "Médiation culturelle."
+            ],
+            "status": "Déclaration d'acteur",
+            "sources": [
+              "Chat Admin (admin@icc-observatoire.local, 2026-11-28)"
+            ]
+          },
+          "produitsServicesExperiences": {
+            "value": [
+              "Œuvres originales et éditions limitées",
+              "Expositions temporaires et biennales",
+              "Catalogues d'art",
+              "Ateliers pédagogiques."
+            ],
+            "status": "Déclaration d'acteur",
+            "sources": [
+              "Chat Admin (admin@icc-observatoire.local, 2026-11-28)"
+            ]
+          },
+          "specificitesEconomiquesCreatives": {
+            "value": "Forte vitalité artistique concentrée à Tunis et Sousse, mais marché privé étroit dépendant de mécénat bancaire/fondations et de financements internationaux.",
+            "status": "Déclaration d'acteur",
+            "sources": [
+              "Chat Admin (admin@icc-observatoire.local, 2026-11-28)"
+            ]
+          },
+          "relationsAutresFilieresICC": {
+            "value": [],
+            "status": "Information absente",
+            "sources": []
+          }
+        },
+        "caracteristiques": {
+          "organisationGenerale": {
+            "value": "Écosystème dual composé de galeries commerciales privées, fondations/centres indépendants (ex: B7L9, L'Art Rue) et d'institutions publiques (MACAM, CNAP).",
+            "status": "Déclaration d'acteur",
+            "sources": [
+              "Chat Admin (admin@icc-observatoire.local, 2026-11-28)"
+            ]
+          },
+          "niveauStructuration": {
+            "value": "Structuration intermédiaire, faible couverture statistique des revenus artistes et absence de statut social protecteur effectif.",
+            "status": "Déclaration d'acteur",
+            "sources": [
+              "Chat Admin (admin@icc-observatoire.local, 2026-11-28)"
+            ]
+          },
+          "diversiteActeurs": {
+            "value": "",
+            "status": "Information absente",
+            "sources": []
+          },
+          "modesProduction": {
+            "value": "",
+            "status": "Information absente",
+            "sources": []
+          },
+          "principauxMarches": {
+            "value": "Collectionneurs privés nationaux, mécénat d'entreprise tunisien, diaspora et foires internationales (Paris, Dakar, Dubaï).",
+            "status": "Déclaration d'acteur",
+            "sources": [
+              "Chat Admin (admin@icc-observatoire.local, 2026-11-28)"
+            ]
+          },
+          "specificitesTerritoriales": {
+            "value": "",
+            "status": "Information absente",
+            "sources": []
+          },
+          "contraintesReglementaires": {
+            "value": "Droits de douane à l'export/import temporaire des œuvres, accès limité au financement bancaire, manque d'espaces de stockage et de conservation.",
+            "status": "Déclaration d'acteur",
+            "sources": [
+              "Chat Admin (admin@icc-observatoire.local, 2026-11-28)"
+            ]
+          }
+        }
+      },
+      "partie2": {
+        "etapes": [
+          {
+            "id": "st-1795905175521-0",
+            "order": 1,
+            "etape": "Recherche & Résidence",
+            "fonctionPrincipale": "Expérimentation artistique et résidences",
+            "activites": [
+              "Expérimentation artistique et résidences"
+            ],
+            "acteursConcernes": [
+              "Artistes",
+              "B7L9",
+              "L'Art Rue"
+            ],
+            "valeurCreee": "Capital créatif et prototypes",
+            "produitOuResultat": "Œuvres préparatoires",
+            "ressourcesNecessaires": [],
+            "competencesMobilisees": [],
+            "coutsOuInvestissementsConnus": "",
+            "revenusOuValorisationsPossibles": "",
+            "dependancesAutresEtapes": [],
+            "maillonsManquants": [
+              "Bourses de mobilité insuffisantes"
+            ],
+            "evidenceStatus": "Déclaration d'acteur",
+            "sources": [
+              "Chat Admin (admin@icc-observatoire.local, 2026-11-28)"
+            ]
+          },
+          {
+            "id": "st-1795905175521-1",
+            "order": 2,
+            "etape": "Création & Production",
+            "fonctionPrincipale": "Production d'œuvres en atelier et fabrication",
+            "activites": [
+              "Production d'œuvres en atelier et fabrication"
+            ],
+            "acteursConcernes": [
+              "Plasticiens",
+              "ateliers de fonderie/encadrement"
+            ],
+            "valeurCreee": "Œuvres originales",
+            "produitOuResultat": "Collection ou série d'œuvres",
+            "ressourcesNecessaires": [],
+            "competencesMobilisees": [],
+            "coutsOuInvestissementsConnus": "",
+            "revenusOuValorisationsPossibles": "",
+            "dependancesAutresEtapes": [],
+            "maillonsManquants": [
+              "Coût élevé des matériaux importés"
+            ],
+            "evidenceStatus": "Déclaration d'acteur",
+            "sources": [
+              "Chat Admin (admin@icc-observatoire.local, 2026-11-28)"
+            ]
+          },
+          {
+            "id": "st-1795905175521-2",
+            "order": 3,
+            "etape": "Curation & Diffusion",
+            "fonctionPrincipale": "Commissariat, scénographie et expositions",
+            "activites": [
+              "Commissariat, scénographie et expositions"
+            ],
+            "acteursConcernes": [
+              "Galeries",
+              "musées",
+              "biennales",
+              "tiers-lieux"
+            ],
+            "valeurCreee": "Visibilité, légitimation et accès public",
+            "produitOuResultat": "Exposition / Biennale",
+            "ressourcesNecessaires": [],
+            "competencesMobilisees": [],
+            "coutsOuInvestissementsConnus": "",
+            "revenusOuValorisationsPossibles": "",
+            "dependancesAutresEtapes": [],
+            "maillonsManquants": [
+              "Décentralisation faible hors Grand Tunis"
+            ],
+            "evidenceStatus": "Déclaration d'acteur",
+            "sources": [
+              "Chat Admin (admin@icc-observatoire.local, 2026-11-28)"
+            ]
+          },
+          {
+            "id": "st-1795905175521-3",
+            "order": 4,
+            "etape": "Commercialisation & Droits",
+            "fonctionPrincipale": "Vente directe, foires, mécénat et droits d'auteur",
+            "activites": [
+              "Vente directe, foires, mécénat et droits d'auteur"
+            ],
+            "acteursConcernes": [
+              "Galeries",
+              "collectionneurs",
+              "OTDAV"
+            ],
+            "valeurCreee": "Monétisation et valorisation patrimoniale",
+            "produitOuResultat": "Revenus de cession et droits",
+            "ressourcesNecessaires": [],
+            "competencesMobilisees": [],
+            "coutsOuInvestissementsConnus": "",
+            "revenusOuValorisationsPossibles": "",
+            "dependancesAutresEtapes": [],
+            "maillonsManquants": [
+              "Faible traçabilité du droit de suite"
+            ],
+            "evidenceStatus": "Déclaration d'acteur",
+            "sources": [
+              "Chat Admin (admin@icc-observatoire.local, 2026-11-28)"
+            ]
+          }
+        ],
+        "fonctionsTransversales": [
+          {
+            "id": "tf-1795905175521-0",
+            "fonction": "Formation et développement des compétences",
+            "acteursImpliques": [
+              "ISBAT",
+              "Beaux-Arts de Sousse/Gabès"
+            ],
+            "contributionChaine": "Enseignement académique et ateliers pratiques",
+            "lacunesIdentifiees": "Lacunes en gestion de carrière et marché de l'art",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sources": [
+              "Chat Admin (admin@icc-observatoire.local, 2026-11-28)"
+            ]
+          },
+          {
+            "id": "tf-1795905175521-1",
+            "fonction": "Financement et investissement",
+            "acteursImpliques": [
+              "Ministère Culture",
+              "Fondation Kamel Lazaar",
+              "Institut Français"
+            ],
+            "contributionChaine": "Soutien institutionnel et mécénat privé",
+            "lacunesIdentifiees": "Dispositifs ponctuels sans fonds de roulement",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sources": [
+              "Chat Admin (admin@icc-observatoire.local, 2026-11-28)"
+            ]
+          }
+        ]
+      },
+      "partie3": {
+        "categoriesIdentifiees": [
+          "Structures d'accompagnement",
+          "Lieux et infrastructures",
+          "Institutions publiques",
+          "Producteurs et entreprises créatives"
+        ],
+        "fichesActeurs": [
+          {
+            "id": "vca-demo-tn-002",
+            "linkedObservatoryActorId": "demo-tn-002",
+            "nomActeur": "Fondation Kamel Lazaar (B7L9 Art Station)",
+            "categorie": "Structures d'accompagnement",
+            "fonctionDansChaine": "Centre d'art contemporain & Espace expérimental",
+            "etapePrincipale": "Expositions internationales",
+            "activites": [
+              "Expositions internationales",
+              "Résidences d'artistes",
+              "Ateliers pédagogiques",
+              "Conférences"
+            ],
+            "ressourcesMobilisees": [
+              "Tunis",
+              "Art contemporain",
+              "Bhar Lazreg",
+              "Mécénat",
+              "Résidence"
+            ],
+            "competences": [],
+            "produitsOuServices": [
+              "Expositions internationales",
+              "Résidences d'artistes",
+              "Ateliers pédagogiques",
+              "Conférences"
+            ],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [
+              "Mécénat privé & Sponsoring"
+            ],
+            "dependances": [],
+            "contributionCreationValeur": "Station artistique expérimentale à Bhar Lazreg (La Marsa), proposant des expositions d'art contemporain, une bibliothèque ouverte, des résidences et des programmes communautaires.",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Fait documenté",
+            "sourcesDocumentaires": [
+              "Publication JORT association loi 2011 & inauguration 2019",
+              "https://kamellazaarfoundation.org/initiatives/b7l9",
+              "Observatoire ICC (fiche demo-tn-002, provenance: demonstration)"
+            ]
+          },
+          {
+            "id": "vca-demo-tn-003",
+            "linkedObservatoryActorId": "demo-tn-003",
+            "nomActeur": "L'Art Rue (Association & Festival Dream City)",
+            "categorie": "Structures d'accompagnement",
+            "fonctionDansChaine": "Arts de la rue et création in situ",
+            "etapePrincipale": "Biennale Dream City",
+            "activites": [
+              "Biennale Dream City",
+              "Résidences en Médina",
+              "Éducation artistique",
+              "Publications"
+            ],
+            "ressourcesMobilisees": [
+              "Tunis",
+              "Dream City",
+              "Médina",
+              "Spectacle vivant",
+              "Espace public"
+            ],
+            "competences": [],
+            "produitsOuServices": [
+              "Biennale Dream City",
+              "Résidences en Médina",
+              "Éducation artistique",
+              "Publications"
+            ],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [
+              "Modèle hybride / Mixte"
+            ],
+            "dependances": [],
+            "contributionCreationValeur": "Fabrique citoyenne de création artistique dans l'espace public au cœur de la Médina de Tunis, productrice de la biennale pluridisciplinaire Dream City.",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Fait documenté",
+            "sourcesDocumentaires": [
+              "Statuts associatifs JORT n°2007-003",
+              "https://lartrue.org",
+              "Observatoire ICC (fiche demo-tn-003, provenance: demonstration)"
+            ]
+          },
+          {
+            "id": "vca-demo-tn-007",
+            "linkedObservatoryActorId": "demo-tn-007",
+            "nomActeur": "Djerba Hood (Projet Street Art Erriadh)",
+            "categorie": "Lieux et infrastructures",
+            "fonctionDansChaine": "Art urbain (Street art) in situ & Tourisme créatif",
+            "etapePrincipale": "Fresques murales permanentes",
+            "activites": [
+              "Fresques murales permanentes",
+              "Parcours pédestre d'art",
+              "Médiation culturelle insulaire"
+            ],
+            "ressourcesMobilisees": [
+              "Médenine",
+              "Street Art",
+              "Djerba",
+              "Erriadh",
+              "Fresques",
+              "Tourisme culturel"
+            ],
+            "competences": [],
+            "produitsOuServices": [
+              "Fresques murales permanentes",
+              "Parcours pédestre d'art",
+              "Médiation culturelle insulaire"
+            ],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [
+              "Mécénat privé & Sponsoring"
+            ],
+            "dependances": [],
+            "contributionCreationValeur": "Musée d'art urbain à ciel ouvert fondé dans le village millénaire d'Erriadh à Djerba, rassemblant des œuvres monumentales créées par des artistes internationaux.",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Fait documenté",
+            "sourcesDocumentaires": [
+              "Manifestation Galerie Itinerrance 2014 & Association Djerba Culture",
+              "https://djerbahood.com",
+              "Observatoire ICC (fiche demo-tn-007, provenance: demonstration)"
+            ]
+          },
+          {
+            "id": "vca-demo-tn-008",
+            "linkedObservatoryActorId": "demo-tn-008",
+            "nomActeur": "Centre Culturel International de Hammamet (Dar Sébastien)",
+            "categorie": "Institutions publiques",
+            "fonctionDansChaine": "Festival international et centre pluridisciplinaire",
+            "etapePrincipale": "Festival d'Hammamet",
+            "activites": [
+              "Festival d'Hammamet",
+              "Résidences d'artistes",
+              "Colloques méditerranéens",
+              "Visites de domaine"
+            ],
+            "ressourcesMobilisees": [
+              "Nabeul",
+              "Dar Sébastien",
+              "Hammamet",
+              "Festival",
+              "Théâtre",
+              "Jardin remarquable"
+            ],
+            "competences": [],
+            "produitsOuServices": [
+              "Festival d'Hammamet",
+              "Résidences d'artistes",
+              "Colloques méditerranéens",
+              "Visites de domaine"
+            ],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [
+              "Modèle hybride / Mixte"
+            ],
+            "dependances": [],
+            "contributionCreationValeur": "Propriété historique d'architecture méditerranéenne d'exception, abritant un théâtre de plein air, le Festival International de Hammamet et des résidences artistiques.",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Fait documenté",
+            "sourcesDocumentaires": [
+              "Décret n° 64-325 du 1er octobre 1964",
+              "https://ccih.tn",
+              "Observatoire ICC (fiche demo-tn-008, provenance: demonstration)"
+            ]
+          },
+          {
+            "id": "vca-demo-tn-011",
+            "linkedObservatoryActorId": "demo-tn-011",
+            "nomActeur": "Théâtre El Teatro (Espace d'Art et de Création)",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Théâtre indépendant & Galerie d'art contemporain",
+            "etapePrincipale": "Saison théâtrale continue",
+            "activites": [
+              "Saison théâtrale continue",
+              "Studio d'art dramatique",
+              "Expositions plastiques",
+              "Débats d'idées"
+            ],
+            "ressourcesMobilisees": [
+              "Tunis",
+              "Théâtre",
+              "Indépendant",
+              "Taoufik Jebali",
+              "Belvédère",
+              "Spectacle"
+            ],
+            "competences": [],
+            "produitsOuServices": [
+              "Saison théâtrale continue",
+              "Studio d'art dramatique",
+              "Expositions plastiques",
+              "Débats d'idées"
+            ],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [
+              "Billetterie & Événementiel"
+            ],
+            "dependances": [],
+            "contributionCreationValeur": "Premier espace théâtral et scénique indépendant en Tunisie fondé en 1987 par Taoufik Jebali et Zeineb Farhat, haut lieu de liberté artistique et de création contemporaine.",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Fait documenté",
+            "sourcesDocumentaires": [
+              "Agrément salle de spectacle Ministère Affaires Culturelles",
+              "https://elteatro.net",
+              "Observatoire ICC (fiche demo-tn-011, provenance: demonstration)"
+            ]
+          },
+          {
+            "id": "vca-imp-1795911356426-0",
+            "nomActeur": "Centre national de traduction",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis _Prototype collecte de données (1).xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: _Prototype collecte de données (1).xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-0",
+            "nomActeur": "MACAM TUNIS",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Université / École / Recherche",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-1",
+            "nomActeur": "UAPT",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Association culturelle / ONG",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Fait documenté",
+            "sourcesDocumentaires": [
+              "https://www.facebook.com/aminaedition/?locale=ar_AR",
+              "Sources Web (1 à 4 salariés (facebook.com))"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-2",
+            "nomActeur": "Syndicat des Métiers des Arts Plastiques (affilié à l'UGTT)",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Association culturelle / ONG",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Fait documenté",
+            "sourcesDocumentaires": [
+              "https://www.facebook.com/aminaedition/?locale=ar_AR",
+              "Sources Web (1 à 4 salariés (facebook.com))"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-3",
+            "nomActeur": "Jaou",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Association culturelle / ONG",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-4",
+            "nomActeur": "Selma Feriani Gallery",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-5",
+            "nomActeur": "Elmarsa Gallery (Galerie El Marsa)",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [
+              "galerie"
+            ],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [
+              "galerie"
+            ],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-6",
+            "nomActeur": "AGorgi",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-7",
+            "nomActeur": "Le Violon Bleu",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-8",
+            "nomActeur": "Musk and Amber Gallery",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-9",
+            "nomActeur": "32Bis",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Association culturelle / ONG",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-10",
+            "nomActeur": "TGM",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Université / École / Recherche",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-11",
+            "nomActeur": "Lab619",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-12",
+            "nomActeur": "Fondation Rambourg",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Université / École / Recherche",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-13",
+            "nomActeur": "CNAV",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Université / École / Recherche",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-14",
+            "nomActeur": "TBWA",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-15",
+            "nomActeur": "Please Films",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [
+              "film"
+            ],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [
+              "film"
+            ],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-16",
+            "nomActeur": "The Full Room Studio",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-17",
+            "nomActeur": "PULP Ground",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-18",
+            "nomActeur": "Lezart digital",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-19",
+            "nomActeur": "eSseda.lab السّدة",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Association culturelle / ONG",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Sousse"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-20",
+            "nomActeur": "KULTUR ENSEMBLE",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-21",
+            "nomActeur": "Houmtek",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-22",
+            "nomActeur": "Border Studies Research Group مجموعة بحث دراسات الحدود",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Sousse"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Fait documenté",
+            "sourcesDocumentaires": [
+              "https://www.facebook.com/aminaedition/?locale=ar_AR",
+              "Sources Web (1 à 4 salariés (facebook.com))"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-23",
+            "nomActeur": "Programme ACERCA",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-24",
+            "nomActeur": "Creative Force",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-25",
+            "nomActeur": "DigiArt Living Lab (DALL)",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-26",
+            "nomActeur": "El Fabrika",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-27",
+            "nomActeur": "Fonds ANAVA",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-28",
+            "nomActeur": "Flywheel",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-29",
+            "nomActeur": "Marges27",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Fait documenté",
+            "sourcesDocumentaires": [
+              "https://www.facebook.com/aminaedition/?locale=ar_AR",
+              "Sources Web (1 à 4 salariés (facebook.com))"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-30",
+            "nomActeur": "Laboratoire Gouvernance",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Fait documenté",
+            "sourcesDocumentaires": [
+              "https://www.facebook.com/aminaedition/?locale=ar_AR",
+              "Sources Web (1 à 4 salariés (facebook.com))"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-31",
+            "nomActeur": "Tfanen – Tunisie Creative",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-32",
+            "nomActeur": "Chaire Unesco Ède",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-33",
+            "nomActeur": "Ville à Hauteur d'Enfant",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Fait documenté",
+            "sourcesDocumentaires": [
+              "https://www.facebook.com/aminaedition/?locale=ar_AR",
+              "Sources Web (1 à 4 salariés (facebook.com))"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-34",
+            "nomActeur": "Verd'art ( SENS.)",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Fait documenté",
+            "sourcesDocumentaires": [
+              "https://www.facebook.com/aminaedition/?locale=ar_AR",
+              "Sources Web (1 à 4 salariés (facebook.com))"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-35",
+            "nomActeur": "Festvial Jaou Tunis",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-36",
+            "nomActeur": "echos,electrik",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-37",
+            "nomActeur": "Atelier Glibet",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-38",
+            "nomActeur": "Collectif créatif Tunis",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Fait documenté",
+            "sourcesDocumentaires": [
+              "https://www.facebook.com/aminaedition/?locale=ar_AR",
+              "Sources Web (1 à 4 salariés (facebook.com))"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-39",
+            "nomActeur": "TACIR – Talents, Arts, Créativité, Image, Inclusion, Recherche",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-40",
+            "nomActeur": "CFW",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-41",
+            "nomActeur": "Massari",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-42",
+            "nomActeur": "Demo Day – TICDCE",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-43",
+            "nomActeur": "Raïdet",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-44",
+            "nomActeur": "Transtyx Collective",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          },
+          {
+            "id": "vca-imp-1795990803873-45",
+            "nomActeur": "Museum Lab",
+            "categorie": "Producteurs et entreprises créatives",
+            "fonctionDansChaine": "Entreprise privée (SARL, SUARL, SA)",
+            "etapePrincipale": "À qualifier",
+            "activites": [],
+            "ressourcesMobilisees": [
+              "Tunis"
+            ],
+            "competences": [],
+            "produitsOuServices": [],
+            "clientsOuBeneficiaires": [],
+            "partenaires": [],
+            "sourcesRevenusConnues": [],
+            "dependances": [],
+            "contributionCreationValeur": "Importé depuis modele_import_icc_tunisie_rempli.xlsx",
+            "roleStructurel": "Standard",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sourcesDocumentaires": [
+              "Fichier importé: modele_import_icc_tunisie_rempli.xlsx"
+            ]
+          }
+        ],
+        "synthesePositionnement": {
+          "acteursDominants": [],
+          "acteursIntermediaires": [],
+          "acteursEmergents": [],
+          "acteursIndispensablesPeuVisibles": [],
+          "fonctionsInsuffisammentRepresentees": []
+        }
+      },
+      "partie4": {
+        "analyseRelations": {
+          "value": "",
+          "status": "Information absente",
+          "sources": []
+        },
+        "matriceInteractions": [
+          {
+            "id": "vcr-rel-02",
+            "acteurEmetteur": "L'Art Rue",
+            "acteurDestinataire": "Fondation Kamel Lazaar (B7L9 Art Station)",
+            "typeRelation": "collaborator",
+            "ressourceEchangee": "Coproduction d'expositions in situ et résidences croisées d'artistes méditerranéens",
+            "objectif": "Coproduction d'expositions in situ et résidences croisées d'artistes méditerranéens",
+            "frequence": "Continue / Active",
+            "evidenceStatus": "Documentée",
+            "sources": [
+              "Observatoire ICC — Relation #rel-02"
+            ]
+          },
+          {
+            "id": "rel-1795905175521-0",
+            "acteurEmetteur": "Fondation Kamel Lazaar (B7L9)",
+            "acteurDestinataire": "Artistes plasticiens émergents",
+            "typeRelation": "Financement",
+            "ressourceEchangee": "Bourses de résidence et production",
+            "objectif": "Soutien à la création contemporaine",
+            "frequence": "Annuelle",
+            "evidenceStatus": "Déclarée par un acteur",
+            "sources": [
+              "Chat Admin (admin@icc-observatoire.local, 2026-11-28)"
+            ]
+          },
+          {
+            "id": "rel-1795905175521-1",
+            "acteurEmetteur": "Galeries privées (Elmarsa, Gorgi)",
+            "acteurDestinataire": "Collectionneurs & Foires",
+            "typeRelation": "Commerciale",
+            "ressourceEchangee": "Œuvres et certificats d'authenticité",
+            "objectif": "Mise en marché nationale et export",
+            "frequence": "Continue",
+            "evidenceStatus": "Déclarée par un acteur",
+            "sources": [
+              "Chat Admin (admin@icc-observatoire.local, 2026-11-28)"
+            ]
+          },
+          {
+            "id": "rel-1795905175521-2",
+            "acteurEmetteur": "ISBAT Tunis",
+            "acteurDestinataire": "Studios & Ateliers indépendants",
+            "typeRelation": "Formation",
+            "ressourceEchangee": "Jeunes diplômés et compétences",
+            "objectif": "Renouvellement des talents",
+            "frequence": "Annuelle",
+            "evidenceStatus": "Déclarée par un acteur",
+            "sources": [
+              "Chat Admin (admin@icc-observatoire.local, 2026-11-28)"
+            ]
+          }
+        ],
+        "analyseDependances": {
+          "acteursClesFiliere": {
+            "value": [],
+            "status": "Information absente",
+            "sources": []
+          },
+          "relationsSansAlternative": {
+            "value": [],
+            "status": "Information absente",
+            "sources": []
+          },
+          "dependancesEconomiquesTech": {
+            "value": [],
+            "status": "Information absente",
+            "sources": []
+          },
+          "situationsConcentration": {
+            "value": [],
+            "status": "Information absente",
+            "sources": []
+          },
+          "relationsFragilisantes": {
+            "value": [],
+            "status": "Information absente",
+            "sources": []
+          },
+          "possibilitesCooperation": {
+            "value": [],
+            "status": "Information absente",
+            "sources": []
+          }
+        }
+      },
+      "partie5": {
+        "typologieFlux": {
+          "fluxFinancement": {
+            "value": [],
+            "status": "Information absente",
+            "sources": []
+          },
+          "fluxRevenus": {
+            "value": [],
+            "status": "Information absente",
+            "sources": []
+          },
+          "fluxRessources": {
+            "value": [],
+            "status": "Information absente",
+            "sources": []
+          },
+          "fluxValeurImmaterielle": {
+            "value": [],
+            "status": "Information absente",
+            "sources": []
+          }
+        },
+        "matriceFluxFinanciers": [
+          {
+            "id": "vcf-fund-03",
+            "financeurOuPayeur": "Fondation Kamel Lazaar",
+            "beneficiaire": "Acteurs éligibles (Arts visuels & Plastiques, Tiers-lieux & Fablabs culturels)",
+            "categorieFlux": "financement",
+            "natureFlux": "Bourse de création — Bourses de Création et Résidence B7L9 / Kamel Lazaar Foundation (plafond indicatif dispositif)",
+            "montant": 25000,
+            "uniteMonetaire": "TND",
+            "periode": "2025-05-15",
+            "statut": "annoncé",
+            "isObservedVsEstimate": "donnee_observee",
+            "evidenceStatus": "Fait documenté",
+            "source": "https://kamellazaarfoundation.org",
+            "note": "Montant plafond du dispositif (ne pas confondre avec un décaissement réalisé)."
+          },
+          {
+            "id": "fl-1795905175521-0",
+            "financeurOuPayeur": "Ministère des Affaires Culturelles",
+            "beneficiaire": "Projets Arts Visuels",
+            "categorieFlux": "financement",
+            "natureFlux": "Subvention publique annuelle (plafond indicatif)",
+            "montant": 20000,
+            "uniteMonetaire": "TND",
+            "periode": "2026",
+            "statut": "annoncé",
+            "isObservedVsEstimate": "estimation",
+            "evidenceStatus": "Déclaration d'acteur",
+            "source": "Chat Admin (admin@icc-observatoire.local, 2026-11-28)"
+          },
+          {
+            "id": "fl-1795905175521-1",
+            "financeurOuPayeur": "Collectionneurs privés",
+            "beneficiaire": "Galeries d'art contemporain",
+            "categorieFlux": "revenu",
+            "natureFlux": "Ventes d'œuvres déclarées par galeries (ordre de grandeur indicatif)",
+            "montant": 150000,
+            "uniteMonetaire": "TND",
+            "periode": "2025",
+            "statut": "estimé",
+            "isObservedVsEstimate": "estimation",
+            "evidenceStatus": "Déclaration d'acteur",
+            "source": "Chat Admin (admin@icc-observatoire.local, 2026-11-28)"
+          }
+        ],
+        "circulationValeur": {
+          "ouValeurEstCreee": {
+            "value": "La valeur est initialement créée par les artistes plasticiens lors de la recherche, de la résidence (ex: B7L9, L'Art Rue) et de la production d'œuvres originales en atelier.",
+            "status": "Interprétation analytique",
+            "sources": [
+              "Synthèse analytique du dossier"
+            ]
+          },
+          "ouValeurEstTransformee": {
+            "value": "La valeur est transformée et amplifiée lors de la curation, de la mise en espace (expositions, biennales comme Dream City) et de la commercialisation par les galeries et espaces culturels indépendants.",
+            "status": "Interprétation analytique",
+            "sources": [
+              "Synthèse analytique du dossier"
+            ]
+          },
+          "quiCapteValeur": {
+            "value": "Les galeries d'art contemporain et les collectionneurs privés captent l'essentiel de la valeur économique marchande, tandis que le mécénat institutionnel (Fondation Kamel Lazaar) capte la valeur symbolique et d'image.",
+            "status": "Interprétation analytique",
+            "sources": [
+              "Synthèse analytique du dossier"
+            ]
+          },
+          "quiSupporteCoutsEtRisques": {
+            "value": "Les artistes plasticiens et les structures indépendantes supportent la quasi-totalité des coûts et risques (coût élevé des matériaux importés, absence de fonds de roulement, absence de statut social protecteur effectif).",
+            "status": "Interprétation analytique",
+            "sources": [
+              "Synthèse analytique du dossier"
+            ]
+          },
+          "pouvoirNegociation": {
+            "value": "Le pouvoir de négociation est asymétrique et favorable aux intermédiaires structurés (galeries, grands mécènes) face à des artistes isolés aux revenus peu traçables.",
+            "status": "Interprétation analytique",
+            "sources": [
+              "Synthèse analytique du dossier"
+            ]
+          },
+          "retentionFiliereVsFuite": {
+            "value": "Fuite partielle de la valeur potentielle à l'international lors des ventes en foires extérieures sans retombées fiscales directes locales, compensée en partie par les flux des collectionneurs privés (estimés à 150 000 TND en 2025).",
+            "status": "Interprétation analytique",
+            "sources": [
+              "Synthèse analytique du dossier"
+            ]
+          },
+          "desequilibresContributionRemuneration": {
+            "value": "Déséquilibre prononcé entre la forte intensité de création des artistes et leur faible rémunération directe, ainsi que l'absence de traçabilité et de perception effective du droit de suite via l'OTDAV.",
+            "status": "Interprétation analytique",
+            "sources": [
+              "Synthèse analytique du dossier"
+            ]
+          },
+          "analyseQuantitativeNote": "4 flux recensés (agrégats strictement séparés par nature, devise et statut).",
+          "analyseQualitativeNote": "Information documentée via les déclarations de l'Observatoire ICC (2026-11-28). Le modèle repose sur un écosystème dual sous-financé du point de vue public direct."
+        }
+      },
+      "partie6": {
+        "fichesSynergies": [
+          {
+            "id": "syn-1795905175521-0",
+            "categorie": "Synergies de ressources",
+            "synergieIdentifiee": "Mutualisation d'ateliers et résidences B7L9 / Dream City",
+            "estExistante": true,
+            "acteursImpliques": [
+              "Fondation Kamel Lazaar",
+              "L'Art Rue",
+              "artistes"
+            ],
+            "besoinInitial": "Partage d'espaces de production, de médiation et visibilité internationale",
+            "ressourcesComplementaires": [],
+            "formeCooperation": "Coopération documentée/déclarée",
+            "mecanismeCreationValeur": "Partage d'espaces de production, de médiation et visibilité internationale",
+            "beneficesParActeur": [],
+            "beneficesCollectifs": "Forte fréquentation publique et rayonnement international",
+            "conditionsFonctionnement": [],
+            "risques": [],
+            "resultatsDocumentes": "Forte fréquentation publique et rayonnement international",
+            "potentielReproduction": "À évaluer selon territoire",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sources": [
+              "Chat Admin (admin@icc-observatoire.local, 2026-11-28)"
+            ]
+          },
+          {
+            "id": "syn-1795905175521-1",
+            "categorie": "Synergies commerciales",
+            "synergieIdentifiee": "Guichet mutualisé export & douane pour galeries tunisiennes",
+            "estExistante": false,
+            "acteursImpliques": [
+              "Galeries privées",
+              "CEPEX",
+              "Ministère Culture"
+            ],
+            "besoinInitial": "Simplification des carnets ATA et participation groupée aux foires",
+            "ressourcesComplementaires": [],
+            "formeCooperation": "Coopération documentée/déclarée",
+            "mecanismeCreationValeur": "Simplification des carnets ATA et participation groupée aux foires",
+            "beneficesParActeur": [],
+            "beneficesCollectifs": "Réduction des coûts logistiques à l'export",
+            "conditionsFonctionnement": [],
+            "risques": [],
+            "resultatsDocumentes": "Réduction des coûts logistiques à l'export",
+            "potentielReproduction": "À évaluer selon territoire",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sources": [
+              "Chat Admin (admin@icc-observatoire.local, 2026-11-28)"
+            ]
+          }
+        ],
+        "modelesReussite": []
+      },
+      "partie7": {
+        "forces": {
+          "value": [
+            "Vivier reconnu de talents issus des Beaux-Arts et dynamisme des fondations indépendantes",
+            "Visibilité croissante sur la scène méditerranéenne et africaine",
+            "Forte vitalité artistique et créativité reconnue concentrée dans les pôles urbains (Tunis, Sousse, Djerba).",
+            "Présence d'acteurs associatifs et fondations dynamiques (Fondation Kamel Lazaar / B7L9, L'Art Rue, Djerba Hood).",
+            "Existence de synergies documentées entre structures d'accompagnement et espaces de résidences."
+          ],
+          "status": "Interprétation analytique",
+          "sources": [
+            "Chat Admin (admin@icc-observatoire.local, 2026-11-28)",
+            "Synthèse dossier"
+          ]
+        },
+        "faiblessesRuptures": {
+          "maillonsSousDeveloppes": [],
+          "problemesCoordination": [],
+          "difficultesFinancement": [],
+          "coutsExcessifs": [],
+          "deficitsCompetences": [],
+          "problemesAccesMarches": [],
+          "dependancesCritiques": [],
+          "evidenceStatus": "Information absente",
+          "sources": []
+        },
+        "opportunitesSynergies": {
+          "value": [
+            "Création d'un passeport logistique export ICC",
+            "Couplage arts visuels avec architecture, design et tourisme culturel",
+            "Mutualisation d'ateliers et résidences croisées (ex: B7L9 / Dream City).",
+            "Création d'un guichet mutualisé pour l'export et la gestion des carnets ATA avec le CEPEX et le Ministère de la Culture."
+          ],
+          "status": "Interprétation analytique",
+          "sources": [
+            "Chat Admin (admin@icc-observatoire.local, 2026-11-28)",
+            "Synthèse dossier"
+          ]
+        },
+        "risquesVulnerabilites": {
+          "economiques": [],
+          "organisationnels": [],
+          "technologiques": [],
+          "institutionnels": [],
+          "evidenceStatus": "Information absente",
+          "sources": []
+        },
+        "enjeuxPrioritaires": [
+          {
+            "id": "enj-1795905175522-0",
+            "enjeu": "Précarité économique et accès aux matériaux",
+            "causeIdentifiee": "Coûts d'importation des fournitures et étroitesse du marché local",
+            "acteursConcernes": [
+              "Artistes indépendants"
+            ],
+            "consequence": "Abandon ou exil des talents",
+            "priorite": "Critique",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sources": [
+              "Chat Admin (admin@icc-observatoire.local, 2026-11-28)"
+            ]
+          },
+          {
+            "enjeu": "Sécurisation du statut social et des revenus des artistes",
+            "causeIdentifiee": "Faible couverture statistique des revenus des artistes et absence de statut social protecteur effectif.",
+            "acteursConcernes": [
+              "Artistes",
+              "Ministère des Affaires Culturelles",
+              "OTDAV"
+            ],
+            "consequence": "Précarité accrue des créateurs et fuite des talents vers d'autres secteurs ou territoires.",
+            "priorite": "Critique",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sources": [
+              "Chat Admin (admin@icc-observatoire.local, 2026-11-28)"
+            ],
+            "id": "enj-1795905232830-w4t0"
+          },
+          {
+            "enjeu": "Soutien logistique et douanier à l'internationalisation",
+            "causeIdentifiee": "Droits de douane à l'export/import temporaire des œuvres et complexité des procédures logistiques.",
+            "acteursConcernes": [
+              "Galeries privées",
+              "CEPEX",
+              "Ministère Culture"
+            ],
+            "consequence": "Frein à la participation aux foires internationales et limitation de la visibilité globale de la filière.",
+            "priorite": "Haute",
+            "evidenceStatus": "Déclaration d'acteur",
+            "sources": [
+              "Chat Admin (admin@icc-observatoire.local, 2026-11-28)"
+            ],
+            "id": "enj-1795905232830-tder"
+          }
+        ]
+      },
+      "partie8": {
+        "modelesCooperationPertinents": [],
+        "fichesModelesSucces": [],
+        "recommandations": [
+          {
+            "id": "rec-1795905175522-0",
+            "niveau": "acteur",
+            "problemeCible": "Opacité du marché secondaire",
+            "actionProposee": "Structurer la traçabilité des certificats et éditions limitées",
+            "acteursConcernes": [],
+            "synergieRecherchee": "Galeries & artistes",
+            "resultatAttendu": "Transparence commerciale",
+            "indicateurSuivi": "Meilleure valorisation des cotes",
+            "priorite": "Haute",
+            "evidenceStatus": "Interprétation analytique"
+          },
+          {
+            "id": "rec-1795905175522-1",
+            "niveau": "filiere",
+            "problemeCible": "Coûts douaniers et transport élevés",
+            "actionProposee": "Créer un groupement logistique export pour les foires internationales",
+            "acteursConcernes": [],
+            "synergieRecherchee": "Galeries, collectifs, CEPEX",
+            "resultatAttendu": "Synergie commerciale export",
+            "indicateurSuivi": "Hausse des ventes à l'export",
+            "priorite": "Haute",
+            "evidenceStatus": "Interprétation analytique"
+          },
+          {
+            "id": "rec-1795905175522-2",
+            "niveau": "ecosysteme",
+            "problemeCible": "Lourdeurs administratives et absence de protection sociale",
+            "actionProposee": "Simplifier les procédures douanières temporaires (ATA) et activer le statut de l'artiste",
+            "acteursConcernes": [],
+            "synergieRecherchee": "Ministère Culture, Douanes, OTDAV",
+            "resultatAttendu": "Synergie institutionnelle",
+            "indicateurSuivi": "Sécurisation des parcours",
+            "priorite": "Haute",
+            "evidenceStatus": "Interprétation analytique"
+          },
+          {
+            "niveau": "filiere",
+            "problemeCible": "Complexité des procédures douanières et coûts logistiques à l'exportation des œuvres.",
+            "actionProposee": "Mettre en place un guichet mutualisé export et douane (carnets ATA) en collaboration avec le CEPEX.",
+            "acteursConcernes": [
+              "Galeries privées",
+              "CEPEX",
+              "Ministère Culture"
+            ],
+            "synergieRecherchee": "Guichet mutualisé export & douane pour galeries tunisiennes",
+            "resultatAttendu": "Réduction des coûts logistiques à l'export et augmentation de la présence sur les foires internationales.",
+            "indicateurSuivi": "Nombre d'œuvres exportées via le dispositif mutualisé et baisse des coûts de transport déclarés.",
+            "priorite": "Haute",
+            "evidenceStatus": "Déclaration d'acteur",
+            "id": "rec-1795905232830-lufc"
+          },
+          {
+            "niveau": "ecosysteme",
+            "problemeCible": "Précarité des artistes et absence de fonds de roulement pour la production.",
+            "actionProposee": "Pérenniser et élargir les bourses de création et de résidence (type B7L9) couplées à des fonds de garantie bancaire.",
+            "acteursConcernes": [
+              "Fondation Kamel Lazaar",
+              "Ministère des Affaires Culturelles",
+              "Banques partenaires"
+            ],
+            "synergieRecherchee": "Mutualisation d'ateliers et résidences",
+            "resultatAttendu": "Amélioration des conditions de production et de visibilité des artistes émergents.",
+            "indicateurSuivi": "Nombre de bourses attribuées et volume global de production artistique financée.",
+            "priorite": "Haute",
+            "evidenceStatus": "Fait documenté",
+            "id": "rec-1795905232830-n6nd"
+          }
+        ]
+      },
+      "partie9": {
+        "q1FonctionnementReel": "L'écosystème fonctionne de manière duale entre des galeries commerciales privées, des fondations indépendantes (ex: B7L9, L'Art Rue) et des institutions publiques, fortement dépendant du mécénat et des financements internationaux.",
+        "q2ActeursStructurants": "La Fondation Kamel Lazaar (B7L9), L'Art Rue, les galeries privées (Elmarsa, Gorgi), le Ministère des Affaires Culturelles et l'ISBAT sont les piliers de la structure.",
+        "q3PrincipalesInteractions": "Elles se traduisent par des coproductions d'expositions in situ, des résidences croisées (ex: L'Art Rue et B7L9), ainsi que des relations commerciales régulières entre galeries et collectionneurs.",
+        "q4CirculationFinancementsRevenus": "Les flux s'articulent autour de subventions publiques annuelles (ex: Ministère Culture estimées à 20 000 TND en 2026), de bourses privées de création (ex: Fondation Kamel Lazaar plafonnées à 25 000 TND par dispositif) et de ventes d'œuvres en galeries (estimées à 150 000 TND en 2025).",
+        "q5CreationEtCaptationValeur": "La valeur est créée par la recherche et la production des artistes, mais captée principalement par les galeries et collectionneurs, tandis que les créateurs supportent l'essentiel des risques financiers.",
+        "q6SynergiesPerformance": "Les synergies reposent sur la mutualisation d'espaces de production et de résidences (B7L9 / Dream City), générant une forte fréquentation publique et un rayonnement international.",
+        "q7ModelesReussite": "Le modèle hybride associant mécénat privé, résidences artistiques et ancrage patrimonial (comme à la Médina de Tunis ou à Djerba Hood) démontre une forte efficacité culturelle.",
+        "q8PrincipauxBlocages": "Les blocages majeurs incluent les droits de douane à l'export/import temporaire des œuvres, l'accès limité au financement bancaire, le manque d'espaces de stockage et l'absence de statut social protecteur pour les artistes.",
+        "q9OpportunitesCooperation": "Développer des guichets mutualisés pour l'export (CEPEX/Galeries) et renforcer les partenariats public-privé pour les résidences et la formation.",
+        "q10ActionsRenforcementDurable": "Instituer un cadre clair pour le droit de suite (OTDAV), structurer un fonds de roulement pérenne pour la création et simplifier les procédures douanières pour l'art contemporain.",
+        "representationSynthetique": "[Artistes / Ateliers] ---> (Création & Résidences: B7L9, L'Art Rue) ---> [Transformation: Galeries & Expositions] ---> (Commercialisation / Mécénat) ---> [Captation: Collectionneurs & Marché Privé]",
+        "evidenceStatus": "Interprétation analytique"
+      },
+      "sourcesDocumentaires": [
+        {
+          "id": "doc-ws-ws-01",
+          "title": "Ministère des Affaires Culturelles — Tunisie",
+          "url": "https://culture.gov.tn",
+          "sourceType": "observatory_db",
+          "retrievedAt": "2026-11-28T22:22:23.000Z",
+          "excerpt": "Journal officiel et subventions aux associations culturelles",
+          "reliability": "moyenne",
+          "citationsCount": 1,
+          "tags": [
+            "Patrimoine culturel & Musées",
+            "Arts visuels & Plastiques",
+            "Musique, Spectacle vivant & Théâtre"
+          ]
+        },
+        {
+          "id": "doc-ws-ws-07",
+          "title": "Flux RSS Culture Tunisie Numérique",
+          "url": "https://tunisienumerique.com/feed/culture",
+          "sourceType": "observatory_db",
+          "retrievedAt": "2026-11-28T22:22:23.000Z",
+          "excerpt": "Flux automatisé d'actualités culturelles et festivals",
+          "reliability": "moyenne",
+          "citationsCount": 1,
+          "tags": [
+            "Arts visuels & Plastiques",
+            "Musique, Spectacle vivant & Théâtre",
+            "Cinéma, Audiovisuel & Animation"
+          ]
+        },
+        {
+          "id": "doc-scrape-1795905001929-80nb",
+          "title": "وزارة الشؤون الثقافية",
+          "url": "https://www.culture.gov.tn/",
+          "sourceType": "web_page",
+          "retrievedAt": "2026-11-28T22:30:01.131Z",
+          "excerpt": "وزارة الشؤون الثقافية السبت , 28 نوفمبر 2026 المستجدات الأخيرة أشغال الدورة الثالثة لمنتدى تونس للرواية العربية جائزة كتارا للرواية العربية – الدورة 11 الأيام الوطنية للمطالعة والمعلومات تحت شعار &#8220;المكتبة العمومية فضاء للمعرفة ودعامة للتنمية الثقافية &#8220; متابعة الاستعدادات الأخيرة الخاصّة بتنظيم معرض تونس الدولي للكتاب في دورته التاسعة والثلاثين حفل تسليم جوائز تشجيع الدولة للانتاج الأدبي والعلمي بدار الكتب الوطنية فعاليات الدّورة العاشرة لليوم العربي للشعر ندوة فكرية بعنوان : &#8220;نحو تفكّرٍ فلسفيّ عربيّ جديد&#8221; وإطلاق كتاب العرب والحراك الفلسفيّ اليوم الوزير المكلف بتسيير وزارة الشؤون الثقافية يواكب حفل تسليم &#8220;جوائز الكومار الذهبي&#8221; لسنة 2024 البطولة الوطنية للمطالعة في دورتها الثالثة استغلال الكتب الصوتية وذلك بفضاء المكتبة المغاربية ببن عروس بحث عن مقال عشوائي ملخص الموقع RSS انستقرام يوتيوب تويتر فيسبوك بحث عن وزارة الشؤون الثقافية القائمة الرئيسية الوزارة الوزير التنظيم الهيكلي مشمولات الوزارة المؤسسات تحت الإشراف المندوبيات الجهوية مؤسسات العمل الثقافي دور الثقافة والمركبات الثقافية المكتبات المعاهد العمومية للموسيقى والرقص مراكز الفنون الدرامية والركحية النصوص القانونية النصوص القانونية المتعلقة بالقطاعات الثقافية الاتفاقيات الدولية نصوص قانونية م",
+          "reliability": "moyenne",
+          "citationsCount": 1,
+          "tags": [
+            "Arts visuels & Plastiques",
+            "Tunisie"
+          ]
+        },
+        {
+          "id": "doc-chat-1795905175519",
+          "title": "Déclaration Admin (2026-11-28)",
+          "sourceType": "admin_chat",
+          "retrievedAt": "2026-11-28T22:31:43.021Z",
+          "excerpt": "Définition : Écosystème de création, exposition et diffusion des arts visuels et plastiques contemporains en Tunisie (peinture, sculpture, photographie, installations, art numérique).\nActivités : Création plastique et ateliers; Curation et commissariat d'expositions; Résidences d'artistes; Vente en galerie et foires; Médiation culturelle.\nProduits : Œuvres originales et éditions limitées; Expositions temporaires et biennales; Catalogues d'art; Ateliers pédagogiques.\nSpécificité : Forte vitalité artistique concentrée à Tunis et Sousse, mais marché privé étroit dépendant de mécénat bancaire/fondations et de financements internationaux.\nOrganisation : Écosystème dual composé de galeries commerciales privées, fondations/centres indépendants (ex: B7L9, L'Art Rue) et d'institutions publiques (MACAM, CNAP).\nStructuration : Structuration intermédiaire, faible couverture statistique des revenus artistes et absence de statut social protecteur effectif.\nMarchés : Collectionneurs privés nationaux,",
+          "reliability": "moyenne",
+          "citationsCount": 1
+        },
+        {
+          "id": "doc-watch-sig-1795909964810-74hk",
+          "title": "[Veille Web] Home -",
+          "url": "https://cnci.tn/",
+          "sourceType": "web_page",
+          "retrievedAt": "2026-11-28T23:52:43.029Z",
+          "excerpt": "Home - Skip to the content Rechercher : Menu Accueil CNCI Cinémathèque Demande visa d&rsquo;exploitation Creative Digital Lab Contact Actualités Concours externe sur dossier et par épreuves écrites et orales pour le recrutement d&rsquo;un technicien principal يعتزم المركز الوطني للسينما والصورة فتح مناظرة خارجية بالملفات عدد 01 تقني أوّل في اختصاص علوم الإعل [Mots-clés : CNCI, cinéma, cnci]",
+          "reliability": "moyenne",
+          "citationsCount": 1,
+          "tags": [
+            "CNCI",
+            "cinéma",
+            "cnci"
+          ]
+        },
+        {
+          "id": "doc-watch-sig-1795909964810-qwyc",
+          "title": "[Veille Web] Creative Tunisia 2.0 | Emplois dans l’artisanat, le design et la mode en Tunisie",
+          "url": "https://creativetunisia.tn/",
+          "sourceType": "web_page",
+          "retrievedAt": "2026-11-28T23:52:43.029Z",
+          "excerpt": "Creative Tunisia 2.0 | Emplois dans l’artisanat, le design et la mode en Tunisie Aller au contenu Le projet Présentation Partenaires Nos Hubs Créatifs Nos programmes Formation à courte durée Formation par apprentissage Incubation &#038; financement Mise à niveau des entreprises Programme d&#8217;appui Diaspora Success story Opportunités Ressources Nous conta [Mots-clés : design, mode, artisanat]",
+          "reliability": "moyenne",
+          "citationsCount": 1,
+          "tags": [
+            "design",
+            "mode",
+            "artisanat"
+          ]
+        },
+        {
+          "id": "doc-watch-sig-1795910001306-c6p7",
+          "title": "[Veille Web] CMAM , Centre des Musiques Arabes et Méditerranéennes, Ennejma Ezzahra",
+          "url": "https://cmam.tn/",
+          "sourceType": "web_page",
+          "retrievedAt": "2026-11-28T23:53:20.452Z",
+          "excerpt": "CMAM , Centre des Musiques Arabes et Méditerranéennes, Ennejma Ezzahra R&eacute;publique Tunisienne | Minist&egrave;re des Affaires Culturelles Langue Français عربي English Mon Compte Billetterie Connexion S'inscrire Mon Compte Boutique Votre panier est vide Le CMAM Qui sommes nous? Repères historiques Open Data Appel d'offres et consultations Nos partenaire [Mots-clés : musique]",
+          "reliability": "moyenne",
+          "citationsCount": 1,
+          "tags": [
+            "musique"
+          ]
+        },
+        {
+          "id": "doc-watch-sig-1795910001306-zgqm",
+          "title": "[Veille Web] Djerbahood Site officiel - Djerbahood",
+          "url": "https://djerbahood.com/",
+          "sourceType": "web_page",
+          "retrievedAt": "2026-11-28T23:53:20.452Z",
+          "excerpt": "Djerbahood Site officiel - Djerbahood Menu Le Projet Le Village Nous contacter Véritable musée à ciel ouvert, Djerbahood est un lieu authentique,investi par des artistes venus du monde entier. Le village historique et millénaire de Harra Sghira (Erriadh ), située dans l’ile la plus au sud de la Méditerranée à Djerba (Tunisie), a accueilli successivement en 2 [Mots-clés : musée]",
+          "reliability": "moyenne",
+          "citationsCount": 1,
+          "tags": [
+            "musée"
+          ]
+        },
+        {
+          "id": "doc-chat-1795939698814",
+          "title": "Déclaration Admin (2026-11-29)",
+          "sourceType": "admin_chat",
+          "retrievedAt": "2026-11-29T08:07:11.205Z",
+          "excerpt": "Quelles étapes concrètes constituent la chaîne de valeur de cette filière sur le territoire Tunisie ?",
+          "reliability": "moyenne",
+          "citationsCount": 1
+        },
+        {
+          "id": "doc-watch-sig-1796152245594-p4yr",
+          "title": "[Veille Web] َالرئيسية - ftdp",
+          "url": "https://www.ftdanse.tn/fr/",
+          "sourceType": "web_page",
+          "retrievedAt": "2026-12-01T19:10:43.780Z",
+          "excerpt": "َالرئيسية - ftdp Acceuil La fédération Que somme nous? Club Affiliés Dancer Découvrez toutes les danses Adhérer à la FTDAP Athlètes Liste des athlètes Formulaire de candidature Compétitions Résultats Agenda Classement des Compétitions Media bibliothèque videos Bibliotheque photos Contact Ar Shopping cart La Fédération Tunisienne De La Danse Et Activités Para [Mots-clés : danse]",
+          "reliability": "moyenne",
+          "citationsCount": 1,
+          "tags": [
+            "danse"
+          ]
+        }
+      ],
+      "contradictions": [],
+      "donneesManquantes": [],
+      "gaps": [],
+      "chatHistory": [
+        {
+          "id": "msg-init-1795878907784",
+          "sender": "agent",
+          "timestamp": "2026-11-28T15:15:07.784Z",
+          "text": "Dossier initialisé pour la filière « Arts visuels & Plastiques » (Tunisie, période 2026).\n\nJe peux maintenant :\n1. Lancer une collecte automatisée sur Internet (recherche web ciblée + extraction d'URLs) pour documenter la chaîne de valeur, les acteurs, les relations et les flux financiers.\n2. Importer les acteurs et sources déjà présents dans l'Observatoire.\n3. Vous poser des questions ciblées dans ce chat admin pour combler les maillons manquants et qualifier chaque information.",
+          "suggestedQuestions": [
+            "Quels sont les documents de référence ou sites clés pour Arts visuels & Plastiques ?",
+            "Quelles étapes concrètes constituent la chaîne de valeur de cette filière sur le territoire Tunisie ?",
+            "Quels acteurs dominants ou intermédiaires sont déjà connus ?"
+          ]
+        },
+        {
+          "id": "msg-weberr-1795905070325",
+          "sender": "agent",
+          "timestamp": "2026-11-28T22:31:10.324Z",
+          "text": "**Collecte Internet — Repli HTTP direct**\nQuota Gemini API dépassé (429). Mode repli HTTP direct : 2 URL(s) récupérée(s), 0 en échec.\n\n\nVous pouvez continuer à enrichir toutes les parties via le **Chat Admin Interactif** ci-dessous ou en important un document.",
+          "sources": [
+            "https://www.culture.gov.tn/",
+            "https://www.tunisienumerique.com/wp-content/uploads/2025/12/Culture.jpg"
+          ],
+          "webQueriesExecuted": [
+            "\"Arts visuels & Plastiques\" Tunisie filière définition activités marché",
+            "\"Arts visuels & Plastiques\" Tunisie cadre réglementaire structuration marché",
+            "\"Arts visuels & Plastiques\" chaîne de valeur création production distribution Tunisie"
+          ]
+        },
+        {
+          "id": "msg-adm-1795905103021",
+          "sender": "admin",
+          "timestamp": "2026-11-28T22:31:43.021Z",
+          "text": "Définition : Écosystème de création, exposition et diffusion des arts visuels et plastiques contemporains en Tunisie (peinture, sculpture, photographie, installations, art numérique).\nActivités : Création plastique et ateliers; Curation et commissariat d'expositions; Résidences d'artistes; Vente en galerie et foires; Médiation culturelle.\nProduits : Œuvres originales et éditions limitées; Expositions temporaires et biennales; Catalogues d'art; Ateliers pédagogiques.\nSpécificité : Forte vitalité artistique concentrée à Tunis et Sousse, mais marché privé étroit dépendant de mécénat bancaire/fondations et de financements internationaux.\nOrganisation : Écosystème dual composé de galeries commerciales privées, fondations/centres indépendants (ex: B7L9, L'Art Rue) et d'institutions publiques (MACAM, CNAP).\nStructuration : Structuration intermédiaire, faible couverture statistique des revenus artistes et absence de statut social protecteur effectif.\nMarchés : Collectionneurs privés nationaux, mécénat d'entreprise tunisien, diaspora et foires internationales (Paris, Dakar, Dubaï).\nContraintes : Droits de douane à l'export/import temporaire des œuvres, accès limité au financement bancaire, manque d'espaces de stockage et de conservation.\nÉtape : Recherche & Résidence | Expérimentation artistique et résidences | Artistes, B7L9, L'Art Rue | Capital créatif et prototypes | Œuvres préparatoires | Bourses de mobilité insuffisantes\nÉtape : Création & Production | Production d'œuvres en atelier et fabrication | Plasticiens, ateliers de fonderie/encadrement | Œuvres originales | Collection ou série d'œuvres | Coût élevé des matériaux importés\nÉtape : Curation & Diffusion | Commissariat, scénographie et expositions | Galeries, musées, biennales, tiers-lieux | Visibilité, légitimation et accès public | Exposition / Biennale | Décentralisation faible hors Grand Tunis\nÉtape : Commercialisation & Droits | Vente directe, foires, mécénat et droits d'auteur | Galeries, collectionneurs, OTDAV | Monétisation et valorisation patrimoniale | Revenus de cession et droits | Faible traçabilité du droit de suite\nFonction transversale : Formation et développement des compétences | Enseignement académique et ateliers pratiques | ISBAT, Beaux-Arts de Sousse/Gabès | Lacunes en gestion de carrière et marché de l'art\nFonction transversale : Financement et investissement | Soutien institutionnel et mécénat privé | Ministère Culture, Fondation Kamel Lazaar, Institut Français | Dispositifs ponctuels sans fonds de roulement\nInteraction : Fondation Kamel Lazaar (B7L9) -> Artistes plasticiens émergents | Financement | Bourses de résidence et production | Soutien à la création contemporaine | Annuelle\nInteraction : Galeries privées (Elmarsa, Gorgi) -> Collectionneurs & Foires | Commerciale | Œuvres et certificats d'authenticité | Mise en marché nationale et export | Continue\nInteraction : ISBAT Tunis -> Studios & Ateliers indépendants | Formation | Jeunes diplômés et compétences | Renouvellement des talents | Annuelle\nFlux : Ministère des Affaires Culturelles -> Projets Arts Visuels | financement | Subvention publique annuelle (plafond indicatif) | 20000 | TND | 2026 | annoncé | estimation\nFlux : Collectionneurs privés -> Galeries d'art contemporain | revenu | Ventes d'œuvres déclarées par galeries (ordre de grandeur indicatif) | 150000 | TND | 2025 | estimé | estimation\nSynergie : Mutualisation d'ateliers et résidences B7L9 / Dream City | Synergies de ressources | Fondation Kamel Lazaar, L'Art Rue, artistes | Partage d'espaces de production, de médiation et visibilité internationale | Existante | Forte fréquentation publique et rayonnement international\nSynergie : Guichet mutualisé export & douane pour galeries tunisiennes | Synergies commerciales | Galeries privées, CEPEX, Ministère Culture | Simplification des carnets ATA et participation groupée aux foires | Potentielle | Réduction des coûts logistiques à l'export\nForce : Vivier reconnu de talents issus des Beaux-Arts et dynamisme des fondations indépendantes; Visibilité croissante sur la scène méditerranéenne et africaine\nOpportunité : Création d'un passeport logistique export ICC; Couplage arts visuels avec architecture, design et tourisme culturel\nEnjeu : Précarité économique et accès aux matériaux | Coûts d'importation des fournitures et étroitesse du marché local | Artistes indépendants | Abandon ou exil des talents | Critique\nRecommandation : acteur | Structurer la traçabilité des certificats et éditions limitées | Opacité du marché secondaire | Galeries & artistes | Transparence commerciale | Meilleure valorisation des cotes | Nombre d'œuvres certifiées\nRecommandation : filiere | Créer un groupement logistique export pour les foires internationales | Coûts douaniers et transport élevés | Galeries, collectifs, CEPEX | Synergie commerciale export | Hausse des ventes à l'export | Nombre de participations groupées à l'étranger\nRecommandation : ecosysteme | Simplifier les procédures douanières temporaires (ATA) et activer le statut de l'artiste | Lourdeurs administratives et absence de protection sociale | Ministère Culture, Douanes, OTDAV | Synergie institutionnelle | Sécurisation des parcours | Délai de dédouanement et artistes affiliés"
+        },
+        {
+          "id": "msg-agent-1795905175523",
+          "sender": "agent",
+          "timestamp": "2026-11-28T22:32:55.523Z",
+          "evidenceStatus": "Déclaration d'acteur",
+          "sources": [
+            "Chat Admin (admin@icc-observatoire.local)"
+          ],
+          "appliedUpdatesSummary": [
+            "Partie 1.2 Définition enrichie",
+            "Partie 1.3 Caractéristiques enrichies",
+            "4 étape(s) de chaîne de valeur traitée(s) (4 nouvelle(s))",
+            "2 fonction(s) transversale(s) mise(s) à jour",
+            "3 nouvelle(s) interaction(s) ajoutée(s) à la matrice",
+            "2 flux financier(s) documenté(s)",
+            "2 synergie(s) ajoutée(s)",
+            "Forces stratégiques mises à jour",
+            "Opportunités de synergies mises à jour",
+            "1 enjeu(x) prioritaire(s) ajouté(s)",
+            "3 recommandation(s) stratégique(s) ajoutée(s)"
+          ],
+          "text": "Apports intégrés dans le dossier (Partie 1.2 Définition enrichie · Partie 1.3 Caractéristiques enrichies · 4 étape(s) de chaîne de valeur traitée(s) (4 nouvelle(s)) · 2 fonction(s) transversale(s) mise(s) à jour · 3 nouvelle(s) interaction(s) ajoutée(s) à la matrice · 2 flux financier(s) documenté(s) · 2 synergie(s) ajoutée(s) · Forces stratégiques mises à jour · Opportunités de synergies mises à jour · 1 enjeu(x) prioritaire(s) ajouté(s) · 3 recommandation(s) stratégique(s) ajoutée(s)). Complétude : **89%**.\nNote : Quota Gemini API saturé (429) — bascule automatique sur le parseur structuré déterministe.\n\nProchaines questions prioritaires :\n1. [5.3 Circulation de la valeur] Dans cette filière, quels acteurs captent l'essentiel de la valeur économique et lesquels supportent le plus de risques financiers ?\n2. [Partie 9 — Synthèse finale] Souhaitez-vous que je génère la synthèse finale (Partie 9) à partir des preuves actuellement collectées ?",
+          "suggestedQuestions": [
+            "Dans cette filière, quels acteurs captent l'essentiel de la valeur économique et lesquels supportent le plus de risques financiers ?",
+            "Souhaitez-vous que je génère la synthèse finale (Partie 9) à partir des preuves actuellement collectées ?"
+          ]
+        },
+        {
+          "id": "msg-synth-1795905232830",
+          "sender": "agent",
+          "timestamp": "2026-11-28T22:33:52.830Z",
+          "text": "Synthèse stratégique (Parties 5.3, 7, 8 et 9) actualisée à partir des preuves du dossier.\nComplétude actuelle : **100%**.",
+          "evidenceStatus": "Interprétation analytique",
+          "appliedUpdatesSummary": [
+            "Partie 5.3 Circulation de la valeur synthétisée",
+            "Forces stratégiques mises à jour",
+            "Opportunités de synergies mises à jour",
+            "2 enjeu(x) prioritaire(s) ajouté(s)",
+            "2 recommandation(s) stratégique(s) ajoutée(s)",
+            "Partie 9 Synthèse finale mise à jour"
+          ]
+        },
+        {
+          "id": "msg-adm-1795939631205",
+          "sender": "admin",
+          "timestamp": "2026-11-29T08:07:11.205Z",
+          "text": "Quelles étapes concrètes constituent la chaîne de valeur de cette filière sur le territoire Tunisie ?"
+        },
+        {
+          "id": "msg-agent-1795939698816",
+          "sender": "agent",
+          "timestamp": "2026-11-29T08:08:18.816Z",
+          "evidenceStatus": "Hypothèse à vérifier",
+          "sources": [
+            "Chat Admin (admin@icc-observatoire.local)"
+          ],
+          "appliedUpdatesSummary": [],
+          "text": "Message enregistré comme **Déclaration d'acteur** (admin@icc-observatoire.local).\nNote : Quota Gemini API saturé (429) — bascule automatique sur le parseur structuré déterministe.\n\nLes 9 parties principales sont désormais renseignées. Vous pouvez lancer « Synthétiser (7–9) ».",
+          "suggestedQuestions": []
+        }
+      ],
+      "collectionRuns": [
+        {
+          "id": "run-1795905070324",
+          "startedAt": "2026-11-28T22:30:01.131Z",
+          "completedAt": "2026-11-28T22:31:10.324Z",
+          "queries": [
+            "\"Arts visuels & Plastiques\" Tunisie filière définition activités marché",
+            "\"Arts visuels & Plastiques\" Tunisie cadre réglementaire structuration marché",
+            "\"Arts visuels & Plastiques\" chaîne de valeur création production distribution Tunisie"
+          ],
+          "urlsAttempted": [
+            "https://culture.gov.tn",
+            "https://tunisienumerique.com/feed/culture"
+          ],
+          "urlsSucceeded": [
+            "https://www.culture.gov.tn/",
+            "https://www.tunisienumerique.com/wp-content/uploads/2025/12/Culture.jpg"
+          ],
+          "urlsFailed": [],
+          "engine": "direct_http_fetch",
+          "itemsExtracted": 2,
+          "contradictionsFound": 0,
+          "summary": "Quota Gemini API dépassé (429). Mode repli HTTP direct : 2 URL(s) récupérée(s), 0 en échec.",
+          "error": "429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. "
+        }
+      ]
+    },
+    {
+      "id": "vc-tfanen-icc-tunisie-macro",
+      "title": "Écosystème Global des ICC — Tunisie (Étude Tfanen / MAC)",
+      "createdAt": "2026-12-02T20:59:33.214Z",
+      "updatedAt": "2026-12-02T20:59:33.215Z",
+      "completenessScore": 100,
+      "partie1": {
+        "identification": {
+          "filiereEtudiee": "Écosystème Global des ICC (11 Filières Officielles)",
+          "territoire": "Tunisie",
+          "periodeReference": "2019–2030 (Enquête 2021, Subventions 2019)",
+          "perimetreGeographique": "National — 24 gouvernorats de la Tunisie (avec enjeu de décentralisation)",
+          "perimetreEconomique": "11 filières ICC officielles (Architecture, Patrimoine, Arts visuels, Arts de la scène, Musique, Édition, Cinéma & vidéo, Médias audiovisuels, Design & services créatifs, Jeux vidéo & interactivité, Festivals & événements culturels) — hors Artisanat",
+          "documentsAnalyses": [
+            "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)",
+            "Enquête nationale 2021 (722 répondants professionnels ICC)",
+            "Analyse des subventions publiques MAC (exercice 2019 — 46,3 M TND)",
+            "43 rapports diagnostiques et benchmark de 12 pays / 6 modèles internationaux"
+          ],
+          "dateAnalyse": "2026-12-02"
+        },
+        "definition": {
+          "definitionFiliere": {
+            "value": "Toute industrie trouvant son origine dans la créativité individuelle, l'habileté et le talent, et qui possède le potentiel de produire de la richesse et de l'emploi à travers la création et l'exploitation de la propriété intellectuelle.",
+            "status": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          "principalesActivites": {
+            "value": [
+              "Création amont (artistique, littéraire, audiovisuelle, design, développement interactif)",
+              "Production et fabrication (ateliers, studios, tournages, spectacles, édition)",
+              "Distribution physique et numérique (salles, librairies, galeries, VOD/streaming)",
+              "Diffusion et mise à disposition (festivals, maisons de la culture, musées, plateformes)",
+              "Gestion collective et exploitation de la propriété intellectuelle (OTDAV)"
+            ],
+            "status": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          "produitsServicesExperiences": {
+            "value": [
+              "Œuvres d’art visuelles, spectacles vivants, concerts et enregistrements musicaux",
+              "Films, séries, programmes TV/radio, podcasts et jeux vidéo",
+              "Livres imprimés et numériques, presse spécialisée",
+              "Sites patrimoniaux, musées, festivals culturels et services d’architecture/design"
+            ],
+            "status": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          "specificitesEconomiquesCreatives": {
+            "value": "Potentiel économique sous-exploité : dépendance historique à l'État (environ 50 M TND/an), poids prépondérant des festivals (25 % des aides analysées 2019) et exclusion des filières industrielles numériques (Jeux vidéo et Design : 0 % des aides MAC 2019). L'Artisanat est explicitement exclu du périmètre ICC.",
+            "status": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          "relationsAutresFilieresICC": {
+            "value": [
+              "Hybridation Design ↔ Artisanat (limitée institutionnellement par la tutelle Tourisme/Artisanat)",
+              "Patrimoine ↔ Architecture & Numérique (PPP de restauration et numérisation d’archives)",
+              "Édition / Cinéma / Musique ↔ Éducation (clubs scolaires et Chèque Culture)"
+            ],
+            "status": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          }
+        },
+        "caracteristiques": {
+          "organisationGenerale": {
+            "value": "Écosystème piloté centralement par le Ministère des Affaires Culturelles (MAC) via des EPNA et agences spécialisées (CNCI, INP, AMVPPC, ENPFMCA, OTDAV), mais dépendant à plus de 50 % d’autres ministères (Finances, TICDCE, MESRS, Intérieur/Justice/Commerce/Douanes).",
+            "status": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          "niveauStructuration": {
+            "value": "Structuration asymétrique : filières à tutelle publique forte (Cinéma, Patrimoine, Édition, Festivals) mieux dotées ; filières émergentes (Jeux vidéo, Design) peu couvertes et statistiques nationales opaques (NAT 90 mélangeant 3 filières ; NAT 58.21 réduisant le jeu vidéo à l’édition électronique).",
+            "status": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          "diversiteActeurs": {
+            "value": "Créateurs indépendants sans statut social protecteur, PME créatives, opérateurs privés (galeries, producteurs, éditeurs, studios), associations culturelles locales, EPNA/maisons de la culture et bailleurs internationaux (UE/Tfanen).",
+            "status": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          "modesProduction": {
+            "value": "Mixte : production subventionnée ponctuellement par l’État (46,3 M TND analysés en 2019), co-production ou appui international (UE), et production marchande privée limitée par le faible accès au crédit bancaire et la mise en sommeil du FGIC.",
+            "status": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          "principauxMarches": {
+            "value": "Marché domestique contraint par la faible solvabilisation de la demande (réponse envisagée : Chèque Culture) et billetteries souvent non interconnectées ou saturées d’invitations gratuites ; potentiel d’export freiné par les barrières administratives et le piratage.",
+            "status": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          "specificitesTerritoriales": {
+            "value": "Maillage de maisons de la culture dans les régions nécessitant une délégation de programmation aux artistes et associations locales (Produit 3.1) et un réaménagement d’ateliers/salles de proximité (Produit 3.2) ; cercle de validation régional encore à élargir.",
+            "status": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          "contraintesReglementaires": {
+            "value": "64 % des 722 professionnels interrogés en 2021 jugent le cadre juridique inadapté (42 % tout à fait, 22 % moyennement) : autorisations préalables lourdes (tournages), rigidité des marchés publics (restauration patrimoine), absence de statut du créateur et textes obsolètes face au streaming/droits numériques.",
+            "status": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          }
+        }
+      },
+      "partie2": {
+        "etapes": [
+          {
+            "id": "st-tf-1",
+            "order": 1,
+            "etape": "1. Recherche, formation & préparation",
+            "fonctionPrincipale": "Développement des compétences, R&D créative et accès aux résidences",
+            "activites": [
+              "Formation initiale & continue",
+              "Résidences artistiques",
+              "Élaboration de business plans"
+            ],
+            "acteursConcernes": [
+              "MESRS",
+              "Ministère Formation Professionnelle",
+              "MAC",
+              "Créateurs"
+            ],
+            "valeurCreee": "Capital humain et technicité (métiers en pénurie : VFX, régisseurs, restaurateurs, level designers)",
+            "produitOuResultat": "Talents qualifiés et projets bancables",
+            "ressourcesNecessaires": [
+              "Cursus adaptés (Master management culturel)",
+              "Ateliers et résidences (Produit 3.2)"
+            ],
+            "competencesMobilisees": [
+              "Gestion entrepreneuriale",
+              "Ingénierie culturelle",
+              "Métiers numériques 3D/jeu vidéo"
+            ],
+            "coutsOuInvestissementsConnus": "Non chiffré séparément dans l’étude",
+            "revenusOuValorisationsPossibles": "Employabilité accrue et création d’entreprises formelles",
+            "dependancesAutresEtapes": [
+              "Homologation MESRS (long terme, aucune activité P1 en Effet 4)"
+            ],
+            "maillonsManquants": [
+              "Déficit de compétences managériales et financières des créateurs"
+            ],
+            "evidenceStatus": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          {
+            "id": "st-tf-2",
+            "order": 2,
+            "etape": "2. Création et conception",
+            "fonctionPrincipale": "Production de propriété intellectuelle originale",
+            "activites": [
+              "Écriture, composition, design, prototypage de jeux, création plastique"
+            ],
+            "acteursConcernes": [
+              "Auteurs",
+              "Artistes",
+              "Architectes",
+              "Designers",
+              "Studios"
+            ],
+            "valeurCreee": "Actifs immatériels protégés par la propriété intellectuelle",
+            "produitOuResultat": "Œuvres originales, scénarios, prototypes",
+            "ressourcesNecessaires": [
+              "Statut juridique du créateur (Produit 1.4)",
+              "Bourses & fonds de création"
+            ],
+            "competencesMobilisees": [
+              "Créativité individuelle, habileté, talent"
+            ],
+            "coutsOuInvestissementsConnus": "Précarité sociale non couverte actuellement",
+            "revenusOuValorisationsPossibles": "Droits d’auteur (OTDAV), cessions de licences",
+            "dependancesAutresEtapes": [
+              "Protection sociale et reconnaissance juridique préalable"
+            ],
+            "maillonsManquants": [
+              "Absence de statut légal protecteur du créateur"
+            ],
+            "evidenceStatus": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          {
+            "id": "st-tf-3",
+            "order": 3,
+            "etape": "3. Production et financement",
+            "fonctionPrincipale": "Financement, fabrication, tournage, édition et mise en scène",
+            "activites": [
+              "Financement public/privé",
+              "Tournage/Enregistrement",
+              "Fabrication & Restauration"
+            ],
+            "acteursConcernes": [
+              "MAC",
+              "CNCI",
+              "INP",
+              "SOTUGAR (FGIC)",
+              "CDC",
+              "TICDCE",
+              "Producteurs privés"
+            ],
+            "valeurCreee": "Transformation des idées en biens et services culturels commercialisables",
+            "produitOuResultat": "Films, livres, spectacles, expositions, jeux vidéo",
+            "ressourcesNecessaires": [
+              "Enveloppe ~50 M TND/an (46,3 M analysés 2019)",
+              "FGIC",
+              "Fonds ICC CDC/TICDCE"
+            ],
+            "competencesMobilisees": [
+              "Production exécutive",
+              "Montage financier",
+              "Conservation/Restauration"
+            ],
+            "coutsOuInvestissementsConnus": "46,3 M TND d’aides publiques analysées en 2019 (sur ~50 M TND/an)",
+            "revenusOuValorisationsPossibles": "Coédition, coproduction, crédits d’impôt (Creative Act)",
+            "dependancesAutresEtapes": [
+              "Autorisations de tournage (CNCI)",
+              "Marchés publics (patrimoine)"
+            ],
+            "maillonsManquants": [
+              "72 % jugent les subventions dysfonctionnelles",
+              "FGIC en sommeil",
+              "Jeux vidéo/Design exclus"
+            ],
+            "evidenceStatus": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          {
+            "id": "st-tf-4",
+            "order": 4,
+            "etape": "4. Distribution & diffusion physique/numérique",
+            "fonctionPrincipale": "Mise en marché, exploitation en salle, édition, festivals et plateformes",
+            "activites": [
+              "Programmation",
+              "Billetterie",
+              "Streaming/VOD",
+              "Exportation"
+            ],
+            "acteursConcernes": [
+              "Festivals",
+              "ENPFMCA",
+              "Maisons de la culture",
+              "Exploitants ciné",
+              "Plateformes"
+            ],
+            "valeurCreee": "Rencontre avec les publics et génération de recettes de marché",
+            "produitOuResultat": "Entrées billetterie, ventes, audiences numériques",
+            "ressourcesNecessaires": [
+              "Billetterie électronique CNCI",
+              "Salles réhabilitées",
+              "Plateformes numériques"
+            ],
+            "competencesMobilisees": [
+              "Tourneurs, agents de diffusion",
+              "Marketing digital"
+            ],
+            "coutsOuInvestissementsConnus": "Manque à gagner lié aux invitations gratuites (>10 %) et à l’absence de billetterie connectée",
+            "revenusOuValorisationsPossibles": "Billetterie revalorisée, abonnements streaming, ventes librairies",
+            "dependancesAutresEtapes": [
+              "Contractualisation maisons de la culture avec associations locales"
+            ],
+            "maillonsManquants": [
+              "Salles de proximité fermées",
+              "Absence de tourneurs/agents structurés"
+            ],
+            "evidenceStatus": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          {
+            "id": "st-tf-5",
+            "order": 5,
+            "etape": "5. Consommation, droits & valorisation secondaire",
+            "fonctionPrincipale": "Accès des publics, perception des droits et réutilisation des archives",
+            "activites": [
+              "Clubs culturels scolaires",
+              "Chèque Culture",
+              "Gestion collective OTDAV",
+              "Numérisation archives"
+            ],
+            "acteursConcernes": [
+              "Publics jeunes",
+              "Ministère Éducation",
+              "OTDAV",
+              "Douanes/Justice/Intérieur"
+            ],
+            "valeurCreee": "Solvabilisation de la demande et réinjection des droits vers les créateurs",
+            "produitOuResultat": "Redevance copie privée, droits de diffusion, archives numérisées",
+            "ressourcesNecessaires": [
+              "Loi de finances copie privée numérique",
+              "Application anti-piratage"
+            ],
+            "competencesMobilisees": [
+              "Gestion collective de PI",
+              "Archivage numérique"
+            ],
+            "coutsOuInvestissementsConnus": "Pertes dues au piratage et copie privée non perçue sur USB/smartphones",
+            "revenusOuValorisationsPossibles": "Redevance copie privée élargie, accords bilatéraux OTDAV",
+            "dependancesAutresEtapes": [
+              "Pouvoir coercitif Intérieur/Justice/Commerce/Douanes"
+            ],
+            "maillonsManquants": [
+              "Faible recouvrement des droits numériques et impunité du piratage"
+            ],
+            "evidenceStatus": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          }
+        ],
+        "fonctionsTransversales": [
+          {
+            "id": "ft-tf-gov",
+            "fonction": "Institutions et réglementation",
+            "acteursImpliques": [
+              "MAC",
+              "DGICC (à créer)",
+              "CNCI",
+              "INS",
+              "APII",
+              "Présidence du Gouvernement"
+            ],
+            "contributionChaine": "Pilotage stratégique GAR/GBO, adoption nomenclature 11 filières, révision des lois et cahiers des charges.",
+            "lacunesIdentifiees": "64 % jugent le cadre inadapté ; dépendance à >50 % d’autres ministères sans instance interministérielle.",
+            "evidenceStatus": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          {
+            "id": "ft-tf-fin",
+            "fonction": "Financement et investissement",
+            "acteursImpliques": [
+              "MAC",
+              "Ministère Finances",
+              "SOTUGAR (FGIC)",
+              "CDC",
+              "TICDCE"
+            ],
+            "contributionChaine": "Subventions publiques (~50 M TND/an), garanties bancaires (FGIC), capital investissement (CDC/TICDCE), mécénat.",
+            "lacunesIdentifiees": "72 % jugent les subventions dysfonctionnelles ; banques réticentes ; FGIC en sommeil.",
+            "evidenceStatus": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          {
+            "id": "ft-tf-pi",
+            "fonction": "Gestion des droits et propriété intellectuelle",
+            "acteursImpliques": [
+              "OTDAV",
+              "Intérieur",
+              "Justice",
+              "Commerce",
+              "Douanes"
+            ],
+            "contributionChaine": "Protection des œuvres, perception et répartition des droits d’auteur et redevance copie privée.",
+            "lacunesIdentifiees": "Piratage insuffisamment réprimé et assiette copie privée inadaptée aux supports numériques.",
+            "evidenceStatus": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          {
+            "id": "ft-tf-form",
+            "fonction": "Formation et développement des compétences",
+            "acteursImpliques": [
+              "MESRS",
+              "Ministère Formation Professionnelle",
+              "MAC"
+            ],
+            "contributionChaine": "Master management culturel, formation entrepreneuriat et cursus jeux vidéo / métiers techniques.",
+            "lacunesIdentifiees": "Aucune activité P1 ; délais longs d’homologation des maquettes pédagogiques.",
+            "evidenceStatus": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          {
+            "id": "ft-tf-num",
+            "fonction": "Technologie et outils numériques",
+            "acteursImpliques": [
+              "MAC",
+              "CNCI",
+              "TICDCE",
+              "Plateformes privées"
+            ],
+            "contributionChaine": "Billetterie électronique cinéma, numérisation des archives, plateformes streaming, Open Data MAC.",
+            "lacunesIdentifiees": "Dématérialisation administrative et statistiques INS/RNE/MAC encore fragmentées.",
+            "evidenceStatus": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          }
+        ]
+      },
+      "partie3": {
+        "categoriesIdentifiees": [
+          "Institutions publiques",
+          "Financeurs et investisseurs",
+          "Intermédiaires et agents",
+          "Lieux et infrastructures",
+          "Organismes de formation",
+          "Producteurs et entreprises créatives",
+          "Créateurs et auteurs"
+        ],
+        "fichesActeurs": [
+          {
+            "id": "vca-tf-mac",
+            "nomActeur": "Ministère des Affaires Culturelles (MAC) & future DGICC",
+            "categorie": "Institutions publiques",
+            "fonctionDansChaine": "Tutelle sectorielle, financeur principal et futur pilote GAR/GBO (DGICC)",
+            "etapePrincipale": "Financement & Gouvernance transversale",
+            "activites": [
+              "Attribution subventions (~50 M TND/an)",
+              "Pilotage EPNA",
+              "Réformes législatives"
+            ],
+            "ressourcesMobilisees": [
+              "Budget public ~50 M TND/an",
+              "Réseau maisons de la culture et EPNA"
+            ],
+            "competences": [
+              "Politiques culturelles",
+              "Gestion budgétaire GBO (en déploiement)"
+            ],
+            "produitsOuServices": [
+              "Subventions",
+              "Autorisations",
+              "Open Data culturel (Produit 3.4)"
+            ],
+            "clientsOuBeneficiaires": [
+              "Opérateurs des 11 filières",
+              "EPNA",
+              "Publics tunisiens"
+            ],
+            "partenaires": [
+              "Union Européenne (Tfanen)",
+              "Matine Consulting",
+              "INS",
+              "APII",
+              "CDC"
+            ],
+            "sourcesRevenusConnues": [
+              "Budget de l’État"
+            ],
+            "dependances": [
+              "Ministère des Finances, MESRS, Présidence du Gouvernement (>50 % des activités)"
+            ],
+            "contributionCreationValeur": "Financeur quasi exclusif actuel devant pivoter vers la régulation et l’équité d’impact.",
+            "roleStructurel": "Acteur dominant",
+            "evidenceStatus": "Fait documenté",
+            "sourcesDocumentaires": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          {
+            "id": "vca-tf-cnci",
+            "nomActeur": "CNCI (Centre National du Cinéma et de l’Image)",
+            "categorie": "Institutions publiques",
+            "fonctionDansChaine": "Régulation, autorisations de tournage et billetterie centralisée cinéma",
+            "etapePrincipale": "Production & Distribution cinéma",
+            "activites": [
+              "Délivrance autorisations tournage (à digitaliser)",
+              "Gestion future billetterie connectée"
+            ],
+            "ressourcesMobilisees": [
+              "Prérogatives réglementaires",
+              "Enveloppe Cinéma 7,2 M TND (2019)"
+            ],
+            "competences": [
+              "Administration filière cinématographique"
+            ],
+            "produitsOuServices": [
+              "Autorisations digitalisées",
+              "Données billetterie centralisée"
+            ],
+            "clientsOuBeneficiaires": [
+              "Producteurs",
+              "Distributeurs et exploitants de salles"
+            ],
+            "partenaires": [
+              "MAC",
+              "Exploitants cinémas"
+            ],
+            "sourcesRevenusConnues": [
+              "Dotations publiques"
+            ],
+            "dependances": [
+              "Actualisation des textes et cahiers des charges (Produits 1.1 & 1.2)"
+            ],
+            "contributionCreationValeur": "Clé de voûte de la transparence des recettes salles et de l’attractivité tournages.",
+            "roleStructurel": "Acteur dominant",
+            "evidenceStatus": "Fait documenté",
+            "sourcesDocumentaires": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          {
+            "id": "vca-tf-otdav",
+            "nomActeur": "OTDAV (Organisme Tunisien des Droits d’Auteur et des Droits Voisins)",
+            "categorie": "Intermédiaires et agents",
+            "fonctionDansChaine": "Gestion collective des droits d’auteur et répartition de la copie privée",
+            "etapePrincipale": "Exploitation des droits & valorisation secondaire",
+            "activites": [
+              "Collecte des droits",
+              "Répartition copie privée",
+              "Accords de réciprocité étrangers"
+            ],
+            "ressourcesMobilisees": [
+              "Cadre légal propriété littéraire et artistique"
+            ],
+            "competences": [
+              "Gestion collective de PI"
+            ],
+            "produitsOuServices": [
+              "Reversement des droits aux ayants droit"
+            ],
+            "clientsOuBeneficiaires": [
+              "Auteurs, compositeurs, créateurs"
+            ],
+            "partenaires": [
+              "Intérieur",
+              "Justice",
+              "Commerce",
+              "Douanes",
+              "Organismes étrangers"
+            ],
+            "sourcesRevenusConnues": [
+              "Redevances droits d’auteur et copie privée"
+            ],
+            "dependances": [
+              "Application coercitive par ministères régaliens et loi de finances sur supports numériques"
+            ],
+            "contributionCreationValeur": "Assure le retour économique vers les créateurs en aval.",
+            "roleStructurel": "Acteur indispensable peu visible",
+            "evidenceStatus": "Fait documenté",
+            "sourcesDocumentaires": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          {
+            "id": "vca-tf-sotugar",
+            "nomActeur": "SOTUGAR / Fonds de Garantie des Industries Culturelles (FGIC)",
+            "categorie": "Financeurs et investisseurs",
+            "fonctionDansChaine": "Garantie bancaire dédiée aux projets ICC (en sommeil à réactiver)",
+            "etapePrincipale": "Financement de la production et croissance",
+            "activites": [
+              "Garantie de prêts bancaires pour entreprises ICC"
+            ],
+            "ressourcesMobilisees": [
+              "Fonds FGIC"
+            ],
+            "competences": [
+              "Ingénierie financière de garantie"
+            ],
+            "produitsOuServices": [
+              "Couverture du risque bancaire"
+            ],
+            "clientsOuBeneficiaires": [
+              "PME et porteurs de projets ICC"
+            ],
+            "partenaires": [
+              "Banques commerciales",
+              "Ministère des Finances",
+              "MAC"
+            ],
+            "sourcesRevenusConnues": [
+              "Dotations publiques / commissions"
+            ],
+            "dependances": [
+              "Réactivation effective et appropriation par les banques commerciales"
+            ],
+            "contributionCreationValeur": "Débloque le financement bancaire privé aujourd’hui bloqué par la perception du risque.",
+            "roleStructurel": "Acteur indispensable peu visible",
+            "evidenceStatus": "Fait documenté",
+            "sourcesDocumentaires": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          {
+            "id": "vca-tf-cdc-ticdce",
+            "nomActeur": "CDC (Caisse des Dépôts et Consignations) & Fonds TIC (TICDCE)",
+            "categorie": "Financeurs et investisseurs",
+            "fonctionDansChaine": "Portage du futur Fonds d’investissement pour le développement des ICC",
+            "etapePrincipale": "Production & Émergence numérique (Jeux vidéo, plateformes)",
+            "activites": [
+              "Co-investissement dans les filières ICC modernes"
+            ],
+            "ressourcesMobilisees": [
+              "Capitaux CDC + TICDCE"
+            ],
+            "competences": [
+              "Investissement en capital et numérique"
+            ],
+            "produitsOuServices": [
+              "Prises de participation et financement d’amorçage/développement"
+            ],
+            "clientsOuBeneficiaires": [
+              "Studios jeux vidéo, start-ups médias/streaming, entreprises ICC"
+            ],
+            "partenaires": [
+              "MAC",
+              "Ministère des Technologies de la Communication"
+            ],
+            "sourcesRevenusConnues": [
+              "Rendements d’investissement"
+            ],
+            "dependances": [
+              "Coordination interministérielle MAC – TICDCE – Finances"
+            ],
+            "contributionCreationValeur": "Comble l’exclusion des filières modernes (jeux vidéo, design, plateformes) des aides classiques.",
+            "roleStructurel": "Acteur émergent",
+            "evidenceStatus": "Fait documenté",
+            "sourcesDocumentaires": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          {
+            "id": "vca-tf-ins-apii",
+            "nomActeur": "INS & APII (avec RNE)",
+            "categorie": "Institutions publiques",
+            "fonctionDansChaine": "Production statistique et codification officielle (NAT 2009 / CTP)",
+            "etapePrincipale": "Fonction transversale Data & Pilotage",
+            "activites": [
+              "Tenue des nomenclatures NAT 2009 / CTP",
+              "Registre des entreprises"
+            ],
+            "ressourcesMobilisees": [
+              "Bases statistiques nationales"
+            ],
+            "competences": [
+              "Statistique économique"
+            ],
+            "produitsOuServices": [
+              "Indicateurs sectoriels (actuellement divergents avec le MAC)"
+            ],
+            "clientsOuBeneficiaires": [
+              "Décideurs publics",
+              "Observatoires"
+            ],
+            "partenaires": [
+              "MAC",
+              "DGICC"
+            ],
+            "sourcesRevenusConnues": [
+              "Budget de l’État"
+            ],
+            "dependances": [
+              "Adoption officielle de la nomenclature 11 filières et clés de ventilation NAT 90 / 58.21"
+            ],
+            "contributionCreationValeur": "Conditionne la mesurabilité GBO des 108 activités.",
+            "roleStructurel": "Acteur indispensable peu visible",
+            "evidenceStatus": "Fait documenté",
+            "sourcesDocumentaires": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          }
+        ],
+        "synthesePositionnement": {
+          "acteursDominants": [
+            "Ministère des Affaires Culturelles (MAC)",
+            "CNCI",
+            "Grands EPNA & Festivals (INP, AMVPPC, ENPFMCA)"
+          ],
+          "acteursIntermediaires": [
+            "Associations culturelles locales",
+            "Maisons d’édition privées",
+            "Galeries et producteurs"
+          ],
+          "acteursEmergents": [
+            "CDC & Fonds TIC (TICDCE)",
+            "Studios jeux vidéo et médias délinéarisés"
+          ],
+          "acteursIndispensablesPeuVisibles": [
+            "OTDAV",
+            "SOTUGAR (FGIC)",
+            "INS / APII / RNE",
+            "Tourneurs & régisseurs techniques"
+          ],
+          "fonctionsInsuffisammentRepresentees": [
+            "Capital-investissement privé et garanties bancaires actives",
+            "Agents de diffusion / tourneurs et management entrepreneurial",
+            "Collecte statistique ventilée par filière (NAT 90 / 58.21)"
+          ]
+        }
+      },
+      "partie4": {
+        "analyseRelations": {
+          "value": "Relations fortement polarisées autour du financement public descendant (MAC -> filières), avec une fragilité critique des coordinations horizontales interministérielles et des partenariats public-privé (PPP encore bloqués dans le code du patrimoine).",
+          "status": "Fait documenté",
+          "sources": [
+            "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+          ]
+        },
+        "matriceInteractions": [
+          {
+            "id": "rel-tf-1",
+            "acteurEmetteur": "Union Européenne (Tfanen)",
+            "acteurDestinataire": "Ministère des Affaires Culturelles (MAC)",
+            "typeRelation": "Partenariat",
+            "ressourceEchangee": "Appui méthodologique (Matine Consulting) et élaboration feuille de route GAR",
+            "objectif": "Doter la Tunisie d’un plan stratégique 2022–2030 aligné GBO",
+            "frequence": "Programme structurant",
+            "evidenceStatus": "Documentée",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          {
+            "id": "rel-tf-2",
+            "acteurEmetteur": "Ministère des Affaires Culturelles (MAC)",
+            "acteurDestinataire": "Festivals, Patrimoine, Cinéma, Scène, Édition, Musique, Arts visuels",
+            "typeRelation": "Financement",
+            "ressourceEchangee": "46,3 M TND de subventions directes analysées en 2019 (sur ~50 M TND/an)",
+            "objectif": "Soutien à la création et fonctionnement institutionnel",
+            "frequence": "Annuelle",
+            "evidenceStatus": "Documentée",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          {
+            "id": "rel-tf-3",
+            "acteurEmetteur": "Ministère des Finances",
+            "acteurDestinataire": "MAC & Opérateurs ICC",
+            "typeRelation": "Institutionnelle",
+            "ressourceEchangee": "Validation Creative Act, réactivation FGIC et copie privée en loi de finances",
+            "objectif": "Déblocage des incitations fiscales et financements diversifiés",
+            "frequence": "Conditionnelle (Lois de finances)",
+            "evidenceStatus": "Documentée",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          {
+            "id": "rel-tf-4",
+            "acteurEmetteur": "CDC & Fonds TIC (TICDCE)",
+            "acteurDestinataire": "Entreprises ICC (dont Jeux vidéo & Plateformes)",
+            "typeRelation": "Financement",
+            "ressourceEchangee": "Fonds d’investissement pour le développement des ICC (Produit 2.3)",
+            "objectif": "Financement en capital des filières créatives et numériques",
+            "frequence": "À déployer (2023–2025)",
+            "evidenceStatus": "Documentée",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          {
+            "id": "rel-tf-5",
+            "acteurEmetteur": "MAC",
+            "acteurDestinataire": "Associations et artistes locaux",
+            "typeRelation": "Coopération territoriale",
+            "ressourceEchangee": "Délégation de programmation dans les maisons de la culture (Produit 3.1)",
+            "objectif": "Diversifier l’offre culturelle en région et attirer les jeunes",
+            "frequence": "Contractuelle",
+            "evidenceStatus": "Documentée",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          {
+            "id": "rel-tf-6",
+            "acteurEmetteur": "Institutions publiques d’édition",
+            "acteurDestinataire": "Maisons d’édition privées",
+            "typeRelation": "Production",
+            "ressourceEchangee": "Coédition d’ouvrages (Produit 5.1)",
+            "objectif": "Refonte de la politique nationale du livre",
+            "frequence": "En projet",
+            "evidenceStatus": "Documentée",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          {
+            "id": "rel-tf-7",
+            "acteurEmetteur": "OTDAV",
+            "acteurDestinataire": "Intérieur, Justice, Commerce, Douanes",
+            "typeRelation": "Institutionnelle",
+            "ressourceEchangee": "Contrôle et application coercitive des droits de propriété littéraire et artistique",
+            "objectif": "Lutte contre le piratage et recouvrement des droits",
+            "frequence": "Continue (à renforcer)",
+            "evidenceStatus": "Documentée",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          }
+        ],
+        "analyseDependances": {
+          "acteursClesFiliere": {
+            "value": [
+              "Ministère des Affaires Culturelles (financeur quasi exclusif actuel)",
+              "Ministère des Finances (arbitre fiscal et financier indispensable)",
+              "CNCI, OTDAV, SOTUGAR, CDC/TICDCE"
+            ],
+            "status": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          "relationsSansAlternative": {
+            "value": [
+              "Adoption du Creative Act et taxe copie privée -> dépendance exclusive au Ministère des Finances",
+              "Application anti-piratage -> dépendance aux ministères régaliens (Intérieur, Justice, Commerce, Douanes)",
+              "Homologation des Masters et cursus -> dépendance exclusive au MESRS et à la Formation Professionnelle"
+            ],
+            "status": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          "dependancesEconomiquesTech": {
+            "value": [
+              "Forte dépendance aux subventions publiques (25 % concentrés sur les festivals)",
+              "Absence de billetterie électronique centralisée privant la filière cinéma de données fiables"
+            ],
+            "status": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          "situationsConcentration": {
+            "value": [
+              "59 % des subventions MAC 2019 (27,1 M TND sur 46,3 M) concentrées sur 3 filières : Festivals (25 %), Patrimoine (18 %), Cinéma (16 %)."
+            ],
+            "status": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          "relationsFragilisantes": {
+            "value": [
+              "72 % des acteurs jugent les commissions d’attribution des subventions dysfonctionnelles (manque de transparence et d’évaluation d’impact).",
+              "Invitations gratuites excessives réduisant l’autofinancement des salles et festivals."
+            ],
+            "status": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          "possibilitesCooperation": {
+            "value": [
+              "Co-gestion CDC + TICDCE pour le fonds d’investissement ICC",
+              "Coédition public-privé (Produit 5.1) et délégation Maisons de la Culture aux associations (Produit 3.1)",
+              "Partenariat MAC – Ministère Éducation (clubs scolaires et Chèque Culture)"
+            ],
+            "status": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          }
+        }
+      },
+      "partie5": {
+        "typologieFlux": {
+          "fluxFinancement": {
+            "value": [
+              "Enveloppe budgétaire annuelle globale de l’État en subventions et acquisitions : ~50 M TND/an (ordre de grandeur global)",
+              "Subventions publiques décaissées MAC 2019 analysées : 46,3 M TND ventilés sur 7 filières",
+              "Fonds de garantie FGIC (SOTUGAR — en sommeil, à réactiver) et futur Fonds d’investissement ICC (CDC + TICDCE)"
+            ],
+            "status": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          "fluxRevenus": {
+            "value": [
+              "Billetterie festivals et cinémas (sous-optimisée par invitations gratuites et absence de billetterie connectée)",
+              "Droits d’auteur et redevance pour copie privée (OTDAV, assiette à élargir aux supports numériques)"
+            ],
+            "status": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          "fluxRessources": {
+            "value": [
+              "Maisons de la culture régionales, salles de cinéma de proximité, ateliers et résidences",
+              "Archives audiovisuelles, cinématographiques et scéniques à numériser"
+            ],
+            "status": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          "fluxValeurImmaterielle": {
+            "value": [
+              "Propriété intellectuelle (droits d’auteur, licences, accords de réciprocité OTDAV)",
+              "Données statistiques fiabilisées (future nomenclature officielle + Open Data MAC)"
+            ],
+            "status": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          }
+        },
+        "matriceFluxFinanciers": [
+          {
+            "id": "flow-tf-2019-festivals",
+            "financeurOuPayeur": "Ministère des Affaires Culturelles (MAC)",
+            "beneficiaire": "Festivals et événements culturels",
+            "categorieFlux": "financement",
+            "natureFlux": "Subventions publiques décaissées (25 % de l’enveloppe analysée 2019)",
+            "montant": 11400000,
+            "uniteMonetaire": "TND",
+            "periode": "2019",
+            "statut": "décaissé",
+            "isObservedVsEstimate": "donnee_observee",
+            "evidenceStatus": "Fait documenté",
+            "source": "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+          },
+          {
+            "id": "flow-tf-2019-patrimoine",
+            "financeurOuPayeur": "Ministère des Affaires Culturelles (MAC)",
+            "beneficiaire": "Patrimoine",
+            "categorieFlux": "financement",
+            "natureFlux": "Subventions publiques décaissées (18 % de l’enveloppe analysée 2019)",
+            "montant": 8500000,
+            "uniteMonetaire": "TND",
+            "periode": "2019",
+            "statut": "décaissé",
+            "isObservedVsEstimate": "donnee_observee",
+            "evidenceStatus": "Fait documenté",
+            "source": "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+          },
+          {
+            "id": "flow-tf-2019-cinema",
+            "financeurOuPayeur": "Ministère des Affaires Culturelles (MAC)",
+            "beneficiaire": "Cinéma et vidéo",
+            "categorieFlux": "financement",
+            "natureFlux": "Subventions publiques décaissées (16 % de l’enveloppe analysée 2019)",
+            "montant": 7200000,
+            "uniteMonetaire": "TND",
+            "periode": "2019",
+            "statut": "décaissé",
+            "isObservedVsEstimate": "donnee_observee",
+            "evidenceStatus": "Fait documenté",
+            "source": "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+          },
+          {
+            "id": "flow-tf-2019-scene",
+            "financeurOuPayeur": "Ministère des Affaires Culturelles (MAC)",
+            "beneficiaire": "Arts de la scène",
+            "categorieFlux": "financement",
+            "natureFlux": "Subventions publiques décaissées (13 % de l’enveloppe analysée 2019)",
+            "montant": 6200000,
+            "uniteMonetaire": "TND",
+            "periode": "2019",
+            "statut": "décaissé",
+            "isObservedVsEstimate": "donnee_observee",
+            "evidenceStatus": "Fait documenté",
+            "source": "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+          },
+          {
+            "id": "flow-tf-2019-edition",
+            "financeurOuPayeur": "Ministère des Affaires Culturelles (MAC)",
+            "beneficiaire": "Édition",
+            "categorieFlux": "financement",
+            "natureFlux": "Subventions publiques décaissées (12 % de l’enveloppe analysée 2019)",
+            "montant": 5500000,
+            "uniteMonetaire": "TND",
+            "periode": "2019",
+            "statut": "décaissé",
+            "isObservedVsEstimate": "donnee_observee",
+            "evidenceStatus": "Fait documenté",
+            "source": "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+          },
+          {
+            "id": "flow-tf-2019-musique",
+            "financeurOuPayeur": "Ministère des Affaires Culturelles (MAC)",
+            "beneficiaire": "Musique",
+            "categorieFlux": "financement",
+            "natureFlux": "Subventions publiques décaissées (12 % de l’enveloppe analysée 2019)",
+            "montant": 5500000,
+            "uniteMonetaire": "TND",
+            "periode": "2019",
+            "statut": "décaissé",
+            "isObservedVsEstimate": "donnee_observee",
+            "evidenceStatus": "Fait documenté",
+            "source": "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+          },
+          {
+            "id": "flow-tf-2019-arts-visuels",
+            "financeurOuPayeur": "Ministère des Affaires Culturelles (MAC)",
+            "beneficiaire": "Arts visuels",
+            "categorieFlux": "financement",
+            "natureFlux": "Subventions publiques décaissées (4 % de l’enveloppe analysée 2019)",
+            "montant": 2000000,
+            "uniteMonetaire": "TND",
+            "periode": "2019",
+            "statut": "décaissé",
+            "isObservedVsEstimate": "donnee_observee",
+            "evidenceStatus": "Fait documenté",
+            "source": "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+          },
+          {
+            "id": "flow-tf-2019-jeux-design",
+            "financeurOuPayeur": "Ministère des Affaires Culturelles (MAC)",
+            "beneficiaire": "Jeux vidéo et interactivité / Design et services créatifs",
+            "categorieFlux": "financement",
+            "natureFlux": "Exclusion des dispositifs directs MAC 2019",
+            "montant": 0,
+            "uniteMonetaire": "TND",
+            "periode": "2019",
+            "statut": "observé",
+            "isObservedVsEstimate": "donnee_observee",
+            "evidenceStatus": "Fait documenté",
+            "source": "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+          },
+          {
+            "id": "flow-tf-budget-global",
+            "financeurOuPayeur": "État tunisien (MAC)",
+            "beneficiaire": "Secteur culturel (subventions directes & acquisitions)",
+            "categorieFlux": "budget_previsionnel",
+            "natureFlux": "Enveloppe budgétaire annuelle globale (ordre de grandeur annuel)",
+            "montant": 50000000,
+            "uniteMonetaire": "TND",
+            "periode": "Annuel (référence 2019–2021)",
+            "statut": "estimé",
+            "isObservedVsEstimate": "estimation",
+            "evidenceStatus": "Fait documenté",
+            "source": "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)",
+            "note": "Ne pas additionner avec les 46,3 M TND de 2019 qui en constituent le sous-ensemble décaissé analysé."
+          }
+        ],
+        "circulationValeur": {
+          "ouValeurEstCreee": {
+            "value": "Dans la créativité individuelle, l’habileté et le talent produisant de la propriété intellectuelle sur les 11 filières.",
+            "status": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          "ouValeurEstTransformee": {
+            "value": "Dans les structures de production (studios, maisons d’édition, producteurs, EPNA) et l’exploitation en salles/festivals/plateformes.",
+            "status": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          "quiCapteValeur": {
+            "value": "Les subventions publiques sont captées à 25 % par les festivals (activités éphémères) et à 18 % par les institutions patrimoniales ; côté marché, la non-application des droits d’auteur et le piratage réduisent la captation par les créateurs.",
+            "status": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          "quiSupporteCoutsEtRisques": {
+            "value": "Les créateurs (sans statut social protecteur) et les entreprises modernes exclues des subventions (jeux vidéo, design) face au refus de financement du secteur bancaire commercial.",
+            "status": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          "pouvoirNegociation": {
+            "value": "Concentré au niveau de l’administration publique (MAC, commissions de subventions) et des ministères régaliens/Finances ; faible pouvoir des créateurs individuels sans statut légal ni données de marché.",
+            "status": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          "retentionFiliereVsFuite": {
+            "value": "Forte fuite de recettes potentielles due au piratage, à la non-perception de la copie privée numérique et aux billets gratuits (>10 %) dans les festivals.",
+            "status": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          "desequilibresContributionRemuneration": {
+            "value": "Déséquilibre majeur entre les filières événementielles/institutionnelles fortement subventionnées et les filières créatives industrielles (jeux vidéo, design) ou arts visuels (4 %) peu soutenues.",
+            "status": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          "analyseQuantitativeNote": "Sous-ensemble décaissé MAC 2019 observé : 46,3 M TND répartis sur 7 filières (0 % jeux vidéo & design). Enveloppe globale estimée ~50 M TND/an (distincte, non additionnée). Chiffres d’affaires privés globaux non consolidés par l’INS.",
+          "analyseQualitativeNote": "Transition nécessaire d’une logique d’assistance étatique conjoncturelle vers un modèle d’investissement productif (Creative Act, FGIC, CDC/TICDCE, copie privée, Chèque Culture)."
+        }
+      },
+      "partie6": {
+        "fichesSynergies": [
+          {
+            "id": "syn-tf-1",
+            "categorie": "Synergies de financement",
+            "synergieIdentifiee": "Co-portage du Fonds d’investissement ICC (CDC + Fonds TIC TICDCE)",
+            "estExistante": false,
+            "acteursImpliques": [
+              "CDC",
+              "TICDCE",
+              "MAC",
+              "Entreprises ICC / Jeux vidéo"
+            ],
+            "besoinInitial": "Réticence des banques commerciales et exclusion des filières numériques des subventions MAC",
+            "ressourcesComplementaires": [
+              "Capacité d’investissement institutionnel CDC",
+              "Fonds sectoriel numérique TICDCE"
+            ],
+            "formeCooperation": "Fonds d’investissement conjoint (Produit 2.3)",
+            "mecanismeCreationValeur": "Apport en fonds propres/amorçage permettant aux filières modernes de passer à l’échelle et d’exporter.",
+            "beneficesParActeur": [
+              "CDC/TICDCE : diversification vers l’économie créative",
+              "Entreprises ICC : accès au capital"
+            ],
+            "beneficesCollectifs": "Rééquilibrage des financements au profit des filières industrielles créatives.",
+            "conditionsFonctionnement": [
+              "Accord interministériel MAC – TICDCE – Finances"
+            ],
+            "risques": [
+              "Retard d’arbitrage budgétaire"
+            ],
+            "resultatsDocumentes": "Prévu au chronogramme GAR (Effet 2, Produit 2.3).",
+            "potentielReproduction": "Transposable à d’autres fonds régionaux.",
+            "evidenceStatus": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          {
+            "id": "syn-tf-2",
+            "categorie": "Synergies territoriales",
+            "synergieIdentifiee": "Délégation de programmation des Maisons de la Culture aux artistes et associations locales",
+            "estExistante": false,
+            "acteursImpliques": [
+              "MAC",
+              "Maisons de la culture régionales",
+              "Artistes et associations locales"
+            ],
+            "besoinInitial": "Sous-exploitation des maisons de la culture en région et faible attrait auprès des jeunes",
+            "ressourcesComplementaires": [
+              "Infrastructures immobilières publiques",
+              "Agilité et ancrage communautaire associatif"
+            ],
+            "formeCooperation": "Contractualisation territoriale (Produit 3.1)",
+            "mecanismeCreationValeur": "Activation des équipements existants par des programmations régulières et diversifiées.",
+            "beneficesParActeur": [
+              "MAC : efficience des équipements",
+              "Associations/artistes : lieux d’exercice et de diffusion"
+            ],
+            "beneficesCollectifs": "Décentralisation culturelle effective sur le territoire.",
+            "conditionsFonctionnement": [
+              "Assouplissement des cadres contractuels et budgétaires locaux"
+            ],
+            "risques": [
+              "Résistances administratives locales"
+            ],
+            "resultatsDocumentes": "Inscrit dans l’Effet 3 (Produit 3.1).",
+            "potentielReproduction": "Généralisable à l’ensemble des gouvernorats.",
+            "evidenceStatus": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          {
+            "id": "syn-tf-3",
+            "categorie": "Synergies commerciales",
+            "synergieIdentifiee": "Coédition entre institutions publiques et maisons d’édition privées + Chèque Culture",
+            "estExistante": false,
+            "acteursImpliques": [
+              "Institutions publiques d’édition",
+              "Maisons d’édition privées",
+              "Ministère Éducation",
+              "Librairies"
+            ],
+            "besoinInitial": "Étroitesse du marché du livre et faible exposition des jeunes aux produits culturels",
+            "ressourcesComplementaires": [
+              "Fonds documentaires/publics + agilité commerciale privée + solvabilisation jeune"
+            ],
+            "formeCooperation": "Coédition public-privé (Produit 5.1) + Chèque Culture (Produit 5.2)",
+            "mecanismeCreationValeur": "Stimule simultanément l’offre éditoriale conjointe et la demande solvable des jeunes.",
+            "beneficesParActeur": [
+              "Éditeurs privés : baisse du risque",
+              "Jeunes : pouvoir d’achat culturel"
+            ],
+            "beneficesCollectifs": "Consolidation économique de la filière livre et des salles.",
+            "conditionsFonctionnement": [
+              "Convention MAC – Ministère de l’Éducation et financement dédié"
+            ],
+            "risques": [
+              "Lourdeur de mise en œuvre scolaire"
+            ],
+            "resultatsDocumentes": "Mesures phares Effet 5 (Produits 5.1 & 5.2).",
+            "potentielReproduction": "Modèle inspiré des benchmarks internationaux.",
+            "evidenceStatus": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          }
+        ],
+        "modelesReussite": [
+          {
+            "id": "cas-tf-gar",
+            "titreCas": "Dispositif méthodologique Tfanen (UE / MAC / Matine Consulting) aligné GAR / GBO",
+            "besoinInitial": "Absence d’outil de planification cohérent et gestion conjoncturelle des filières culturelles",
+            "acteursAssocies": [
+              "Union Européenne (Tfanen)",
+              "MAC",
+              "Matine Consulting",
+              "8 experts sectoriels",
+              "722 répondants"
+            ],
+            "complementariteRessources": "Financement/expertise internationale + ancrage institutionnel MAC + enquête terrain 722 pros",
+            "mecanismeCooperation": "Protocole en 3 phases : recensement 5 sources -> arborescence GAR (5 Effets/18 Produits/108 Activités) -> notation Impact/Faisabilité en 3 cercles concentriques.",
+            "modeleEconomique": "Alignement direct avec la réforme nationale GBO liant chaque ressource publique à un résultat mesurable.",
+            "repartitionCoutsRevenusRisques": "Appui UE en phase de conception ; portage budgétaire national en phase d’exécution 2022–2030.",
+            "resultatsObserves": "Production de la 1re feuille de route nationale structurée (22 P1, 73 P2, 13 P3) et nomenclature 11 filières.",
+            "facteursReussiteDocumentes": [
+              "Croisement de 6 modèles internationaux (DCMS, Throsby, OMPI, UNESCO...) et 12 pays",
+              "Enquête empirique auprès de 722 acteurs + 70 entretiens + 43 rapports",
+              "Barème transparent Impact (3-15) + Faisabilité (3-15)"
+            ],
+            "hypothesesExplicatives": [
+              "L’alignement GBO devrait faciliter l’arbitrage auprès du Ministère des Finances"
+            ],
+            "conditionsReproduction": [
+              "Élargir le 3e cercle de validation aux régions et syndicats",
+              "Créer la DGICC et un comité interministériel auprès du Chef du Gouvernement"
+            ],
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          }
+        ]
+      },
+      "partie7": {
+        "forces": {
+          "value": [
+            "Existence d’une nomenclature officielle structurée en 11 filières issue d’un benchmark de 12 pays et 6 modèles",
+            "Base empirique solide (722 répondants en 2021, 70 entretiens, 43 rapports)",
+            "Architecture opérationnelle hiérarchisée GAR / GBO (5 Effets, 18 Produits, 108 Activités) avec 22 priorités P1",
+            "Maillage territorial existant de maisons de la culture et d’EPNA mobilisables en délégation"
+          ],
+          "status": "Fait documenté",
+          "sources": [
+            "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+          ]
+        },
+        "faiblessesRuptures": {
+          "maillonsSousDeveloppes": [
+            "Métiers techniques en pénurie (conservateurs, restaurateurs, régisseurs, VFX, tourneurs/agents)",
+            "Plateformes numériques tunisiennes et numérisation des archives"
+          ],
+          "problemesCoordination": [
+            "Absence d’instance de coordination interministérielle de haut niveau alors que >50 % des activités dépendent d’autres ministères",
+            "Divergences de données entre INS, RNE et MAC"
+          ],
+          "difficultesFinancement": [
+            "72 % des acteurs jugent les subventions actuelles dysfonctionnelles",
+            "FGIC en sommeil et banques commerciales réticentes",
+            "0 % des aides MAC 2019 attribuées aux Jeux vidéo et au Design"
+          ],
+          "coutsExcessifs": [
+            "Coûts administratifs et délais liés aux autorisations préalables et marchés publics rigides"
+          ],
+          "deficitsCompetences": [
+            "Déficits en management culturel, montage de business plans, levée de fonds et négociation bancaire"
+          ],
+          "problemesAccesMarches": [
+            "Invitations gratuites excessives (>10 % jauge)",
+            "Absence de billetterie connectée",
+            "Piratage impuni"
+          ],
+          "dependancesCritiques": [
+            "Dépendance quasi exclusive au budget de l’État (~50 M TND/an) et concentration à 25 % sur les festivals"
+          ],
+          "evidenceStatus": "Fait documenté",
+          "sources": [
+            "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+          ]
+        },
+        "opportunitesSynergies": {
+          "value": [
+            "Adoption du Creative Act et réactivation du FGIC (SOTUGAR)",
+            "Lancement du Fonds d’investissement ICC (CDC + TICDCE)",
+            "Élargissement de la copie privée aux supports numériques (USB, mémoires, smartphones)",
+            "Contractualisation des maisons de la culture avec les associations et déploiement du Chèque Culture"
+          ],
+          "status": "Fait documenté",
+          "sources": [
+            "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+          ]
+        },
+        "risquesVulnerabilites": {
+          "economiques": [
+            "Maintien de la précarité des créateurs sans statut social",
+            "Éviction budgétaire face aux priorités concurrentes"
+          ],
+          "organisationnels": [
+            "Blocage des 108 activités faute de coordination interministérielle (Chef du Gouvernement)"
+          ],
+          "technologiques": [
+            "Retard réglementaire face au streaming, VOD et piratage numérique",
+            "Opacité persistante des codes NAT 90 / 58.21"
+          ],
+          "institutionnels": [
+            "Inachèvement de la consultation élargie (3e cercle régional et syndical)",
+            "Exclusion de l’Artisanat et couverture réduite Design/Architecture"
+          ],
+          "evidenceStatus": "Fait documenté",
+          "sources": [
+            "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+          ]
+        },
+        "enjeuxPrioritaires": [
+          {
+            "id": "enj-tf-1",
+            "enjeu": "Modernisation juridique et création de la gouvernance DGICC + nomenclature officielle",
+            "causeIdentifiee": "64 % jugent le cadre inadapté et l’appareil statistique INS/RNE/MAC est opaque (NAT 90, 58.21)",
+            "acteursConcernes": [
+              "MAC",
+              "DGICC",
+              "INS",
+              "APII",
+              "CNCI",
+              "Présidence du Gouvernement"
+            ],
+            "consequence": "Impossibilité de piloter les politiques ICC par la performance GBO",
+            "priorite": "Critique",
+            "evidenceStatus": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          {
+            "id": "enj-tf-2",
+            "enjeu": "Réforme des subventions publiques (50 M TND/an) et activation des leviers privés (Creative Act, FGIC, CDC/TICDCE)",
+            "causeIdentifiee": "72 % de contestation des subventions, concentration à 25 % sur festivals, 0 % sur jeux vidéo/design",
+            "acteursConcernes": [
+              "MAC",
+              "Ministère Finances",
+              "SOTUGAR",
+              "CDC",
+              "TICDCE"
+            ],
+            "consequence": "Asphyxie des filières modernes et dépendance chronique à l’assistanat public",
+            "priorite": "Critique",
+            "evidenceStatus": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          {
+            "id": "enj-tf-3",
+            "enjeu": "Protection des droits d’auteur et transparence des recettes (OTDAV, copie privée, billetterie CNCI)",
+            "causeIdentifiee": "Piratage non réprimé, assiette copie privée obsolète et invitations gratuites excessives",
+            "acteursConcernes": [
+              "OTDAV",
+              "CNCI",
+              "ENPFMCA",
+              "Intérieur",
+              "Justice",
+              "Commerce",
+              "Douanes"
+            ],
+            "consequence": "Fuite de valeur hors de la filière et perte d’autofinancement",
+            "priorite": "Haute",
+            "evidenceStatus": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          }
+        ]
+      },
+      "partie8": {
+        "modelesCooperationPertinents": [
+          "Modèle de coopération interinstitutionnelle GAR / GBO",
+          "Modèle de co-investissement public-numérique (CDC + TICDCE)",
+          "Modèle de coopération territoriale (Délégation Maisons de la Culture)",
+          "Modèle de coédition public-privé & PPP patrimonial"
+        ],
+        "fichesModelesSucces": [
+          {
+            "id": "mod-tf-gar",
+            "nomModele": "Pilotage stratégique GAR / GBO & Matrice Impact-Faisabilité (Tfanen)",
+            "typeCooperation": "Modèle de coopération territoriale",
+            "filiere": "Transversal — 11 filières ICC Tunisie",
+            "acteurs": [
+              "MAC (DGICC)",
+              "Union Européenne",
+              "Matine Consulting",
+              "Experts & Professionnels"
+            ],
+            "besoinAuquelIlRepond": "Sortir de la gestion conjoncturelle et arbitrer 108 réformes sans arbitraire",
+            "organisation": "5 Effets -> 18 Produits -> 108 Activités (14 en 2022, 47 en 2023, 36 en 2025, 11 en 2030)",
+            "mecanismeCooperation": "Double notation Impact (3–15) + Faisabilité (3–15) classant en P1 (22), P2 (73), P3 (13)",
+            "modeleEconomique": "Budgétisation GBO liant chaque crédit public à un résultat imputable",
+            "sourcesRevenus": [
+              "Budget État réalloué",
+              "Appui coopération internationale"
+            ],
+            "repartitionValeur": "19 des 22 activités P1 ciblent les verrous juridiques (Effet 1) et financiers (Effet 2)",
+            "resultatsDocumentes": "Feuille de route validée sur cercles 1 & 2",
+            "facteursClesSucces": [
+              "Transparence du barème",
+              "Priorisation immédiate des quick wins 2022"
+            ],
+            "limites": [
+              "Dépendance >50 % aux ministères externes",
+              "3e cercle élargi encore à finaliser"
+            ],
+            "conditionsTransferabilite": [
+              "Comité interministériel auprès du Chef du Gouvernement",
+              "Adoption officielle de la nomenclature par INS/APII/MAC"
+            ],
+            "evidenceStatus": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          },
+          {
+            "id": "mod-tf-cdc",
+            "nomModele": "Co-financement productif CDC + TICDCE & Garantie FGIC (SOTUGAR)",
+            "typeCooperation": "Modèle de financement collectif",
+            "filiere": "Jeux vidéo, Médias numériques, Design, Cinéma, Édition",
+            "acteurs": [
+              "CDC",
+              "TICDCE",
+              "SOTUGAR",
+              "Banques commerciales",
+              "Entreprises ICC"
+            ],
+            "besoinAuquelIlRepond": "Débloquer l’investissement privé et corriger l’exclusion des filières numériques des aides MAC",
+            "organisation": "Fonds d’investissement ICC couplé à un mécanisme de garantie de crédit bancaire",
+            "mecanismeCooperation": "Mutualisation du risque financier entre acteur public financier, fonds TIC et banques",
+            "modeleEconomique": "Prises de participation et crédits garantis complétés par les incitations du Creative Act",
+            "sourcesRevenus": [
+              "Retours sur investissement et croissance fiscale des entreprises créatives"
+            ],
+            "repartitionValeur": "Réduction du risque bancaire et accès au fonds de roulement pour les PME créatives",
+            "resultatsDocumentes": "Mécanisme défini dans les Produits 2.1 et 2.3 (prioritaire dès 2022–2023)",
+            "facteursClesSucces": [
+              "Engagement du Ministère des Finances",
+              "Sensibilisation des banques aux modèles ICC"
+            ],
+            "limites": [
+              "Mise en sommeil historique du FGIC"
+            ],
+            "conditionsTransferabilite": [
+              "Adoption des dispositions fiscales en loi de finances"
+            ],
+            "evidenceStatus": "Fait documenté",
+            "sources": [
+              "Étude stratégique : Feuille de Route pour le Développement des ICC en Tunisie (Projet Tfanen – Tunisie Créative, UE / MAC / Matine Consulting)"
+            ]
+          }
+        ],
+        "recommandations": [
+          {
+            "id": "rec-tf-act",
+            "niveau": "acteur",
+            "problemeCible": "Déficit entrepreneurial et faible bancabilité des projets créatifs",
+            "actionProposee": "Suivre les modules de business plan, levée de fonds et négociation bancaire et solliciter le FGIC / mécénat",
+            "acteursConcernes": [
+              "Créateurs",
+              "Entreprises créatives",
+              "Associations locales"
+            ],
+            "synergieRecherchee": "Préparation conjointe aux financements garantis et délégations de maisons de la culture",
+            "resultatAttendu": "Professionnalisation et passage du modèle subventionné au modèle entrepreneurial",
+            "indicateurSuivi": "Nombre de dossiers bancables et contrats de programmation signés",
+            "priorite": "Haute",
+            "evidenceStatus": "Fait documenté"
+          },
+          {
+            "id": "rec-tf-fil",
+            "niveau": "filiere",
+            "problemeCible": "Fuite des recettes (billetterie opaque, invitations >10 %, marché du livre fragmenté)",
+            "actionProposee": "Déployer la billetterie électronique centralisée CNCI, plafonner les invitations à 10 % (ENPFMCA) et développer la coédition public-privé",
+            "acteursConcernes": [
+              "CNCI",
+              "ENPFMCA",
+              "Exploitants cinémas",
+              "Éditeurs publics et privés"
+            ],
+            "synergieRecherchee": "Transparence des données de fréquentation et partage du risque éditorial",
+            "resultatAttendu": "Hausse de l’autofinancement et traçabilité fiable des recettes de diffusion",
+            "indicateurSuivi": "Part des salles connectées au CNCI et taux d’autofinancement des festivals",
+            "priorite": "Haute",
+            "evidenceStatus": "Fait documenté"
+          },
+          {
+            "id": "rec-tf-eco",
+            "niveau": "ecosysteme",
+            "problemeCible": "Blocages interministériels, cadre juridique obsolète (64 %) et opacité statistique (NAT 90 / 58.21)",
+            "actionProposee": "Instaurer une coordination interministérielle auprès du Chef du Gouvernement, créer la DGICC, adopter la nomenclature des 11 filières, promulguer le Creative Act, le statut du créateur et la copie privée numérique",
+            "acteursConcernes": [
+              "Présidence du Gouvernement",
+              "MAC",
+              "Finances",
+              "TICDCE",
+              "INS",
+              "APII",
+              "MESRS",
+              "OTDAV"
+            ],
+            "synergieRecherchee": "Alignement interministériel GAR / GBO sur les 22 chantiers P1",
+            "resultatAttendu": "Pilotage par la donnée fiable et déblocage simultané des 5 Effets 2022–2030",
+            "indicateurSuivi": "Avancement des 22 activités P1 et révision des codes NAT/CTP à l’INS",
+            "priorite": "Haute",
+            "evidenceStatus": "Fait documenté"
+          }
+        ]
+      },
+      "partie9": {
+        "q1FonctionnementReel": "L’écosystème ICC tunisien s’articule autour de 11 filières officielles mais fonctionne aujourd’hui de manière centralisée et assistée : l’État (MAC) finance environ 50 M TND/an (46,3 M TND analysés en 2019), tandis que l’investissement privé, la billetterie connectée et la protection sociale des créateurs demeurent embryonnaires.",
+        "q2ActeursStructurants": "Le MAC (et la future DGICC), le CNCI, l’INP/AMVPPC, l’ENPFMCA, l’OTDAV, la SOTUGAR (FGIC), la CDC & TICDCE, l’INS/APII/RNE, ainsi que les ministères externes clés (Finances, Présidence du Gouvernement, Intérieur/Justice/Commerce/Douanes, MESRS).",
+        "q3PrincipalesInteractions": "Flux budgétaires annuels descendants du MAC vers 7 filières traditionnelles, coopération UE/Tfanen–MAC–Matine Consulting, futures co-gestions CDC+TICDCE et délégations de maisons de la culture aux associations locales.",
+        "q4CirculationFinancementsRevenus": "En 2019, 46,3 M TND d’aides publiques décaissées analysées se sont concentrées sur Festivals (11,4 M / 25 %), Patrimoine (8,5 M / 18 %), Cinéma (7,2 M / 16 %), Arts de la scène (6,2 M / 13 %), Édition (5,5 M / 12 %), Musique (5,5 M / 12 %) et Arts visuels (2,0 M / 4 %), laissant Jeux vidéo et Design à 0 %.",
+        "q5CreationEtCaptationValeur": "La valeur naît de la propriété intellectuelle créative mais subit d’importantes fuites par le piratage, les billets gratuits (>10 %), l’absence de copie privée numérique et l’opacité des commissions (72 % d’insatisfaction).",
+        "q6SynergiesPerformance": "Fonds conjoint CDC + TICDCE, réactivation FGIC (SOTUGAR), billetterie interconnectée CNCI, coédition public-privé, délégation territoriale des maisons de la culture et Chèque Culture.",
+        "q7ModelesReussite": "La méthode Tfanen (GAR/GBO : 5 Effets, 18 Produits, 108 Activités notées Impact + Faisabilité sur 3 cercles concentriques) fournit la première architecture opérationnelle priorisée (22 P1, 73 P2, 13 P3).",
+        "q8PrincipauxBlocages": "Cadre juridique jugé inadapté par 64 % des 722 répondants, subventions jugées dysfonctionnelles par 72 %, dépendance de >50 % des activités à d’autres ministères sans instance interministérielle, et divergences statistiques INS/RNE/MAC (NAT 90 / 58.21).",
+        "q9OpportunitesCooperation": "Creative Act, élargissement copie privée aux supports numériques, Master management culturel (MAC–MESRS), clubs scolaires (MAC–Éducation) et élargissement du 3e cercle aux régions et syndicats.",
+        "q10ActionsRenforcementDurable": "Exécuter en priorité les 22 actions P1 (19 dans les Effets 1 et 2) : créer la DGICC, officialiser la nomenclature des 11 filières, activer le statut de l’artiste, réformer les subventions et instaurer un pilotage interministériel auprès du Chef du Gouvernement.",
+        "representationSynthetique": "VISION : ICC vecteur de développement économique (11 filières, hors Artisanat)\n├── EFFET 1 : Cadre institutionnel & gouvernance [41 act. | 11 P1] (DGICC, Nomenclature, Statut artiste, EPNA, CNCI)\n├── EFFET 2 : Financement & droits d’auteur [29 act. | 8 P1] (Creative Act, FGIC/SOTUGAR, CDC+TICDCE, Copie privée, OTDAV)\n├── EFFET 3 : Infrastructures physiques & digitales [14 act. | 2 P1] (Maisons culture déléguées, Salles/Ateliers, Numérisation, Open Data)\n├── EFFET 4 : Métiers & compétences [13 act. | 0 P1] (Master Management Culturel, Entrepreneuriat, Jeux vidéo 3D)\n└── EFFET 5 : Scène culturelle & demande [11 act. | 1 P1] (Coédition, Clubs scolaires, Chèque Culture)",
+        "evidenceStatus": "Fait documenté"
+      },
+      "sourcesDocumentaires": [
+        {
+          "id": "doc-tfanen-ref-1",
+          "title": "Analyse Stratégique et Opérationnelle de la Feuille de Route pour le Développement des Industries Culturelles et Créatives en Tunisie",
+          "sourceType": "uploaded_document",
+          "retrievedAt": "2026-12-02T20:59:33.215Z",
+          "excerpt": "Synthèse stratégique complète du projet Tfanen – Tunisie Créative (UE / MAC / Matine Consulting) : 11 filières officielles, enquête 2021 (722 pros), ventilation aides MAC 2019 (46,3 M TND), matrice GAR 5 Effets / 18 Produits / 108 Activités (2022–2030) et réserves méthodologiques.",
+          "reliability": "haute",
+          "citationsCount": 1,
+          "tags": [
+            "Tunisie",
+            "Tfanen",
+            "MAC",
+            "GAR",
+            "Nomenclature 11 filières"
+          ]
+        }
+      ],
+      "contradictions": [
+        {
+          "id": "ctr-tf-stats",
+          "section": "Appareil statistique (INS / RNE / MAC)",
+          "description": "Divergences substantielles entre les bases de l'INS, du RNE et du MAC sur le nombre d'entreprises réellement actives, les déclarations fiscales et l'emploi artistique formel.",
+          "claimA": "Regroupements NAT 2009 / CTP (ex: NAT 90 et 58.21) masquant les sous-secteurs",
+          "sourceA": "INS (NAT 2009 / CTP)",
+          "claimB": "Périmètres opérationnels et bénéficiaires réels des 11 filières",
+          "sourceB": "Bases MAC & Enquête Tfanen 2021 (722 pros)",
+          "detectedAt": "2026-12-02T20:59:33.215Z",
+          "resolved": false,
+          "resolutionNote": "Nécessite l’adoption officielle de la nomenclature et la création de la DGICC (Produit 1.3)."
+        }
+      ],
+      "donneesManquantes": [
+        "Chiffres d’affaires privés consolidés et emploi formel ventilé par filière (en attente de révision NAT 90 / 58.21)",
+        "Validation élargie du 3e cercle auprès des acteurs régionaux décentralisés et organisations syndicales"
+      ],
+      "gaps": [],
+      "chatHistory": [
+        {
+          "id": "msg-init-1796245173214",
+          "sender": "agent",
+          "timestamp": "2026-12-02T20:59:33.214Z",
+          "text": "Dossier initialisé pour la filière « Écosystème Global des ICC (11 Filières Officielles) » (Tunisie, période 2019–2030 (Enquête 2021, Subventions 2019)).\n\nJe peux maintenant :\n1. Lancer une collecte automatisée sur Internet (recherche web ciblée + extraction d'URLs) pour documenter la chaîne de valeur, les acteurs, les relations et les flux financiers.\n2. Importer les acteurs et sources déjà présents dans l'Observatoire.\n3. Vous poser des questions ciblées dans ce chat admin pour combler les maillons manquants et qualifier chaque information.",
+          "suggestedQuestions": [
+            "Quels sont les documents de référence ou sites clés pour Écosystème Global des ICC (11 Filières Officielles) ?",
+            "Quelles étapes concrètes constituent la chaîne de valeur de cette filière sur le territoire Tunisie ?",
+            "Quels acteurs dominants ou intermédiaires sont déjà connus ?"
+          ]
+        }
+      ],
+      "collectionRuns": []
+    }
+  ]
+}
