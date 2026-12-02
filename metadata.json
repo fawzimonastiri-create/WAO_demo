@@ -1,0 +1,6 @@
+{
+  "name": "ICC Mapping Intelligence — Tunisie",
+  "description": "Plateforme d'observation et de cartographie intelligente de l'écosystème des Industries Culturelles et Créatives en Tunisie.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
